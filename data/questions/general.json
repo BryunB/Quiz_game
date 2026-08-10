@@ -309,7 +309,7 @@
     "id": "general_normal_004",
     "category": "general",
     "difficulty": "normal",
-    "question": "대한민국 대통령의 임기는?",
+    "question": "현행 헌법상 대한민국 대통령의 임기는?",
     "choices": [
       "5년",
       "4년",
@@ -482,24 +482,6 @@
     "id": "general_normal_014",
     "category": "general",
     "difficulty": "normal",
-    "question": "판소리 다섯 마당에 속하지 않는 것은?",
-    "choices": [
-      "춘향가",
-      "심청가",
-      "배비장전",
-      "수궁가"
-    ],
-    "answerIndex": 2,
-    "explanation": "판소리 다섯 마당은 춘향가·심청가·흥보가·수궁가·적벽가이다.",
-    "tags": [
-      "문화",
-      "국악"
-    ]
-  },
-  {
-    "id": "general_normal_015",
-    "category": "general",
-    "difficulty": "normal",
     "question": "사물놀이에 사용되는 악기가 아닌 것은?",
     "choices": [
       "꽹과리",
@@ -515,7 +497,42 @@
     ]
   },
   {
+    "id": "general_normal_015",
+    "category": "general",
+    "difficulty": "normal",
+    "question": "체스에서 다른 기물을 뛰어넘어 이동할 수 있는 유일한 기물은?",
+    "choices": [
+      "나이트",
+      "비숍",
+      "룩",
+      "퀸"
+    ],
+    "answerIndex": 0,
+    "explanation": "나이트는 L자 형태로 움직이며 사이에 놓인 기물을 뛰어넘을 수 있다.",
+    "tags": [
+      "문화"
+    ]
+  },
+  {
     "id": "general_hard_001",
+    "category": "general",
+    "difficulty": "hard",
+    "question": "판소리 다섯 마당에 속하지 않는 것은?",
+    "choices": [
+      "춘향가",
+      "심청가",
+      "배비장전",
+      "수궁가"
+    ],
+    "answerIndex": 2,
+    "explanation": "판소리 다섯 마당은 춘향가·심청가·흥보가·수궁가·적벽가이다.",
+    "tags": [
+      "문화",
+      "국악"
+    ]
+  },
+  {
+    "id": "general_hard_002",
     "category": "general",
     "difficulty": "hard",
     "question": "노벨상에 포함되지 않는 분야는?",
@@ -532,7 +549,7 @@
     ]
   },
   {
-    "id": "general_hard_002",
+    "id": "general_hard_003",
     "category": "general",
     "difficulty": "hard",
     "question": "세계 3대 국제 영화제에 포함되지 않는 것은?",
@@ -550,10 +567,10 @@
     ]
   },
   {
-    "id": "general_hard_003",
+    "id": "general_hard_004",
     "category": "general",
     "difficulty": "hard",
-    "question": "수학 분야에서 최고 권위로 꼽히는 상은?",
+    "question": "4년마다 수여되며 만 40세 미만 수학자에게만 주어지는 상은?",
     "choices": [
       "필즈상",
       "튜링상",
@@ -561,13 +578,13 @@
       "아벨상"
     ],
     "answerIndex": 0,
-    "explanation": "필즈상은 4년마다 수여되며 흔히 '수학계의 노벨상'으로 불린다. 튜링상은 컴퓨터 과학 분야의 상이다.",
+    "explanation": "필즈상은 4년마다 만 40세 미만 수학자에게 수여된다. 아벨상도 '수학의 노벨상'으로 불리지만 연령 제한이 없고 매년 수여한다. 튜링상은 컴퓨터 과학 분야의 상이다.",
     "tags": [
       "문화"
     ]
   },
   {
-    "id": "general_hard_004",
+    "id": "general_hard_005",
     "category": "general",
     "difficulty": "hard",
     "question": "그리스 신화에서 올림포스 12신의 최고 신은?",
@@ -585,7 +602,7 @@
     ]
   },
   {
-    "id": "general_hard_005",
+    "id": "general_hard_006",
     "category": "general",
     "difficulty": "hard",
     "question": "소설 『죄와 벌』을 쓴 작가는?",
@@ -603,7 +620,7 @@
     ]
   },
   {
-    "id": "general_hard_006",
+    "id": "general_hard_007",
     "category": "general",
     "difficulty": "hard",
     "question": "'해바라기' 연작으로 유명한 후기 인상주의 화가는?",
@@ -621,7 +638,7 @@
     ]
   },
   {
-    "id": "general_hard_007",
+    "id": "general_hard_008",
     "category": "general",
     "difficulty": "hard",
     "question": "국제통화기금을 뜻하는 약자는?",
@@ -639,7 +656,7 @@
     ]
   },
   {
-    "id": "general_hard_008",
+    "id": "general_hard_009",
     "category": "general",
     "difficulty": "hard",
     "question": "제1회 근대 올림픽이 열린 도시는?",
@@ -656,7 +673,7 @@
     ]
   },
   {
-    "id": "general_hard_009",
+    "id": "general_hard_010",
     "category": "general",
     "difficulty": "hard",
     "question": "비디오 아트의 개척자로 평가받는 한국 출신 예술가는?",
@@ -674,7 +691,7 @@
     ]
   },
   {
-    "id": "general_hard_010",
+    "id": "general_hard_011",
     "category": "general",
     "difficulty": "hard",
     "question": "세계 최초로 지하철이 개통된 도시는?",
@@ -686,23 +703,6 @@
     ],
     "answerIndex": 3,
     "explanation": "1863년 런던에서 세계 최초의 지하철이 개통되었다.",
-    "tags": [
-      "세계사"
-    ]
-  },
-  {
-    "id": "general_hard_011",
-    "category": "general",
-    "difficulty": "hard",
-    "question": "오늘날 널리 쓰이는 그레고리력을 제정한 인물은?",
-    "choices": [
-      "교황 그레고리오 13세",
-      "율리우스 카이사르",
-      "코페르니쿠스",
-      "갈릴레이"
-    ],
-    "answerIndex": 0,
-    "explanation": "1582년 교황 그레고리오 13세가 율리우스력의 오차를 보정해 그레고리력을 도입했다.",
     "tags": [
       "세계사"
     ]
@@ -762,21 +762,38 @@
     "id": "general_hard_015",
     "category": "general",
     "difficulty": "hard",
-    "question": "체스에서 다른 기물을 뛰어넘어 이동할 수 있는 유일한 기물은?",
+    "question": "올림픽 마라톤에서 1936년 베를린 대회 금메달을 딴 한국인 선수는?",
     "choices": [
-      "나이트",
-      "비숍",
-      "룩",
-      "퀸"
+      "손기정",
+      "남승룡",
+      "황영조",
+      "이봉주"
     ],
     "answerIndex": 0,
-    "explanation": "나이트는 L자 형태로 움직이며 사이에 놓인 기물을 뛰어넘을 수 있다.",
+    "explanation": "손기정이 금메달, 남승룡이 동메달을 땄으며 당시 일장기를 달고 출전해야 했다.",
     "tags": [
-      "문화"
+      "스포츠"
     ]
   },
   {
     "id": "general_hell_001",
+    "category": "general",
+    "difficulty": "hell",
+    "question": "오늘날 널리 쓰이는 그레고리력을 제정한 인물은?",
+    "choices": [
+      "교황 그레고리오 13세",
+      "율리우스 카이사르",
+      "코페르니쿠스",
+      "갈릴레이"
+    ],
+    "answerIndex": 0,
+    "explanation": "1582년 교황 그레고리오 13세가 율리우스력의 오차를 보정해 그레고리력을 도입했다.",
+    "tags": [
+      "세계사"
+    ]
+  },
+  {
+    "id": "general_hell_002",
     "category": "general",
     "difficulty": "hell",
     "question": "커피 품종 아라비카의 원산지로 알려진 나라는?",
@@ -793,7 +810,7 @@
     ]
   },
   {
-    "id": "general_hell_002",
+    "id": "general_hell_003",
     "category": "general",
     "difficulty": "hell",
     "question": "현재 통용되는 국제 표준 도서번호(ISBN)는 몇 자리인가?",
@@ -810,7 +827,7 @@
     ]
   },
   {
-    "id": "general_hell_003",
+    "id": "general_hell_004",
     "category": "general",
     "difficulty": "hell",
     "question": "필즈상 수상자에게 적용되는 나이 제한은?",
@@ -827,7 +844,7 @@
     ]
   },
   {
-    "id": "general_hell_004",
+    "id": "general_hell_005",
     "category": "general",
     "difficulty": "hell",
     "question": "국제단위계(SI)의 기본단위는 모두 몇 개인가?",
@@ -844,7 +861,7 @@
     ]
   },
   {
-    "id": "general_hell_005",
+    "id": "general_hell_006",
     "category": "general",
     "difficulty": "hell",
     "question": "노벨 평화상 시상식이 열리는 도시는?",
@@ -861,7 +878,7 @@
     ]
   },
   {
-    "id": "general_hell_006",
+    "id": "general_hell_007",
     "category": "general",
     "difficulty": "hell",
     "question": "2021년 올림픽 표어에 새로 추가된 단어는?",
@@ -878,7 +895,7 @@
     ]
   },
   {
-    "id": "general_hell_007",
+    "id": "general_hell_008",
     "category": "general",
     "difficulty": "hell",
     "question": "표준 바둑판(19줄)의 교차점은 모두 몇 개인가?",
@@ -895,7 +912,7 @@
     ]
   },
   {
-    "id": "general_hell_008",
+    "id": "general_hell_009",
     "category": "general",
     "difficulty": "hell",
     "question": "오페라 『아이다』를 작곡한 인물은?",
@@ -913,7 +930,7 @@
     ]
   },
   {
-    "id": "general_hell_009",
+    "id": "general_hell_010",
     "category": "general",
     "difficulty": "hell",
     "question": "영국의 대표적 문학상으로, 영어로 쓰인 소설에 수여하는 상은?",
@@ -931,7 +948,7 @@
     ]
   },
   {
-    "id": "general_hell_010",
+    "id": "general_hell_011",
     "category": "general",
     "difficulty": "hell",
     "question": "1995년 우리나라에서 처음으로 유네스코 세계유산에 등재된 것이 아닌 것은?",
@@ -949,7 +966,7 @@
     ]
   },
   {
-    "id": "general_hell_011",
+    "id": "general_hell_012",
     "category": "general",
     "difficulty": "hell",
     "question": "『이솝 우화』가 유래한 고대 문명은?",
@@ -967,7 +984,7 @@
     ]
   },
   {
-    "id": "general_hell_012",
+    "id": "general_hell_013",
     "category": "general",
     "difficulty": "hell",
     "question": "경제협력개발기구(OECD)의 본부가 있는 도시는?",
@@ -984,7 +1001,7 @@
     ]
   },
   {
-    "id": "general_hell_013",
+    "id": "general_hell_014",
     "category": "general",
     "difficulty": "hell",
     "question": "세종이 석가의 공덕을 기려 지은 것으로 전하는 악장체 시가는?",
@@ -999,23 +1016,6 @@
     "tags": [
       "문화",
       "문학"
-    ]
-  },
-  {
-    "id": "general_hell_014",
-    "category": "general",
-    "difficulty": "hell",
-    "question": "올림픽 마라톤에서 1936년 베를린 대회 금메달을 딴 한국인 선수는?",
-    "choices": [
-      "손기정",
-      "남승룡",
-      "황영조",
-      "이봉주"
-    ],
-    "answerIndex": 0,
-    "explanation": "손기정이 금메달, 남승룡이 동메달을 땄으며 당시 일장기를 달고 출전해야 했다.",
-    "tags": [
-      "스포츠"
     ]
   },
   {

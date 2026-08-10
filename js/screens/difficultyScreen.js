@@ -1,9 +1,8 @@
 /** S3 난이도 선택 (PRD §4.3 F-03) */
 
 import { navigate, goBack, SCREENS } from '../router.js';
-import { DIFFICULTIES, getCategory } from '../constants.js';
+import { DIFFICULTIES, QUESTIONS_PER_SESSION, getCategory } from '../constants.js';
 import { countQuestions, isPlayable } from '../quizData.js';
-import { QUESTIONS_PER_SESSION } from '../constants.js';
 import { getBestScore } from '../storage.js';
 import { formatScore, on } from '../dom.js';
 

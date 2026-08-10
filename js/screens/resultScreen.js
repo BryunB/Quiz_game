@@ -12,6 +12,34 @@ import { containsProfanity } from '../profanity.js';
 import * as state from '../state.js';
 import { countUp, formatDuration, formatScore, on } from '../dom.js';
 
+/** 이미 등록한 결과에 보여줄 안내 (등록 폼을 대신한다) */
+function createRegisteredNotice(registration, result, cleanups) {
+  const box = document.createElement('div');
+  box.className = 'nickname-form';
+
+  const message = document.createElement('p');
+  message.className = registration.ranked ? 'form-message is-success' : 'form-message';
+  message.textContent = registration.ranked
+    ? `✅ '${registration.nickname}' 이름으로 이미 등록했습니다.`
+    : `'${registration.nickname}' 이름으로 등록했지만 순위권(상위 200건)에 들지 못했습니다.`;
+
+  const rankingBtn = document.createElement('button');
+  rankingBtn.type = 'button';
+  rankingBtn.className = 'btn';
+  rankingBtn.textContent = '순위표 보기';
+  cleanups.push(
+    on(rankingBtn, 'click', () =>
+      navigate(SCREENS.RANKING, {
+        categoryId: result.category,
+        difficultyId: result.difficulty,
+      })
+    )
+  );
+
+  box.append(message, rankingBtn);
+  return box;
+}
+
 function createId() {
   if (typeof crypto !== 'undefined' && typeof crypto.randomUUID === 'function') {
     return crypto.randomUUID();
@@ -142,67 +170,85 @@ export function render(container, params) {
   }
 
   /* ---------- 랭킹 등록 (F-06-4) ---------- */
-  const form = document.createElement('form');
-  form.className = 'nickname-form';
+  // 순위표에서 "뒤로"로 이 화면에 되돌아올 수 있으므로,
+  // 이미 등록한 결과라면 폼 대신 등록 완료 안내를 보여준다. (REVIEW R-01)
+  const registration = state.getResultRegistration(result.resultId);
 
-  const input = document.createElement('input');
-  input.type = 'text';
-  input.maxLength = NICKNAME_MAX_LENGTH;
-  input.placeholder = '닉네임 입력';
-  input.setAttribute('aria-label', '닉네임');
+  if (registration) {
+    screen.append(createRegisteredNotice(registration, result, cleanups));
+  } else {
+    const form = document.createElement('form');
+    form.className = 'nickname-form';
 
-  const submitBtn = document.createElement('button');
-  submitBtn.type = 'submit';
-  submitBtn.className = 'btn btn-primary';
-  submitBtn.textContent = '랭킹 등록';
+    const input = document.createElement('input');
+    input.type = 'text';
+    input.maxLength = NICKNAME_MAX_LENGTH;
+    input.placeholder = '닉네임 입력';
+    input.setAttribute('aria-label', '닉네임');
 
-  const formMessage = document.createElement('p');
-  formMessage.className = 'form-message';
+    const submitBtn = document.createElement('button');
+    submitBtn.type = 'submit';
+    submitBtn.className = 'btn btn-primary';
+    submitBtn.textContent = '랭킹 등록';
 
-  form.append(input, submitBtn, formMessage);
-  screen.append(form);
+    const formMessage = document.createElement('p');
+    formMessage.className = 'form-message';
 
-  cleanups.push(
-    on(form, 'submit', (event) => {
-      event.preventDefault();
-      const nickname = input.value.trim();
+    form.append(input, submitBtn, formMessage);
+    screen.append(form);
 
-      if (nickname.length === 0) {
-        formMessage.textContent = '닉네임을 입력해 주세요.';
-        return;
-      }
-      if (nickname.length > NICKNAME_MAX_LENGTH) {
-        formMessage.textContent = `닉네임은 ${NICKNAME_MAX_LENGTH}자 이하로 입력해 주세요.`;
-        return;
-      }
-      if (containsProfanity(nickname)) {
-        formMessage.textContent = '사용할 수 없는 닉네임입니다.';
-        return;
-      }
+    cleanups.push(
+      on(form, 'submit', (event) => {
+        event.preventDefault();
 
-      submitBtn.disabled = true; // 연타로 인한 중복 등록 방지
+        // 재진입·연타 어느 경로로든 두 번 등록되지 않도록 여기서도 확인한다.
+        if (state.getResultRegistration(result.resultId)) return;
 
-      const record = {
-        id: createId(),
-        nickname,
-        category: result.category,
-        difficulty: result.difficulty,
-        score: result.score,
-        correctCount: result.correctCount,
-        totalTime: Number(result.totalTime.toFixed(1)),
-        playedAt: new Date().toISOString(),
-      };
+        const nickname = input.value.trim();
 
-      addScore(record);
-      state.setLastRecordId(record.id);
+        if (nickname.length === 0) {
+          formMessage.textContent = '닉네임을 입력해 주세요.';
+          return;
+        }
+        if (nickname.length > NICKNAME_MAX_LENGTH) {
+          formMessage.textContent = `닉네임은 ${NICKNAME_MAX_LENGTH}자 이하로 입력해 주세요.`;
+          return;
+        }
+        if (containsProfanity(nickname)) {
+          formMessage.textContent = '사용할 수 없는 닉네임입니다.';
+          return;
+        }
 
-      navigate(
-        SCREENS.RANKING,
-        { categoryId: result.category, difficultyId: result.difficulty },
-        { replace: false }
-      );
-    })
-  );
+        submitBtn.disabled = true;
+
+        const record = {
+          id: createId(),
+          nickname,
+          category: result.category,
+          difficulty: result.difficulty,
+          score: result.score,
+          correctCount: result.correctCount,
+          totalTime: Number(result.totalTime.toFixed(1)),
+          playedAt: new Date().toISOString(),
+        };
+
+        // 상한 초과로 잘려나갔는지까지 받아 안내에 반영한다. (REVIEW R-06)
+        const { kept } = addScore(record);
+        state.setLastRecordId(kept ? record.id : null);
+        state.markResultRegistered(result.resultId, {
+          recordId: record.id,
+          nickname,
+          ranked: kept,
+        });
+
+        navigate(
+          SCREENS.RANKING,
+          { categoryId: result.category, difficultyId: result.difficulty },
+          { replace: false }
+        );
+      })
+    );
+  }
 
   /* ---------- 다시 하기 / 다른 카테고리 (F-06-5) ---------- */
   const actions = document.createElement('div');

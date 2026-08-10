@@ -647,10 +647,15 @@ p {
   to   { opacity: 1; }
 }
 
+.modal-hint {
+  color: var(--warn);
+  font-size: var(--fs-sm);
+}
+
 .modal-box {
   display: flex;
   flex-direction: column;
-  gap: var(--space-4);
+  gap: var(--space-3);
   width: 100%;
   max-width: 340px;
   padding: var(--space-5);

@@ -146,6 +146,8 @@ export function finishSession() {
   const accuracy = calculateAccuracy(correctCount, QUESTIONS_PER_SESSION);
 
   lastResult = {
+    // 결과마다 고유 id — 순위표 중복 등록을 막는 기준 (REVIEW R-01)
+    resultId: createResultId(),
     category: session.category,
     difficulty: session.difficulty,
     score: session.score,
@@ -179,4 +181,34 @@ export function setLastRecordId(id) {
 
 export function getLastRecordId() {
   return lastRecordId;
+}
+
+/* ------------------------------------------------------------------ */
+/* 순위표 중복 등록 방지 (REVIEW R-01)                                  */
+/*                                                                      */
+/* 순위표에서 "뒤로"를 누르면 결과 화면으로 되돌아올 수 있다.            */
+/* 그때 등록 폼이 초기 상태로 다시 그려지면 같은 판을 몇 번이든          */
+/* 등록할 수 있으므로, 결과 단위로 등록 여부를 기억한다.                 */
+/* ------------------------------------------------------------------ */
+
+/** @type {Map<string, {recordId: string, nickname: string, ranked: boolean}>} */
+const registeredResults = new Map();
+
+let resultCounter = 0;
+
+function createResultId() {
+  resultCounter += 1;
+  return `result-${Date.now()}-${resultCounter}`;
+}
+
+/** 결과를 순위표에 등록했음을 기록한다. */
+export function markResultRegistered(resultId, info) {
+  if (!resultId) return;
+  registeredResults.set(resultId, info);
+}
+
+/** 이미 등록한 결과인지. 등록했다면 등록 정보를, 아니면 null 을 돌려준다. */
+export function getResultRegistration(resultId) {
+  if (!resultId) return null;
+  return registeredResults.get(resultId) ?? null;
 }

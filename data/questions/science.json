@@ -418,7 +418,7 @@
     "id": "science_normal_010",
     "category": "science",
     "difficulty": "normal",
-    "question": "인체에서 가장 넓은 면적을 차지하는 기관은?",
+    "question": "인체에서 가장 큰 기관은?",
     "choices": [
       "간",
       "폐",
@@ -426,7 +426,7 @@
       "소장"
     ],
     "answerIndex": 2,
-    "explanation": "피부는 인체에서 가장 큰 기관으로 보호·체온 조절·감각 기능을 담당한다.",
+    "explanation": "피부는 무게와 넓이를 합쳐 볼 때 인체에서 가장 큰 기관으로, 보호·체온 조절·감각 기능을 담당한다. 다만 표면적만 따지면 융모가 발달한 소장이 피부보다 훨씬 넓다.",
     "tags": [
       "생물",
       "인체"
@@ -576,23 +576,6 @@
     "id": "science_hard_004",
     "category": "science",
     "difficulty": "hard",
-    "question": "아보가드로 수에 가장 가까운 값은?",
-    "choices": [
-      "3.14 × 10²³",
-      "6.02 × 10²³",
-      "9.81 × 10²³",
-      "1.60 × 10¹⁹"
-    ],
-    "answerIndex": 1,
-    "explanation": "1몰에 들어 있는 입자 수는 약 6.02214 × 10²³개이다.",
-    "tags": [
-      "화학"
-    ]
-  },
-  {
-    "id": "science_hard_005",
-    "category": "science",
-    "difficulty": "hard",
     "question": "1897년 전자를 발견한 과학자는?",
     "choices": [
       "러더퍼드",
@@ -608,7 +591,7 @@
     ]
   },
   {
-    "id": "science_hard_006",
+    "id": "science_hard_005",
     "category": "science",
     "difficulty": "hard",
     "question": "1928년 푸른곰팡이에서 페니실린을 발견한 사람은?",
@@ -626,7 +609,7 @@
     ]
   },
   {
-    "id": "science_hard_007",
+    "id": "science_hard_006",
     "category": "science",
     "difficulty": "hard",
     "question": "완두콩 실험으로 유전 법칙을 밝힌 과학자는?",
@@ -644,7 +627,7 @@
     ]
   },
   {
-    "id": "science_hard_008",
+    "id": "science_hard_007",
     "category": "science",
     "difficulty": "hard",
     "question": "오존층이 주로 분포하는 대기층은?",
@@ -661,7 +644,7 @@
     ]
   },
   {
-    "id": "science_hard_009",
+    "id": "science_hard_008",
     "category": "science",
     "difficulty": "hard",
     "question": "방사성 동위원소의 '반감기'가 뜻하는 것은?",
@@ -679,7 +662,7 @@
     ]
   },
   {
-    "id": "science_hard_010",
+    "id": "science_hard_009",
     "category": "science",
     "difficulty": "hard",
     "question": "고립계에서 엔트로피는 감소하지 않는다는 법칙은?",
@@ -697,7 +680,7 @@
     ]
   },
   {
-    "id": "science_hard_011",
+    "id": "science_hard_010",
     "category": "science",
     "difficulty": "hard",
     "question": "사람의 체세포에 들어 있는 염색체 수는?",
@@ -715,7 +698,7 @@
     ]
   },
   {
-    "id": "science_hard_012",
+    "id": "science_hard_011",
     "category": "science",
     "difficulty": "hard",
     "question": "별의 색과 표면 온도의 관계로 옳은 것은?",
@@ -732,7 +715,7 @@
     ]
   },
   {
-    "id": "science_hard_013",
+    "id": "science_hard_012",
     "category": "science",
     "difficulty": "hard",
     "question": "상온의 공기 중에서 소리의 속도에 가장 가까운 값은?",
@@ -750,7 +733,7 @@
     ]
   },
   {
-    "id": "science_hard_014",
+    "id": "science_hard_013",
     "category": "science",
     "difficulty": "hard",
     "question": "질량 보존의 법칙을 정립한 과학자는?",
@@ -767,7 +750,7 @@
     ]
   },
   {
-    "id": "science_hard_015",
+    "id": "science_hard_014",
     "category": "science",
     "difficulty": "hard",
     "question": "혈액 응고에 직접 관여하는 혈액 성분은?",
@@ -785,7 +768,41 @@
     ]
   },
   {
+    "id": "science_hard_015",
+    "category": "science",
+    "difficulty": "hard",
+    "question": "원자번호 79번 원소는?",
+    "choices": [
+      "은",
+      "금",
+      "백금",
+      "수은"
+    ],
+    "answerIndex": 1,
+    "explanation": "금(Au)의 원자번호는 79이다. 은은 47, 백금은 78, 수은은 80이다.",
+    "tags": [
+      "화학"
+    ]
+  },
+  {
     "id": "science_hell_001",
+    "category": "science",
+    "difficulty": "hell",
+    "question": "아보가드로 수에 가장 가까운 값은?",
+    "choices": [
+      "3.14 × 10²³",
+      "6.02 × 10²³",
+      "9.81 × 10²³",
+      "1.60 × 10¹⁹"
+    ],
+    "answerIndex": 1,
+    "explanation": "1몰에 들어 있는 입자 수는 약 6.02214 × 10²³개이다.",
+    "tags": [
+      "화학"
+    ]
+  },
+  {
+    "id": "science_hell_002",
     "category": "science",
     "difficulty": "hell",
     "question": "표준모형에서 강한 상호작용을 매개하는 입자는?",
@@ -803,7 +820,7 @@
     ]
   },
   {
-    "id": "science_hell_002",
+    "id": "science_hell_003",
     "category": "science",
     "difficulty": "hell",
     "question": "인체에서 가장 많은 비중을 차지하는 단백질은?",
@@ -821,7 +838,7 @@
     ]
   },
   {
-    "id": "science_hell_003",
+    "id": "science_hell_004",
     "category": "science",
     "difficulty": "hell",
     "question": "하이젠베르크 불확정성 원리에서 위치와 운동량 불확정성의 곱이 가지는 하한은?",
@@ -839,7 +856,7 @@
     ]
   },
   {
-    "id": "science_hell_004",
+    "id": "science_hell_005",
     "category": "science",
     "difficulty": "hell",
     "question": "플랑크 상수의 값에 가장 가까운 것은?",
@@ -857,7 +874,7 @@
     ]
   },
   {
-    "id": "science_hell_005",
+    "id": "science_hell_006",
     "category": "science",
     "difficulty": "hell",
     "question": "세포 호흡의 TCA 회로(크렙스 회로)가 일어나는 장소는?",
@@ -875,7 +892,7 @@
     ]
   },
   {
-    "id": "science_hell_006",
+    "id": "science_hell_007",
     "category": "science",
     "difficulty": "hell",
     "question": "광합성의 명반응이 일어나는 장소는?",
@@ -889,23 +906,6 @@
     "explanation": "명반응은 틸라코이드 막에서, 캘빈 회로(암반응)는 스트로마에서 일어난다.",
     "tags": [
       "생물"
-    ]
-  },
-  {
-    "id": "science_hell_007",
-    "category": "science",
-    "difficulty": "hell",
-    "question": "원자번호 79번 원소는?",
-    "choices": [
-      "은",
-      "금",
-      "백금",
-      "수은"
-    ],
-    "answerIndex": 1,
-    "explanation": "금(Au)의 원자번호는 79이다. 은은 47, 백금은 78, 수은은 80이다.",
-    "tags": [
-      "화학"
     ]
   },
   {

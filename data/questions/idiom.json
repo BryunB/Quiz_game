@@ -462,23 +462,6 @@
     "id": "idiom_normal_013",
     "category": "idiom",
     "difficulty": "normal",
-    "question": "'부화뇌동(附和雷同)'이 가리키는 태도는?",
-    "choices": [
-      "자기 소신을 끝까지 지킴",
-      "주관 없이 남이 하는 대로 따라감",
-      "천둥소리에 놀라 달아남",
-      "여럿이 뜻을 모아 협력함"
-    ],
-    "answerIndex": 1,
-    "explanation": "우렛소리에 맞춰 함께 울린다는 뜻으로, 줏대 없이 남을 따르는 태도를 이른다.",
-    "tags": [
-      "사자성어"
-    ]
-  },
-  {
-    "id": "idiom_normal_014",
-    "category": "idiom",
-    "difficulty": "normal",
     "question": "'다다익선(多多益善)'의 뜻은?",
     "choices": [
       "많으면 도리어 해롭다",
@@ -493,7 +476,7 @@
     ]
   },
   {
-    "id": "idiom_normal_015",
+    "id": "idiom_normal_014",
     "category": "idiom",
     "difficulty": "normal",
     "question": "'견물생심(見物生心)'의 뜻은?",
@@ -510,7 +493,41 @@
     ]
   },
   {
+    "id": "idiom_normal_015",
+    "category": "idiom",
+    "difficulty": "normal",
+    "question": "'와신상담(臥薪嘗膽)'이 뜻하는 것은?",
+    "choices": [
+      "편안한 잠자리에서 휴식함",
+      "복수를 위해 온갖 괴로움을 참고 견딤",
+      "쓴 약을 먹고 병을 고침",
+      "장작을 쌓아 겨울을 대비함"
+    ],
+    "answerIndex": 1,
+    "explanation": "섶에 눕고 쓸개를 맛본다는 뜻으로, 오나라 부차와 월나라 구천의 고사에서 유래했다.",
+    "tags": [
+      "고사성어"
+    ]
+  },
+  {
     "id": "idiom_hard_001",
+    "category": "idiom",
+    "difficulty": "hard",
+    "question": "'부화뇌동(附和雷同)'이 가리키는 태도는?",
+    "choices": [
+      "자기 소신을 끝까지 지킴",
+      "주관 없이 남이 하는 대로 따라감",
+      "천둥소리에 놀라 달아남",
+      "여럿이 뜻을 모아 협력함"
+    ],
+    "answerIndex": 1,
+    "explanation": "우렛소리에 맞춰 함께 울린다는 뜻으로, 줏대 없이 남을 따르는 태도를 이른다.",
+    "tags": [
+      "사자성어"
+    ]
+  },
+  {
+    "id": "idiom_hard_002",
     "category": "idiom",
     "difficulty": "hard",
     "question": "'권토중래(捲土重來)'의 뜻은?",
@@ -527,7 +544,7 @@
     ]
   },
   {
-    "id": "idiom_hard_002",
+    "id": "idiom_hard_003",
     "category": "idiom",
     "difficulty": "hard",
     "question": "'간담상조(肝膽相照)'의 뜻은?",
@@ -544,7 +561,7 @@
     ]
   },
   {
-    "id": "idiom_hard_003",
+    "id": "idiom_hard_004",
     "category": "idiom",
     "difficulty": "hard",
     "question": "'절차탁마(切磋琢磨)'가 가리키는 것은?",
@@ -561,7 +578,7 @@
     ]
   },
   {
-    "id": "idiom_hard_004",
+    "id": "idiom_hard_005",
     "category": "idiom",
     "difficulty": "hard",
     "question": "'백척간두(百尺竿頭)'가 뜻하는 상황은?",
@@ -578,7 +595,7 @@
     ]
   },
   {
-    "id": "idiom_hard_005",
+    "id": "idiom_hard_006",
     "category": "idiom",
     "difficulty": "hard",
     "question": "'각골난망(刻骨難忘)'의 뜻은?",
@@ -595,7 +612,7 @@
     ]
   },
   {
-    "id": "idiom_hard_006",
+    "id": "idiom_hard_007",
     "category": "idiom",
     "difficulty": "hard",
     "question": "'결초보은(結草報恩)'의 뜻은?",
@@ -612,7 +629,7 @@
     ]
   },
   {
-    "id": "idiom_hard_007",
+    "id": "idiom_hard_008",
     "category": "idiom",
     "difficulty": "hard",
     "question": "'낭중지추(囊中之錐)'가 뜻하는 것은?",
@@ -629,7 +646,7 @@
     ]
   },
   {
-    "id": "idiom_hard_008",
+    "id": "idiom_hard_009",
     "category": "idiom",
     "difficulty": "hard",
     "question": "'교각살우(矯角殺牛)'가 경계하는 것은?",
@@ -646,7 +663,7 @@
     ]
   },
   {
-    "id": "idiom_hard_009",
+    "id": "idiom_hard_010",
     "category": "idiom",
     "difficulty": "hard",
     "question": "'근묵자흑(近墨者黑)'의 뜻은?",
@@ -663,7 +680,7 @@
     ]
   },
   {
-    "id": "idiom_hard_010",
+    "id": "idiom_hard_011",
     "category": "idiom",
     "difficulty": "hard",
     "question": "'오월동주(吳越同舟)'가 뜻하는 상황은?",
@@ -680,7 +697,7 @@
     ]
   },
   {
-    "id": "idiom_hard_011",
+    "id": "idiom_hard_012",
     "category": "idiom",
     "difficulty": "hard",
     "question": "'토사구팽(兔死狗烹)'이 뜻하는 것은?",
@@ -692,23 +709,6 @@
     ],
     "answerIndex": 0,
     "explanation": "토끼를 잡고 나면 사냥개를 삶는다는 뜻으로, 한신의 고사로 널리 알려져 있다.",
-    "tags": [
-      "고사성어"
-    ]
-  },
-  {
-    "id": "idiom_hard_012",
-    "category": "idiom",
-    "difficulty": "hard",
-    "question": "'와신상담(臥薪嘗膽)'이 뜻하는 것은?",
-    "choices": [
-      "편안한 잠자리에서 휴식함",
-      "복수를 위해 온갖 괴로움을 참고 견딤",
-      "쓴 약을 먹고 병을 고침",
-      "장작을 쌓아 겨울을 대비함"
-    ],
-    "answerIndex": 1,
-    "explanation": "섶에 눕고 쓸개를 맛본다는 뜻으로, 오나라 부차와 월나라 구천의 고사에서 유래했다.",
     "tags": [
       "고사성어"
     ]

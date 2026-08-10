@@ -4,7 +4,13 @@
  * 모든 문자열 삽입은 escapeHtml 을 거치는 것을 원칙으로 한다.
  */
 
-/** HTML 특수문자 이스케이프 */
+/**
+ * HTML 특수문자 이스케이프.
+ *
+ * 현재 코드는 모든 문자열을 textContent 로만 넣으므로 호출부가 없다.
+ * 그럼에도 남겨 두는 이유: 앞으로 누군가 innerHTML 을 쓰게 된다면
+ * 반드시 이 함수를 거쳐야 한다는 안전장치이자 표식이다. (REVIEW R-11)
+ */
 export function escapeHtml(value) {
   return String(value ?? '')
     .replace(/&/g, '&amp;')
@@ -12,16 +18,6 @@ export function escapeHtml(value) {
     .replace(/>/g, '&gt;')
     .replace(/"/g, '&quot;')
     .replace(/'/g, '&#39;');
-}
-
-/** 컨테이너 안에서 셀렉터로 요소 찾기 */
-export function $(selector, root = document) {
-  return root.querySelector(selector);
-}
-
-/** 컨테이너 안에서 셀렉터로 요소 모두 찾기 (배열) */
-export function $$(selector, root = document) {
-  return Array.from(root.querySelectorAll(selector));
 }
 
 /**

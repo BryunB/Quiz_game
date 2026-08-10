@@ -23,9 +23,6 @@ export const DIFFICULTIES = [
 /** 1 세션당 출제 문제 수 (PRD §3.5) */
 export const QUESTIONS_PER_SESSION = 10;
 
-/** 선택지 개수 (4지 선다) */
-export const CHOICE_COUNT = 4;
-
 /** 콤보 관련 (PRD §3.6) — 3연속 정답부터 배율 적용, 상한 2.0배 */
 export const COMBO_START = 3;
 export const COMBO_STEP = 0.1;

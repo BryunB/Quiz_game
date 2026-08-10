@@ -490,6 +490,40 @@
     "id": "history_normal_014",
     "category": "history",
     "difficulty": "normal",
+    "question": "고구려의 전성기를 이끌며 영토를 크게 넓힌 왕은?",
+    "choices": [
+      "소수림왕",
+      "동명성왕",
+      "고국천왕",
+      "광개토대왕"
+    ],
+    "answerIndex": 3,
+    "explanation": "광개토대왕은 만주와 한반도 중부까지 영토를 확장했으며, 아들 장수왕이 이를 이어받았다.",
+    "tags": [
+      "고구려"
+    ]
+  },
+  {
+    "id": "history_normal_015",
+    "category": "history",
+    "difficulty": "normal",
+    "question": "발해를 건국한 인물은?",
+    "choices": [
+      "대무예",
+      "대흠무",
+      "걸사비우",
+      "대조영"
+    ],
+    "answerIndex": 3,
+    "explanation": "대조영은 698년 동모산에서 발해를 건국했으며 고왕으로 불린다.",
+    "tags": [
+      "발해"
+    ]
+  },
+  {
+    "id": "history_hard_001",
+    "category": "history",
+    "difficulty": "hard",
     "question": "훈민정음이 반포된 해는?",
     "choices": [
       "1418년",
@@ -505,24 +539,7 @@
     ]
   },
   {
-    "id": "history_normal_015",
-    "category": "history",
-    "difficulty": "normal",
-    "question": "고구려의 전성기를 이끌며 영토를 크게 넓힌 왕은?",
-    "choices": [
-      "소수림왕",
-      "동명성왕",
-      "고국천왕",
-      "광개토대왕"
-    ],
-    "answerIndex": 3,
-    "explanation": "광개토대왕은 만주와 한반도 중부까지 영토를 확장했으며, 아들 장수왕이 이를 이어받았다.",
-    "tags": [
-      "고구려"
-    ]
-  },
-  {
-    "id": "history_hard_001",
+    "id": "history_hard_002",
     "category": "history",
     "difficulty": "hard",
     "question": "조선 후기 실학자 중 『목민심서』를 저술한 인물은?",
@@ -537,23 +554,6 @@
     "tags": [
       "조선",
       "실학"
-    ]
-  },
-  {
-    "id": "history_hard_002",
-    "category": "history",
-    "difficulty": "hard",
-    "question": "발해를 건국한 인물은?",
-    "choices": [
-      "대무예",
-      "대흠무",
-      "걸사비우",
-      "대조영"
-    ],
-    "answerIndex": 3,
-    "explanation": "대조영은 698년 동모산에서 발해를 건국했으며 고왕으로 불린다.",
-    "tags": [
-      "발해"
     ]
   },
   {
@@ -681,7 +681,7 @@
     "id": "history_hard_010",
     "category": "history",
     "difficulty": "hard",
-    "question": "명량대첩에서 이순신이 이끈 조선 수군의 함선 수는?",
+    "question": "1597년 명량 해전에 실제로 참전한 조선 수군의 함선 수는?",
     "choices": [
       "12척",
       "23척",
@@ -689,7 +689,7 @@
       "13척"
     ],
     "answerIndex": 3,
-    "explanation": "이순신은 13척으로 일본 함대를 울돌목에서 격파했다. 장계의 '尙有十二'(아직 열두 척) 표현 때문에 12척으로도 널리 알려져 있다.",
+    "explanation": "장계를 올릴 당시에는 12척이었으나 이후 1척이 합류해, 실제 해전에는 13척이 참전한 것으로 본다. '尙有十二'(아직 열두 척이 있사옵고)라는 표현 탓에 12척으로도 널리 알려져 있다.",
     "tags": [
       "임진왜란"
     ]

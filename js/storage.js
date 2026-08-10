@@ -82,7 +82,12 @@ export function getScores() {
 
 /**
  * 점수 기록 추가. MAX_SCORE_RECORDS 초과 시 점수 낮은 순으로 정리한다.
- * @returns {string} 추가된 기록의 id
+ *
+ * 정리 과정에서 방금 추가한 기록이 잘려나갈 수 있다. 이때 화면이 "등록됨"이라고만
+ * 말하면 순위표에 없는 이유를 알 수 없으므로, 살아남았는지를 함께 돌려준다.
+ * (REVIEW R-06)
+ *
+ * @returns {{ id: string, kept: boolean }}
  */
 export function addScore(record) {
   const scores = getScores();
@@ -94,7 +99,11 @@ export function addScore(record) {
   }
 
   setJSON(KEYS.SCORES, scores);
-  return record.id;
+
+  return {
+    id: record.id,
+    kept: scores.some((s) => s.id === record.id),
+  };
 }
 
 /** 전체 기록 삭제 (PRD §4.7 F-07-5) */

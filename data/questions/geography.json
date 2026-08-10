@@ -490,23 +490,6 @@
     "id": "geography_normal_014",
     "category": "geography",
     "difficulty": "normal",
-    "question": "우리나라에서 가장 넓은 면적을 가진 광역자치단체는?",
-    "choices": [
-      "경기도",
-      "강원특별자치도",
-      "경상북도",
-      "전라남도"
-    ],
-    "answerIndex": 2,
-    "explanation": "경상북도가 약 19,000㎢로 가장 넓고, 강원특별자치도가 그다음이다.",
-    "tags": [
-      "한국지리"
-    ]
-  },
-  {
-    "id": "geography_normal_015",
-    "category": "geography",
-    "difficulty": "normal",
     "question": "일반적으로 세계에서 가장 긴 강으로 알려진 것은?",
     "choices": [
       "아마존강",
@@ -521,7 +504,41 @@
     ]
   },
   {
+    "id": "geography_normal_015",
+    "category": "geography",
+    "difficulty": "normal",
+    "question": "아프리카 대륙에서 가장 높은 산은?",
+    "choices": [
+      "케냐산",
+      "아틀라스산",
+      "루웬조리산",
+      "킬리만자로산"
+    ],
+    "answerIndex": 3,
+    "explanation": "탄자니아의 킬리만자로산은 해발 약 5,895m로 아프리카 최고봉이다.",
+    "tags": [
+      "세계지리"
+    ]
+  },
+  {
     "id": "geography_hard_001",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "우리나라에서 가장 넓은 면적을 가진 광역자치단체는?",
+    "choices": [
+      "경기도",
+      "강원특별자치도",
+      "경상북도",
+      "전라남도"
+    ],
+    "answerIndex": 2,
+    "explanation": "경상북도가 약 19,000㎢로 가장 넓고, 강원특별자치도가 그다음이다.",
+    "tags": [
+      "한국지리"
+    ]
+  },
+  {
+    "id": "geography_hard_002",
     "category": "geography",
     "difficulty": "hard",
     "question": "세계에서 가장 깊은 호수는?",
@@ -533,23 +550,6 @@
     ],
     "answerIndex": 2,
     "explanation": "러시아의 바이칼호는 최대 수심 약 1,642m로 세계에서 가장 깊은 호수이다.",
-    "tags": [
-      "세계지리"
-    ]
-  },
-  {
-    "id": "geography_hard_002",
-    "category": "geography",
-    "difficulty": "hard",
-    "question": "아프리카 대륙에서 가장 높은 산은?",
-    "choices": [
-      "케냐산",
-      "아틀라스산",
-      "루웬조리산",
-      "킬리만자로산"
-    ],
-    "answerIndex": 3,
-    "explanation": "탄자니아의 킬리만자로산은 해발 약 5,895m로 아프리카 최고봉이다.",
     "tags": [
       "세계지리"
     ]
@@ -643,23 +643,6 @@
     "id": "geography_hard_008",
     "category": "geography",
     "difficulty": "hard",
-    "question": "유럽에서 가장 긴 강은?",
-    "choices": [
-      "다뉴브강",
-      "볼가강",
-      "라인강",
-      "센강"
-    ],
-    "answerIndex": 1,
-    "explanation": "러시아를 흐르는 볼가강은 약 3,530km로 유럽에서 가장 길다.",
-    "tags": [
-      "세계지리"
-    ]
-  },
-  {
-    "id": "geography_hard_009",
-    "category": "geography",
-    "difficulty": "hard",
     "question": "안데스산맥이 뻗어 있는 대륙은?",
     "choices": [
       "북아메리카",
@@ -674,7 +657,7 @@
     ]
   },
   {
-    "id": "geography_hard_010",
+    "id": "geography_hard_009",
     "category": "geography",
     "difficulty": "hard",
     "question": "카스피해에 대한 설명으로 옳은 것은?",
@@ -691,7 +674,7 @@
     ]
   },
   {
-    "id": "geography_hard_011",
+    "id": "geography_hard_010",
     "category": "geography",
     "difficulty": "hard",
     "question": "미국에서 면적이 가장 넓은 주는?",
@@ -708,7 +691,7 @@
     ]
   },
   {
-    "id": "geography_hard_012",
+    "id": "geography_hard_011",
     "category": "geography",
     "difficulty": "hard",
     "question": "노르웨이 해안의 피오르 지형을 만든 주된 작용은?",
@@ -725,7 +708,7 @@
     ]
   },
   {
-    "id": "geography_hard_013",
+    "id": "geography_hard_012",
     "category": "geography",
     "difficulty": "hard",
     "question": "히말라야산맥이 위치한 대륙은?",
@@ -742,7 +725,7 @@
     ]
   },
   {
-    "id": "geography_hard_014",
+    "id": "geography_hard_013",
     "category": "geography",
     "difficulty": "hard",
     "question": "나이아가라 폭포가 걸쳐 있는 두 나라는?",
@@ -759,7 +742,7 @@
     ]
   },
   {
-    "id": "geography_hard_015",
+    "id": "geography_hard_014",
     "category": "geography",
     "difficulty": "hard",
     "question": "본초자오선(경도 0도)의 기준이 되는 곳은?",
@@ -776,7 +759,41 @@
     ]
   },
   {
+    "id": "geography_hard_015",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "발트 3국에 속하지 않는 나라는?",
+    "choices": [
+      "에스토니아",
+      "라트비아",
+      "핀란드",
+      "리투아니아"
+    ],
+    "answerIndex": 2,
+    "explanation": "발트 3국은 에스토니아·라트비아·리투아니아이며 핀란드는 북유럽 국가로 분류한다.",
+    "tags": [
+      "세계지리"
+    ]
+  },
+  {
     "id": "geography_hell_001",
+    "category": "geography",
+    "difficulty": "hell",
+    "question": "유럽에서 가장 긴 강은?",
+    "choices": [
+      "다뉴브강",
+      "볼가강",
+      "라인강",
+      "센강"
+    ],
+    "answerIndex": 1,
+    "explanation": "러시아를 흐르는 볼가강은 약 3,530km로 유럽에서 가장 길다.",
+    "tags": [
+      "세계지리"
+    ]
+  },
+  {
+    "id": "geography_hell_002",
     "category": "geography",
     "difficulty": "hell",
     "question": "'리아스식 해안'이라는 명칭의 유래가 된 지역은?",
@@ -793,7 +810,7 @@
     ]
   },
   {
-    "id": "geography_hell_002",
+    "id": "geography_hell_003",
     "category": "geography",
     "difficulty": "hell",
     "question": "지표면에서 해발 고도가 가장 낮은 육지 지점은?",
@@ -810,7 +827,7 @@
     ]
   },
   {
-    "id": "geography_hell_003",
+    "id": "geography_hell_004",
     "category": "geography",
     "difficulty": "hell",
     "question": "낙차 기준으로 세계에서 가장 높은 폭포는?",
@@ -827,7 +844,7 @@
     ]
   },
   {
-    "id": "geography_hell_004",
+    "id": "geography_hell_005",
     "category": "geography",
     "difficulty": "hell",
     "question": "남아프리카공화국의 행정 수도는?",
@@ -845,7 +862,7 @@
     ]
   },
   {
-    "id": "geography_hell_005",
+    "id": "geography_hell_006",
     "category": "geography",
     "difficulty": "hell",
     "question": "볼리비아의 헌법상 수도는?",
@@ -863,7 +880,7 @@
     ]
   },
   {
-    "id": "geography_hell_006",
+    "id": "geography_hell_007",
     "category": "geography",
     "difficulty": "hell",
     "question": "세계에서 가장 긴 산맥은?",
@@ -880,7 +897,7 @@
     ]
   },
   {
-    "id": "geography_hell_007",
+    "id": "geography_hell_008",
     "category": "geography",
     "difficulty": "hell",
     "question": "세계에서 가장 깊은 해구로 알려진 곳은?",
@@ -897,7 +914,7 @@
     ]
   },
   {
-    "id": "geography_hell_008",
+    "id": "geography_hell_009",
     "category": "geography",
     "difficulty": "hell",
     "question": "마오리어로 뉴질랜드를 뜻하는 이름은?",
@@ -914,7 +931,7 @@
     ]
   },
   {
-    "id": "geography_hell_009",
+    "id": "geography_hell_010",
     "category": "geography",
     "difficulty": "hell",
     "question": "아프리카에서 가장 넓은 호수는?",
@@ -931,7 +948,7 @@
     ]
   },
   {
-    "id": "geography_hell_010",
+    "id": "geography_hell_011",
     "category": "geography",
     "difficulty": "hell",
     "question": "카자흐스탄의 수도는?",
@@ -942,14 +959,14 @@
       "비슈케크"
     ],
     "answerIndex": 0,
-    "explanation": "1997년 알마티에서 아스타나로 천도했다. 타슈켄트는 우즈베키스탄, 비슈케크는 키르기스스탄의 수도이다.",
+    "explanation": "1997년 알마티에서 아스타나로 천도했다. 2019~2022년에는 '누르술탄'으로 불렸다가 2022년 아스타나로 되돌아왔다. 타슈켄트는 우즈베키스탄, 비슈케크는 키르기스스탄의 수도이다.",
     "tags": [
       "세계지리",
       "수도"
     ]
   },
   {
-    "id": "geography_hell_011",
+    "id": "geography_hell_012",
     "category": "geography",
     "difficulty": "hell",
     "question": "2006년 양곤에서 천도한 미얀마의 행정 수도는?",
@@ -964,23 +981,6 @@
     "tags": [
       "세계지리",
       "수도"
-    ]
-  },
-  {
-    "id": "geography_hell_012",
-    "category": "geography",
-    "difficulty": "hell",
-    "question": "발트 3국에 속하지 않는 나라는?",
-    "choices": [
-      "에스토니아",
-      "라트비아",
-      "핀란드",
-      "리투아니아"
-    ],
-    "answerIndex": 2,
-    "explanation": "발트 3국은 에스토니아·라트비아·리투아니아이며 핀란드는 북유럽 국가로 분류한다.",
-    "tags": [
-      "세계지리"
     ]
   },
   {

@@ -111,14 +111,25 @@ export function render(container, { categoryId, difficultyId }) {
   feedback.append(feedbackTitle, feedbackDetail, feedbackExplanation, nextBtn);
 
   /* ---------- 나가기 확인 모달 (F-04-6) ---------- */
+  // 스크린리더가 "대화상자"로 인식하도록 role·aria 를 부여하고,
+  // 열려 있는 동안 포커스가 모달 밖으로 새지 않게 가둔다. (REVIEW R-05)
   const modal = document.createElement('div');
   modal.className = 'modal hidden';
+  modal.setAttribute('role', 'dialog');
+  modal.setAttribute('aria-modal', 'true');
+  modal.setAttribute('aria-labelledby', 'exit-modal-title');
 
   const modalBox = document.createElement('div');
   modalBox.className = 'modal-box';
 
   const modalText = document.createElement('p');
+  modalText.id = 'exit-modal-title';
   modalText.textContent = '지금 나가면 진행 상황이 사라집니다. 나갈까요?';
+
+  // 타이머가 멈추지 않는다는 사실을 미리 알린다. (REVIEW R-02)
+  const modalHint = document.createElement('p');
+  modalHint.className = 'modal-hint';
+  modalHint.textContent = '⏱ 고민하는 동안에도 제한 시간은 계속 흐릅니다.';
 
   const modalActions = document.createElement('div');
   modalActions.className = 'actions';
@@ -132,24 +143,38 @@ export function render(container, { categoryId, difficultyId }) {
   cancelExitBtn.textContent = '계속하기';
 
   modalActions.append(confirmExitBtn, cancelExitBtn);
-  modalBox.append(modalText, modalActions);
+  modalBox.append(modalText, modalHint, modalActions);
   modal.append(modalBox);
 
-  screen.append(topBar, progressBar, statusRow, questionEl, choiceList, feedback, keyHint, modal);
-  container.append(screen);
+  screen.append(topBar, progressBar, statusRow, questionEl, choiceList, feedback, keyHint);
+
+  // 모달은 .screen 바깥에 붙인다. position:fixed 는 조상에 transform 이 걸리면
+  // 그 조상 기준으로 배치되는데, .screen 에는 등장 애니메이션이 있다. (REVIEW R-13)
+  container.append(screen, modal);
 
   /* ---------- 나가기 흐름 ---------- */
+  //
+  // 모달이 열려 있어도 타이머는 멈추지 않는다. (REVIEW R-02)
+  // 남은 시간이 곧 점수(시간 보너스)인 게임이라, 모달로 시간을 멈출 수 있으면
+  // 열고 닫기를 반복해 무제한으로 생각할 수 있는 점수 악용 통로가 된다.
+  // 대신 모달 안에 "시간이 계속 흐른다"는 사실을 명시해 사용자를 놀라게 하지 않는다.
+  //
+  function openExitModal() {
+    modal.classList.remove('hidden');
+    cancelExitBtn.focus(); // 기본 포커스는 안전한 쪽("계속하기")에 둔다
+  }
+
+  function closeExitModal() {
+    modal.classList.add('hidden');
+    // 모달을 보는 사이 시간이 초과됐다면 피드백이 떠 있으므로 그쪽으로,
+    // 아니면 모달을 연 버튼으로 포커스를 되돌린다.
+    if (state.isAnsweredCurrent()) nextBtn.focus();
+    else exitBtn.focus();
+  }
+
   cleanups.push(
-    on(exitBtn, 'click', () => {
-      // 모달을 띄우는 동안 타이머를 멈춘다 (모달 뒤에서 시간이 흐르면 안 됨)
-      if (timer) timer.stop();
-      modal.classList.remove('hidden');
-    }),
-    on(cancelExitBtn, 'click', () => {
-      modal.classList.add('hidden');
-      // 이미 답한 문제면 타이머를 되살리지 않는다.
-      if (!state.isAnsweredCurrent()) restartTimerForCurrentQuestion();
-    }),
+    on(exitBtn, 'click', openExitModal),
+    on(cancelExitBtn, 'click', closeExitModal),
     on(confirmExitBtn, 'click', () => {
       stopTimer();
       state.abortSession();
@@ -176,17 +201,6 @@ export function render(container, { categoryId, difficultyId }) {
     stopTimer();
     timer = createTimer({
       duration: difficulty.timeLimit,
-      onTick: updateTimerDisplay,
-      onExpire: () => handleAnswer(null),
-    });
-    timer.start();
-  }
-
-  /** 모달 취소 후 남은 시간으로 타이머 재개 */
-  function restartTimerForCurrentQuestion() {
-    const remaining = timer ? timer.getRemaining() : difficulty.timeLimit;
-    timer = createTimer({
-      duration: remaining,
       onTick: updateTimerDisplay,
       onExpire: () => handleAnswer(null),
     });
@@ -270,7 +284,10 @@ export function render(container, { categoryId, difficultyId }) {
     // 마지막 문제면 "결과 보기" (F-05-5)
     nextBtn.textContent = state.isLastQuestion() ? '결과 보기 →' : '다음 문제 →';
     feedback.classList.remove('hidden');
-    nextBtn.focus();
+
+    // 모달이 열린 채 시간이 초과된 경우, 포커스를 모달 밖으로 빼앗지 않는다.
+    // (모달을 닫을 때 closeExitModal 이 nextBtn 으로 옮겨 준다)
+    if (modal.classList.contains('hidden')) nextBtn.focus();
   }
 
   cleanups.push(
@@ -297,12 +314,23 @@ export function render(container, { categoryId, difficultyId }) {
 
       if (event.key === 'Escape') {
         event.preventDefault();
-        if (isModalOpen) cancelExitBtn.click();
-        else exitBtn.click();
+        if (isModalOpen) closeExitModal();
+        else openExitModal();
         return;
       }
 
-      if (isModalOpen) return;
+      if (isModalOpen) {
+        // 포커스 트랩 — Tab 이 모달 밖으로 빠져나가지 않게 두 버튼 사이를 순환시킨다.
+        if (event.key === 'Tab') {
+          event.preventDefault();
+          const focusables = [confirmExitBtn, cancelExitBtn];
+          const current = focusables.indexOf(event.target);
+          const offset = event.shiftKey ? -1 : 1;
+          const nextIndex = (current + offset + focusables.length) % focusables.length;
+          focusables[current === -1 ? 0 : nextIndex].focus();
+        }
+        return;
+      }
 
       if (event.key === 'Enter') {
         // 버튼에 포커스가 있으면 브라우저가 알아서 클릭하므로 중복 처리하지 않는다.

@@ -1,0 +1,1022 @@
+[
+  {
+    "id": "idiom_easy_001",
+    "category": "idiom",
+    "difficulty": "easy",
+    "question": "'새옹지마(塞翁之馬)'의 뜻으로 알맞은 것은?",
+    "choices": [
+      "인생의 길흉화복은 예측하기 어렵다",
+      "매우 위태로운 상황이다",
+      "작은 일에 크게 화를 낸다",
+      "친구 사이의 두터운 우정"
+    ],
+    "answerIndex": 0,
+    "explanation": "변방 노인의 말 이야기에서 유래하여, 복이 화가 되고 화가 복이 되는 세상사를 뜻한다.",
+    "tags": [
+      "고사성어"
+    ]
+  },
+  {
+    "id": "idiom_easy_002",
+    "category": "idiom",
+    "difficulty": "easy",
+    "question": "'일석이조(一石二鳥)'의 뜻은?",
+    "choices": [
+      "혼자서 두 가지 일을 함",
+      "한 가지 일로 두 가지 이익을 얻음",
+      "두 사람이 힘을 합침",
+      "돌을 던져 새를 쫓음"
+    ],
+    "answerIndex": 1,
+    "explanation": "돌 하나를 던져 새 두 마리를 잡는다는 뜻으로, 한 번의 노력으로 두 가지 성과를 거둠을 이른다.",
+    "tags": [
+      "고사성어"
+    ]
+  },
+  {
+    "id": "idiom_easy_003",
+    "category": "idiom",
+    "difficulty": "easy",
+    "question": "'작심삼일(作心三日)'이 뜻하는 것은?",
+    "choices": [
+      "사흘 만에 큰일을 이룸",
+      "세 사람이 마음을 모음",
+      "결심이 사흘을 가지 못함",
+      "사흘 동안 깊이 생각함"
+    ],
+    "answerIndex": 2,
+    "explanation": "단단히 먹은 마음이 사흘을 넘기지 못한다는 뜻이다.",
+    "tags": [
+      "사자성어"
+    ]
+  },
+  {
+    "id": "idiom_easy_004",
+    "category": "idiom",
+    "difficulty": "easy",
+    "question": "'십중팔구(十中八九)'의 뜻은?",
+    "choices": [
+      "열 사람 중 여덟은 반대함",
+      "여덟아홉 번 실패함",
+      "열 가지 중 하나만 옳음",
+      "열에 여덟아홉, 거의 대부분"
+    ],
+    "answerIndex": 3,
+    "explanation": "열 가운데 여덟이나 아홉이라는 뜻으로, 거의 틀림없음을 이른다.",
+    "tags": [
+      "사자성어"
+    ]
+  },
+  {
+    "id": "idiom_easy_005",
+    "category": "idiom",
+    "difficulty": "easy",
+    "question": "'이심전심(以心傳心)'의 뜻은?",
+    "choices": [
+      "말하지 않아도 마음이 서로 통함",
+      "마음을 굳게 다잡음",
+      "두 마음을 품음",
+      "마음을 바꾸어 먹음"
+    ],
+    "answerIndex": 0,
+    "explanation": "마음에서 마음으로 전한다는 뜻으로, 굳이 말하지 않아도 서로 통함을 이른다.",
+    "tags": [
+      "고사성어"
+    ]
+  },
+  {
+    "id": "idiom_easy_006",
+    "category": "idiom",
+    "difficulty": "easy",
+    "question": "'유비무환(有備無患)'의 뜻은?",
+    "choices": [
+      "걱정이 많으면 준비도 많다",
+      "미리 준비하면 걱정할 것이 없다",
+      "준비 없이 나서면 용감하다",
+      "근심이 없으면 발전도 없다"
+    ],
+    "answerIndex": 1,
+    "explanation": "『서경』에서 유래한 말로, 대비가 되어 있으면 근심이 없다는 뜻이다.",
+    "tags": [
+      "고사성어"
+    ]
+  },
+  {
+    "id": "idiom_easy_007",
+    "category": "idiom",
+    "difficulty": "easy",
+    "question": "'대기만성(大器晩成)'의 뜻은?",
+    "choices": [
+      "큰 그릇은 쉽게 깨진다",
+      "그릇이 크면 담을 것도 많다",
+      "큰 인물은 늦게 이루어진다",
+      "늦게 시작하면 실패한다"
+    ],
+    "answerIndex": 2,
+    "explanation": "『노자』에서 유래한 말로, 큰 인물은 오랜 시간이 걸려 완성됨을 이른다.",
+    "tags": [
+      "고사성어"
+    ]
+  },
+  {
+    "id": "idiom_easy_008",
+    "category": "idiom",
+    "difficulty": "easy",
+    "question": "'죽마고우(竹馬故友)'가 가리키는 사이는?",
+    "choices": [
+      "스승과 제자 사이",
+      "이해관계로 맺어진 사이",
+      "우연히 만난 사이",
+      "어릴 때부터 함께 자란 벗"
+    ],
+    "answerIndex": 3,
+    "explanation": "대나무 말을 타고 놀던 옛 친구라는 뜻으로, 어릴 적부터의 벗을 이른다.",
+    "tags": [
+      "고사성어"
+    ]
+  },
+  {
+    "id": "idiom_easy_009",
+    "category": "idiom",
+    "difficulty": "easy",
+    "question": "'자업자득(自業自得)'의 뜻은?",
+    "choices": [
+      "자기가 한 일의 결과를 자기가 받음",
+      "스스로 일을 만들어 성공함",
+      "남의 일을 대신 떠맡음",
+      "혼자 힘으로 재산을 모음"
+    ],
+    "answerIndex": 0,
+    "explanation": "자기가 지은 업의 결과를 자기가 받는다는 불교 용어에서 나왔다.",
+    "tags": [
+      "사자성어"
+    ]
+  },
+  {
+    "id": "idiom_easy_010",
+    "category": "idiom",
+    "difficulty": "easy",
+    "question": "'동고동락(同苦同樂)'의 뜻은?",
+    "choices": [
+      "즐거움만 함께 나눔",
+      "괴로움과 즐거움을 함께함",
+      "고통을 홀로 견딤",
+      "같은 곳에서 태어남"
+    ],
+    "answerIndex": 1,
+    "explanation": "괴로움도 즐거움도 함께한다는 뜻이다.",
+    "tags": [
+      "사자성어"
+    ]
+  },
+  {
+    "id": "idiom_easy_011",
+    "category": "idiom",
+    "difficulty": "easy",
+    "question": "'안하무인(眼下無人)'이 가리키는 태도는?",
+    "choices": [
+      "눈이 나빠 사람을 못 알아봄",
+      "겸손하여 자신을 낮춤",
+      "방자하여 남을 업신여김",
+      "사람을 가려 사귐"
+    ],
+    "answerIndex": 2,
+    "explanation": "눈 아래에 사람이 없다는 뜻으로, 교만하여 남을 깔보는 태도를 이른다.",
+    "tags": [
+      "사자성어"
+    ]
+  },
+  {
+    "id": "idiom_easy_012",
+    "category": "idiom",
+    "difficulty": "easy",
+    "question": "'금상첨화(錦上添花)'의 뜻은?",
+    "choices": [
+      "겉만 화려하고 속은 비어 있음",
+      "꽃이 피고 지듯 덧없음",
+      "비단옷을 입고 밤길을 감",
+      "좋은 일에 또 좋은 일이 더해짐"
+    ],
+    "answerIndex": 3,
+    "explanation": "비단 위에 꽃을 더한다는 뜻으로, 좋은 것에 더 좋은 것이 보태짐을 이른다.",
+    "tags": [
+      "고사성어"
+    ]
+  },
+  {
+    "id": "idiom_easy_013",
+    "category": "idiom",
+    "difficulty": "easy",
+    "question": "'우왕좌왕(右往左往)'이 뜻하는 모습은?",
+    "choices": [
+      "갈피를 못 잡고 이리저리 헤맴",
+      "차분히 순서를 지킴",
+      "좌우를 살펴 신중히 행동함",
+      "앞장서서 길을 이끔"
+    ],
+    "answerIndex": 0,
+    "explanation": "오른쪽으로 갔다 왼쪽으로 갔다 하며 갈팡질팡하는 모습을 이른다.",
+    "tags": [
+      "사자성어"
+    ]
+  },
+  {
+    "id": "idiom_easy_014",
+    "category": "idiom",
+    "difficulty": "easy",
+    "question": "'백발백중(百發百中)'의 뜻은?",
+    "choices": [
+      "백 번 쏘아 한 번 맞음",
+      "쏘는 족족 다 맞음",
+      "백 사람 중 백 사람이 반대함",
+      "백 번 실패한 뒤 성공함"
+    ],
+    "answerIndex": 1,
+    "explanation": "백 번 쏘아 백 번 다 맞힌다는 뜻으로, 예상이나 계획이 모두 들어맞음도 이른다.",
+    "tags": [
+      "사자성어"
+    ]
+  },
+  {
+    "id": "idiom_easy_015",
+    "category": "idiom",
+    "difficulty": "easy",
+    "question": "'천고마비(天高馬肥)'가 가리키는 계절은?",
+    "choices": [
+      "봄",
+      "여름",
+      "가을",
+      "겨울"
+    ],
+    "answerIndex": 2,
+    "explanation": "하늘이 높고 말이 살찐다는 뜻으로, 풍요로운 가을을 이르는 말이다.",
+    "tags": [
+      "고사성어"
+    ]
+  },
+  {
+    "id": "idiom_normal_001",
+    "category": "idiom",
+    "difficulty": "normal",
+    "question": "'과유불급(過猶不及)'의 뜻은?",
+    "choices": [
+      "지나쳐야 비로소 이룬다",
+      "지나친 것은 모자란 것과 같다",
+      "부족해도 뜻이 있으면 된다",
+      "넘치는 것이 모자란 것보다 낫다"
+    ],
+    "answerIndex": 1,
+    "explanation": "『논어』에서 유래한 말로, 정도를 지나침은 미치지 못함과 같다는 뜻이다.",
+    "tags": [
+      "논어"
+    ]
+  },
+  {
+    "id": "idiom_normal_002",
+    "category": "idiom",
+    "difficulty": "normal",
+    "question": "'오리무중(五里霧中)'이 뜻하는 상황은?",
+    "choices": [
+      "먼 길을 홀로 떠나는 상태",
+      "여럿이 뜻을 모으는 상태",
+      "일의 갈피를 잡을 수 없는 상태",
+      "위험이 코앞에 닥친 상태"
+    ],
+    "answerIndex": 2,
+    "explanation": "오 리에 걸친 짙은 안개 속에 있다는 뜻으로, 방향이나 갈피를 잡지 못함을 이른다.",
+    "tags": [
+      "고사성어"
+    ]
+  },
+  {
+    "id": "idiom_normal_003",
+    "category": "idiom",
+    "difficulty": "normal",
+    "question": "'고진감래(苦盡甘來)'의 뜻은?",
+    "choices": [
+      "즐거움 뒤에는 반드시 고통이 옴",
+      "쓴 것과 단 것을 함께 맛봄",
+      "고생을 모르고 자람",
+      "고생 끝에 즐거움이 옴"
+    ],
+    "answerIndex": 3,
+    "explanation": "쓴 것이 다하면 단 것이 온다는 뜻이다.",
+    "tags": [
+      "고사성어"
+    ]
+  },
+  {
+    "id": "idiom_normal_004",
+    "category": "idiom",
+    "difficulty": "normal",
+    "question": "'사면초가(四面楚歌)'가 뜻하는 처지는?",
+    "choices": [
+      "사방이 적으로 둘러싸여 고립된 처지",
+      "사방에서 도움을 받는 처지",
+      "노래로 마음을 달래는 처지",
+      "네 방향으로 길이 열린 처지"
+    ],
+    "answerIndex": 0,
+    "explanation": "항우가 사방에서 초나라 노래를 듣고 초나라 군사가 모두 항복했음을 안 고사에서 유래했다.",
+    "tags": [
+      "고사성어"
+    ]
+  },
+  {
+    "id": "idiom_normal_005",
+    "category": "idiom",
+    "difficulty": "normal",
+    "question": "'전화위복(轉禍爲福)'의 뜻은?",
+    "choices": [
+      "복이 화로 바뀜",
+      "화가 바뀌어 오히려 복이 됨",
+      "화와 복이 번갈아 옴",
+      "복을 빌어 화를 물리침"
+    ],
+    "answerIndex": 1,
+    "explanation": "재앙이 계기가 되어 도리어 좋은 결과를 얻음을 이른다.",
+    "tags": [
+      "고사성어"
+    ]
+  },
+  {
+    "id": "idiom_normal_006",
+    "category": "idiom",
+    "difficulty": "normal",
+    "question": "'온고지신(溫故知新)'의 뜻은?",
+    "choices": [
+      "옛것을 버리고 새것을 좇음",
+      "새것을 익혀 옛것을 고침",
+      "옛것을 익혀 새것을 앎",
+      "옛 친구를 다시 만남"
+    ],
+    "answerIndex": 2,
+    "explanation": "『논어』에서 유래했으며, 옛것을 연구해 거기서 새로운 지식을 얻음을 뜻한다.",
+    "tags": [
+      "논어"
+    ]
+  },
+  {
+    "id": "idiom_normal_007",
+    "category": "idiom",
+    "difficulty": "normal",
+    "question": "'청출어람(靑出於藍)'이 가리키는 것은?",
+    "choices": [
+      "스승의 은혜가 하늘 같음",
+      "푸른색을 가장 귀히 여김",
+      "같은 스승 밑에서 배움",
+      "제자가 스승보다 뛰어남"
+    ],
+    "answerIndex": 3,
+    "explanation": "쪽에서 나온 물감이 쪽보다 더 푸르다는 뜻으로, 『순자』에서 유래했다.",
+    "tags": [
+      "고사성어"
+    ]
+  },
+  {
+    "id": "idiom_normal_008",
+    "category": "idiom",
+    "difficulty": "normal",
+    "question": "'조삼모사(朝三暮四)'가 비판하는 것은?",
+    "choices": [
+      "눈앞의 차이에 속아 결과가 같음을 모름",
+      "아침저녁으로 부지런히 일함",
+      "하루에 네 번 식사함",
+      "아침과 저녁의 마음이 다름"
+    ],
+    "answerIndex": 0,
+    "explanation": "원숭이에게 도토리를 아침 세 개·저녁 네 개로 준다 하니 화내다가, 아침 네 개·저녁 세 개라 하니 기뻐했다는 고사에서 유래했다.",
+    "tags": [
+      "고사성어"
+    ]
+  },
+  {
+    "id": "idiom_normal_009",
+    "category": "idiom",
+    "difficulty": "normal",
+    "question": "'타산지석(他山之石)'의 뜻은?",
+    "choices": [
+      "남의 산에서 돌을 훔쳐 옴",
+      "남의 허물도 자기 수양의 거울로 삼음",
+      "남의 것은 무조건 좋아 보임",
+      "돌처럼 굳은 의지를 가짐"
+    ],
+    "answerIndex": 1,
+    "explanation": "다른 산의 거친 돌도 자기 옥을 가는 데 쓸 수 있다는 뜻으로, 『시경』에서 유래했다.",
+    "tags": [
+      "고사성어"
+    ]
+  },
+  {
+    "id": "idiom_normal_010",
+    "category": "idiom",
+    "difficulty": "normal",
+    "question": "'형설지공(螢雪之功)'이 가리키는 것은?",
+    "choices": [
+      "눈 오는 날의 아름다운 경치",
+      "여름과 겨울을 견디는 인내",
+      "반딧불과 눈빛으로 공부해 이룬 성취",
+      "밝은 등불 아래에서의 잔치"
+    ],
+    "answerIndex": 2,
+    "explanation": "가난하여 반딧불과 눈빛으로 글을 읽었다는 고사에서 유래해, 고생하며 공부한 보람을 뜻한다.",
+    "tags": [
+      "고사성어"
+    ]
+  },
+  {
+    "id": "idiom_normal_011",
+    "category": "idiom",
+    "difficulty": "normal",
+    "question": "'감언이설(甘言利說)'이 가리키는 말은?",
+    "choices": [
+      "달콤한 음식에 대한 이야기",
+      "이치에 꼭 맞는 옳은 말",
+      "귀에 거슬리는 바른 충고",
+      "비위를 맞추며 이로운 조건만 내세우는 말"
+    ],
+    "answerIndex": 3,
+    "explanation": "달콤한 말과 이로운 조건으로 남을 꾀는 말을 이른다.",
+    "tags": [
+      "사자성어"
+    ]
+  },
+  {
+    "id": "idiom_normal_012",
+    "category": "idiom",
+    "difficulty": "normal",
+    "question": "'침소봉대(針小棒大)'의 뜻은?",
+    "choices": [
+      "작은 일을 크게 부풀려 말함",
+      "바늘과 몽둥이를 함께 씀",
+      "큰일을 작게 줄여 말함",
+      "작은 것부터 차근히 해 나감"
+    ],
+    "answerIndex": 0,
+    "explanation": "바늘만 한 것을 몽둥이만 하다고 한다는 뜻이다.",
+    "tags": [
+      "사자성어"
+    ]
+  },
+  {
+    "id": "idiom_normal_013",
+    "category": "idiom",
+    "difficulty": "normal",
+    "question": "'부화뇌동(附和雷同)'이 가리키는 태도는?",
+    "choices": [
+      "자기 소신을 끝까지 지킴",
+      "주관 없이 남이 하는 대로 따라감",
+      "천둥소리에 놀라 달아남",
+      "여럿이 뜻을 모아 협력함"
+    ],
+    "answerIndex": 1,
+    "explanation": "우렛소리에 맞춰 함께 울린다는 뜻으로, 줏대 없이 남을 따르는 태도를 이른다.",
+    "tags": [
+      "사자성어"
+    ]
+  },
+  {
+    "id": "idiom_normal_014",
+    "category": "idiom",
+    "difficulty": "normal",
+    "question": "'다다익선(多多益善)'의 뜻은?",
+    "choices": [
+      "많으면 도리어 해롭다",
+      "적을수록 귀하다",
+      "많을수록 더욱 좋다",
+      "많고 적음을 가리지 않는다"
+    ],
+    "answerIndex": 2,
+    "explanation": "한나라 한신이 병사는 많을수록 좋다고 한 고사에서 유래했다.",
+    "tags": [
+      "고사성어"
+    ]
+  },
+  {
+    "id": "idiom_normal_015",
+    "category": "idiom",
+    "difficulty": "normal",
+    "question": "'견물생심(見物生心)'의 뜻은?",
+    "choices": [
+      "물건을 보면 그 값을 헤아림",
+      "마음을 보면 사람을 안다",
+      "보지 않으면 마음도 없다",
+      "물건을 보면 갖고 싶은 욕심이 생김"
+    ],
+    "answerIndex": 3,
+    "explanation": "실제로 눈으로 보면 그것을 가지고 싶은 마음이 생긴다는 뜻이다.",
+    "tags": [
+      "사자성어"
+    ]
+  },
+  {
+    "id": "idiom_hard_001",
+    "category": "idiom",
+    "difficulty": "hard",
+    "question": "'권토중래(捲土重來)'의 뜻은?",
+    "choices": [
+      "고향으로 영영 돌아가지 못함",
+      "흙먼지를 일으키며 도망침",
+      "실패 후 힘을 길러 다시 도전함",
+      "땅을 갈아 농사에 힘씀"
+    ],
+    "answerIndex": 2,
+    "explanation": "흙먼지를 말아 일으키며 다시 온다는 뜻으로, 패배를 딛고 세력을 회복해 재기함을 이른다.",
+    "tags": [
+      "고사성어"
+    ]
+  },
+  {
+    "id": "idiom_hard_002",
+    "category": "idiom",
+    "difficulty": "hard",
+    "question": "'간담상조(肝膽相照)'의 뜻은?",
+    "choices": [
+      "매우 놀라 간이 서늘해짐",
+      "속마음을 끝내 숨김",
+      "서로 헐뜯고 다툼",
+      "서로 마음을 터놓고 친하게 지냄"
+    ],
+    "answerIndex": 3,
+    "explanation": "간과 쓸개를 서로 내보인다는 뜻으로, 진심을 터놓는 깊은 사귐을 이른다.",
+    "tags": [
+      "고사성어"
+    ]
+  },
+  {
+    "id": "idiom_hard_003",
+    "category": "idiom",
+    "difficulty": "hard",
+    "question": "'절차탁마(切磋琢磨)'가 가리키는 것은?",
+    "choices": [
+      "옥을 다듬듯 학문과 덕행을 갈고닦음",
+      "칼을 갈아 복수를 준비함",
+      "물건을 정교하게 만들어 파는 일",
+      "돌을 깎아 조각을 만드는 기술"
+    ],
+    "answerIndex": 0,
+    "explanation": "『시경』에서 유래했으며, 옥돌을 자르고 갈고 쪼고 닦듯 학문과 인격을 수양함을 뜻한다.",
+    "tags": [
+      "고사성어"
+    ]
+  },
+  {
+    "id": "idiom_hard_004",
+    "category": "idiom",
+    "difficulty": "hard",
+    "question": "'백척간두(百尺竿頭)'가 뜻하는 상황은?",
+    "choices": [
+      "높은 자리에 올라 뜻을 이룸",
+      "몹시 위태롭고 어려운 지경",
+      "긴 장대로 높은 곳을 재는 일",
+      "오랜 세월 한자리를 지킴"
+    ],
+    "answerIndex": 1,
+    "explanation": "백 자나 되는 장대 끝에 서 있다는 뜻으로, 극히 위태로운 처지를 이른다.",
+    "tags": [
+      "고사성어"
+    ]
+  },
+  {
+    "id": "idiom_hard_005",
+    "category": "idiom",
+    "difficulty": "hard",
+    "question": "'각골난망(刻骨難忘)'의 뜻은?",
+    "choices": [
+      "원한을 뼈에 새겨 반드시 갚음",
+      "뼈를 깎는 고통을 견딤",
+      "은혜를 뼈에 새겨 잊지 못함",
+      "지난 일을 모두 잊어버림"
+    ],
+    "answerIndex": 2,
+    "explanation": "남에게 입은 은혜가 뼈에 새겨질 만큼 커서 잊기 어렵다는 뜻이다.",
+    "tags": [
+      "사자성어"
+    ]
+  },
+  {
+    "id": "idiom_hard_006",
+    "category": "idiom",
+    "difficulty": "hard",
+    "question": "'결초보은(結草報恩)'의 뜻은?",
+    "choices": [
+      "풀을 엮어 집을 지음",
+      "은혜를 원수로 갚음",
+      "풀처럼 질긴 인연을 맺음",
+      "죽어서라도 은혜를 잊지 않고 갚음"
+    ],
+    "answerIndex": 3,
+    "explanation": "은혜를 입은 이의 혼령이 풀을 묶어 적장을 넘어뜨려 은혜를 갚았다는 고사에서 유래했다.",
+    "tags": [
+      "고사성어"
+    ]
+  },
+  {
+    "id": "idiom_hard_007",
+    "category": "idiom",
+    "difficulty": "hard",
+    "question": "'낭중지추(囊中之錐)'가 뜻하는 것은?",
+    "choices": [
+      "뛰어난 재능은 저절로 드러남",
+      "주머니 사정이 넉넉함",
+      "숨겨둔 무기로 남을 해침",
+      "쓸모없는 물건을 버리지 못함"
+    ],
+    "answerIndex": 0,
+    "explanation": "주머니 속의 송곳은 끝이 뚫고 나온다는 뜻으로, 재능 있는 사람은 숨어 있어도 드러남을 이른다.",
+    "tags": [
+      "고사성어"
+    ]
+  },
+  {
+    "id": "idiom_hard_008",
+    "category": "idiom",
+    "difficulty": "hard",
+    "question": "'교각살우(矯角殺牛)'가 경계하는 것은?",
+    "choices": [
+      "소를 잃고 외양간을 고침",
+      "작은 흠을 고치려다 큰일을 그르침",
+      "뿔이 있어야 소답다는 고집",
+      "가축을 함부로 다루는 잔인함"
+    ],
+    "answerIndex": 1,
+    "explanation": "소의 뿔을 바로잡으려다 소를 죽인다는 뜻이다.",
+    "tags": [
+      "고사성어"
+    ]
+  },
+  {
+    "id": "idiom_hard_009",
+    "category": "idiom",
+    "difficulty": "hard",
+    "question": "'근묵자흑(近墨者黑)'의 뜻은?",
+    "choices": [
+      "먹을 갈아 글을 씀",
+      "검은 옷이 때가 덜 탐",
+      "나쁜 사람과 가까이하면 물들기 쉬움",
+      "어두운 곳에서는 앞이 보이지 않음"
+    ],
+    "answerIndex": 2,
+    "explanation": "먹을 가까이하면 검어진다는 뜻으로, 환경과 사귀는 사람의 영향을 이른다.",
+    "tags": [
+      "고사성어"
+    ]
+  },
+  {
+    "id": "idiom_hard_010",
+    "category": "idiom",
+    "difficulty": "hard",
+    "question": "'오월동주(吳越同舟)'가 뜻하는 상황은?",
+    "choices": [
+      "뜻이 맞는 이들이 함께 길을 떠남",
+      "배를 타고 강을 건너 피란함",
+      "두 나라가 동맹을 맺음",
+      "사이 나쁜 사람들이 같은 처지에 놓임"
+    ],
+    "answerIndex": 3,
+    "explanation": "원수 사이인 오나라와 월나라 사람이 한배를 탔다는 뜻으로, 적대적인 이들이 이해가 맞아 협력하는 상황도 이른다.",
+    "tags": [
+      "고사성어"
+    ]
+  },
+  {
+    "id": "idiom_hard_011",
+    "category": "idiom",
+    "difficulty": "hard",
+    "question": "'토사구팽(兔死狗烹)'이 뜻하는 것은?",
+    "choices": [
+      "필요할 때 쓰고 쓸모가 없어지면 버림",
+      "사냥을 마치고 잔치를 벌임",
+      "짐승을 함부로 잡지 않음",
+      "토끼처럼 재빠르게 달아남"
+    ],
+    "answerIndex": 0,
+    "explanation": "토끼를 잡고 나면 사냥개를 삶는다는 뜻으로, 한신의 고사로 널리 알려져 있다.",
+    "tags": [
+      "고사성어"
+    ]
+  },
+  {
+    "id": "idiom_hard_012",
+    "category": "idiom",
+    "difficulty": "hard",
+    "question": "'와신상담(臥薪嘗膽)'이 뜻하는 것은?",
+    "choices": [
+      "편안한 잠자리에서 휴식함",
+      "복수를 위해 온갖 괴로움을 참고 견딤",
+      "쓴 약을 먹고 병을 고침",
+      "장작을 쌓아 겨울을 대비함"
+    ],
+    "answerIndex": 1,
+    "explanation": "섶에 눕고 쓸개를 맛본다는 뜻으로, 오나라 부차와 월나라 구천의 고사에서 유래했다.",
+    "tags": [
+      "고사성어"
+    ]
+  },
+  {
+    "id": "idiom_hard_013",
+    "category": "idiom",
+    "difficulty": "hard",
+    "question": "'표리부동(表裏不同)'이 가리키는 사람은?",
+    "choices": [
+      "겉과 속이 한결같은 사람",
+      "옷차림에 신경 쓰지 않는 사람",
+      "겉으로 드러난 행동과 속마음이 다른 사람",
+      "안팎으로 바쁘게 일하는 사람"
+    ],
+    "answerIndex": 2,
+    "explanation": "겉과 속이 같지 않다는 뜻이다.",
+    "tags": [
+      "사자성어"
+    ]
+  },
+  {
+    "id": "idiom_hard_014",
+    "category": "idiom",
+    "difficulty": "hard",
+    "question": "'읍참마속(泣斬馬謖)'이 뜻하는 것은?",
+    "choices": [
+      "슬픔을 참고 전쟁에 나감",
+      "말을 잃고 크게 슬퍼함",
+      "울면서 용서를 구함",
+      "대의를 위해 아끼는 사람도 처벌함"
+    ],
+    "answerIndex": 3,
+    "explanation": "제갈량이 군령을 어긴 아끼던 부하 마속을 눈물을 흘리며 벤 고사에서 유래했다.",
+    "tags": [
+      "고사성어"
+    ]
+  },
+  {
+    "id": "idiom_hard_015",
+    "category": "idiom",
+    "difficulty": "hard",
+    "question": "'백년하청(百年河淸)'이 뜻하는 것은?",
+    "choices": [
+      "아무리 기다려도 이루어지기 어려움",
+      "백 년 동안 맑은 물을 마심",
+      "백 년에 한 번 오는 좋은 기회",
+      "오랜 세월 한 가지 일에 힘씀"
+    ],
+    "answerIndex": 0,
+    "explanation": "황하의 흐린 물이 맑아지기를 기다린다는 뜻으로, 실현 가능성이 없는 일을 이른다.",
+    "tags": [
+      "고사성어"
+    ]
+  },
+  {
+    "id": "idiom_hell_001",
+    "category": "idiom",
+    "difficulty": "hell",
+    "question": "'미생지신(尾生之信)'이 비판적으로 이르는 태도는?",
+    "choices": [
+      "약속을 가볍게 어기는 것",
+      "남의 신의를 의심하는 것",
+      "이익을 위해 신의를 저버리는 것",
+      "융통성 없이 약속만 고집하는 것"
+    ],
+    "answerIndex": 3,
+    "explanation": "다리 밑에서 만나기로 한 약속을 지키려다 불어난 물에 빠져 죽은 미생의 고사에서 유래했다.",
+    "tags": [
+      "고사성어"
+    ]
+  },
+  {
+    "id": "idiom_hell_002",
+    "category": "idiom",
+    "difficulty": "hell",
+    "question": "'화이부동(和而不同)'의 뜻은?",
+    "choices": [
+      "남과 화목하되 자기 중심을 잃지 않음",
+      "모두와 같아져 갈등을 없앰",
+      "겉으로는 화합하나 속으로는 다툼",
+      "다름을 인정하지 않고 배척함"
+    ],
+    "answerIndex": 0,
+    "explanation": "『논어』의 '군자는 화이부동하고 소인은 동이불화한다'에서 유래한 말이다.",
+    "tags": [
+      "논어"
+    ]
+  },
+  {
+    "id": "idiom_hell_003",
+    "category": "idiom",
+    "difficulty": "hell",
+    "question": "'각주구검(刻舟求劍)'이 비판하는 태도는?",
+    "choices": [
+      "물건을 잃고도 태연함",
+      "변화를 모르고 낡은 방법에 매달림",
+      "칼을 함부로 다루는 위험함",
+      "배를 타고 먼 길을 떠남"
+    ],
+    "answerIndex": 1,
+    "explanation": "배에서 칼을 빠뜨리고 뱃전에 표시해 두었다가 나중에 그 자리에서 찾으려 했다는 고사에서 유래했다.",
+    "tags": [
+      "고사성어"
+    ]
+  },
+  {
+    "id": "idiom_hell_004",
+    "category": "idiom",
+    "difficulty": "hell",
+    "question": "'연목구어(緣木求魚)'가 뜻하는 것은?",
+    "choices": [
+      "나무 그늘에서 물고기를 잡음",
+      "부지런히 일해 성과를 얻음",
+      "불가능한 일을 무리하게 하려 함",
+      "산과 물을 두루 다니며 유람함"
+    ],
+    "answerIndex": 2,
+    "explanation": "나무에 올라가 물고기를 구한다는 뜻으로, 『맹자』에서 유래했다.",
+    "tags": [
+      "고사성어"
+    ]
+  },
+  {
+    "id": "idiom_hell_005",
+    "category": "idiom",
+    "difficulty": "hell",
+    "question": "'후생가외(後生可畏)'의 뜻은?",
+    "choices": [
+      "뒤늦게 태어난 것을 한탄함",
+      "죽은 뒤의 일을 두려워함",
+      "후배를 함부로 대해서는 안 됨",
+      "젊은 후배들의 발전 가능성이 두려울 만큼 크다"
+    ],
+    "answerIndex": 3,
+    "explanation": "『논어』에서 공자가 젊은 세대의 가능성을 높이 평가하며 한 말이다.",
+    "tags": [
+      "논어"
+    ]
+  },
+  {
+    "id": "idiom_hell_006",
+    "category": "idiom",
+    "difficulty": "hell",
+    "question": "'견강부회(牽强附會)'가 가리키는 것은?",
+    "choices": [
+      "억지로 이치에 맞지 않는 말을 끌어다 붙임",
+      "힘센 사람에게 의지함",
+      "여러 사람의 의견을 하나로 모음",
+      "강한 상대와 정면으로 맞섬"
+    ],
+    "answerIndex": 0,
+    "explanation": "가당치 않은 근거를 억지로 끌어와 자기 주장에 맞추는 것을 이른다.",
+    "tags": [
+      "사자성어"
+    ]
+  },
+  {
+    "id": "idiom_hell_007",
+    "category": "idiom",
+    "difficulty": "hell",
+    "question": "'계륵(鷄肋)'이 뜻하는 것은?",
+    "choices": [
+      "닭처럼 소심한 성격",
+      "큰 쓸모는 없으나 버리기는 아까운 것",
+      "매우 귀하고 값진 물건",
+      "먹을 것이 없어 굶주린 처지"
+    ],
+    "answerIndex": 1,
+    "explanation": "닭갈비는 먹을 것이 없지만 버리기는 아깝다는 뜻으로, 조조의 고사에서 유래했다.",
+    "tags": [
+      "고사성어"
+    ]
+  },
+  {
+    "id": "idiom_hell_008",
+    "category": "idiom",
+    "difficulty": "hell",
+    "question": "'수주대토(守株待兔)'가 비판하는 태도는?",
+    "choices": [
+      "그루터기를 지켜 나무를 보호함",
+      "토끼를 함부로 사냥함",
+      "노력 없이 요행만 바람",
+      "한 가지 일에 끝까지 매달림"
+    ],
+    "answerIndex": 2,
+    "explanation": "그루터기에 부딪혀 죽은 토끼를 얻은 농부가 일을 그만두고 그루터기만 지켰다는 『한비자』의 고사이다.",
+    "tags": [
+      "고사성어"
+    ]
+  },
+  {
+    "id": "idiom_hell_009",
+    "category": "idiom",
+    "difficulty": "hell",
+    "question": "'백아절현(伯牙絶絃)'이 뜻하는 것은?",
+    "choices": [
+      "악기를 배우다 중도에 포기함",
+      "연주 실력이 뛰어나 줄이 끊어짐",
+      "음악으로 마음을 다스림",
+      "자기를 알아주던 벗의 죽음을 슬퍼함"
+    ],
+    "answerIndex": 3,
+    "explanation": "백아가 자신의 음악을 알아주던 종자기가 죽자 거문고 줄을 끊었다는 고사에서 유래했다.",
+    "tags": [
+      "고사성어"
+    ]
+  },
+  {
+    "id": "idiom_hell_010",
+    "category": "idiom",
+    "difficulty": "hell",
+    "question": "'반포지효(反哺之孝)'가 뜻하는 것은?",
+    "choices": [
+      "자식이 자라 부모의 은혜를 갚는 효도",
+      "부모가 자식을 정성껏 기름",
+      "형제가 서로 우애 있게 지냄",
+      "스승의 은혜에 보답함"
+    ],
+    "answerIndex": 0,
+    "explanation": "다 자란 까마귀가 늙은 어미에게 먹이를 물어다 준다는 데서 유래했다.",
+    "tags": [
+      "고사성어"
+    ]
+  },
+  {
+    "id": "idiom_hell_011",
+    "category": "idiom",
+    "difficulty": "hell",
+    "question": "'호가호위(狐假虎威)'가 뜻하는 것은?",
+    "choices": [
+      "호랑이처럼 용맹하게 나아감",
+      "남의 권세를 빌려 위세를 부림",
+      "여우처럼 꾀를 내어 위기를 넘김",
+      "강한 자에게 맞서 싸움"
+    ],
+    "answerIndex": 1,
+    "explanation": "여우가 호랑이의 위세를 빌려 다른 짐승을 겁준다는 뜻으로, 『전국책』에서 유래했다.",
+    "tags": [
+      "고사성어"
+    ]
+  },
+  {
+    "id": "idiom_hell_012",
+    "category": "idiom",
+    "difficulty": "hell",
+    "question": "'교언영색(巧言令色)'이 가리키는 것은?",
+    "choices": [
+      "말을 아끼고 표정을 감춤",
+      "뛰어난 언변으로 사람을 설득함",
+      "듣기 좋게 꾸민 말과 알랑거리는 낯빛",
+      "화려한 문장으로 글을 씀"
+    ],
+    "answerIndex": 2,
+    "explanation": "『논어』에서 공자는 교언영색하는 자 중에 어진 이가 드물다고 했다.",
+    "tags": [
+      "논어"
+    ]
+  },
+  {
+    "id": "idiom_hell_013",
+    "category": "idiom",
+    "difficulty": "hell",
+    "question": "'남우충수(濫竽充數)'가 비판하는 것은?",
+    "choices": [
+      "악기를 함부로 다룸",
+      "숫자를 부풀려 보고함",
+      "많은 사람을 한꺼번에 뽑음",
+      "실력 없는 자가 자리만 차지하고 있음"
+    ],
+    "answerIndex": 3,
+    "explanation": "피리를 불 줄 모르면서 합주단에 섞여 인원만 채웠다는 『한비자』의 고사에서 유래했다.",
+    "tags": [
+      "고사성어"
+    ]
+  },
+  {
+    "id": "idiom_hell_014",
+    "category": "idiom",
+    "difficulty": "hell",
+    "question": "'절영지연(絶纓之宴)'이 뜻하는 것은?",
+    "choices": [
+      "남의 잘못을 너그럽게 덮어 줌",
+      "잔치를 중도에 그만둠",
+      "갓끈을 새로 갈아 끼움",
+      "연회에서 큰 상을 내림"
+    ],
+    "answerIndex": 0,
+    "explanation": "초 장왕이 신하의 무례를 덮어 주려 모두의 갓끈을 끊게 한 고사에서 유래했다.",
+    "tags": [
+      "고사성어"
+    ]
+  },
+  {
+    "id": "idiom_hell_015",
+    "category": "idiom",
+    "difficulty": "hell",
+    "question": "'사면춘풍(四面春風)'이 가리키는 사람은?",
+    "choices": [
+      "사방에서 칭찬을 받는 사람",
+      "누구에게나 좋게만 대하는 사람",
+      "봄바람처럼 변덕스러운 사람",
+      "사방을 두루 여행하는 사람"
+    ],
+    "answerIndex": 1,
+    "explanation": "어느 쪽에서 보아도 봄바람 같다는 뜻으로, 누구에게나 두루 좋게 대하는 처세를 이른다.",
+    "tags": [
+      "사자성어"
+    ]
+  }
+]

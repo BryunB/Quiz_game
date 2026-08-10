@@ -1,0 +1,1051 @@
+[
+  {
+    "id": "science_easy_001",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "물의 화학식은 무엇인가?",
+    "choices": [
+      "H₂O",
+      "CO₂",
+      "O₂",
+      "NaCl"
+    ],
+    "answerIndex": 0,
+    "explanation": "물은 수소 원자 2개와 산소 원자 1개가 결합한 H₂O이다.",
+    "tags": [
+      "화학"
+    ]
+  },
+  {
+    "id": "science_easy_002",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "지구에서 가장 가까운 항성(별)은?",
+    "choices": [
+      "달",
+      "태양",
+      "화성",
+      "북극성"
+    ],
+    "answerIndex": 1,
+    "explanation": "달은 위성, 화성은 행성이며 지구에서 가장 가까운 항성은 태양이다.",
+    "tags": [
+      "천문"
+    ]
+  },
+  {
+    "id": "science_easy_003",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "태양계의 행성은 모두 몇 개인가?",
+    "choices": [
+      "7개",
+      "9개",
+      "8개",
+      "10개"
+    ],
+    "answerIndex": 2,
+    "explanation": "2006년 명왕성이 왜소행성으로 재분류되면서 태양계 행성은 8개가 되었다.",
+    "tags": [
+      "천문"
+    ]
+  },
+  {
+    "id": "science_easy_004",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "1기압에서 물이 어는 온도는?",
+    "choices": [
+      "4℃",
+      "-10℃",
+      "10℃",
+      "0℃"
+    ],
+    "answerIndex": 3,
+    "explanation": "1기압에서 물의 어는점은 0℃, 끓는점은 100℃이다.",
+    "tags": [
+      "물리",
+      "상태변화"
+    ]
+  },
+  {
+    "id": "science_easy_005",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "식물이 광합성을 할 때 흡수하는 기체는?",
+    "choices": [
+      "이산화탄소",
+      "산소",
+      "질소",
+      "수소"
+    ],
+    "answerIndex": 0,
+    "explanation": "식물은 이산화탄소와 물을 이용해 포도당을 만들고 산소를 내보낸다.",
+    "tags": [
+      "생물"
+    ]
+  },
+  {
+    "id": "science_easy_006",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "지구의 유일한 자연 위성은?",
+    "choices": [
+      "화성",
+      "달",
+      "금성",
+      "혜성"
+    ],
+    "answerIndex": 1,
+    "explanation": "달은 지구를 공전하는 유일한 자연 위성이다.",
+    "tags": [
+      "천문"
+    ]
+  },
+  {
+    "id": "science_easy_007",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "곤충의 다리는 모두 몇 개인가?",
+    "choices": [
+      "4개",
+      "8개",
+      "6개",
+      "10개"
+    ],
+    "answerIndex": 2,
+    "explanation": "곤충은 다리가 6개이며, 다리가 8개인 거미는 곤충이 아니다.",
+    "tags": [
+      "생물"
+    ]
+  },
+  {
+    "id": "science_easy_008",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "혈액에서 산소를 운반하는 세포는?",
+    "choices": [
+      "백혈구",
+      "혈소판",
+      "림프구",
+      "적혈구"
+    ],
+    "answerIndex": 3,
+    "explanation": "적혈구 속 헤모글로빈이 산소와 결합해 온몸으로 운반한다.",
+    "tags": [
+      "생물"
+    ]
+  },
+  {
+    "id": "science_easy_009",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "공기 중에 가장 많이 포함된 기체는?",
+    "choices": [
+      "질소",
+      "산소",
+      "이산화탄소",
+      "아르곤"
+    ],
+    "answerIndex": 0,
+    "explanation": "대기의 약 78%는 질소, 약 21%는 산소이다.",
+    "tags": [
+      "지구과학"
+    ]
+  },
+  {
+    "id": "science_easy_010",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "자석에 잘 붙는 금속은?",
+    "choices": [
+      "구리",
+      "철",
+      "알루미늄",
+      "금"
+    ],
+    "answerIndex": 1,
+    "explanation": "철·니켈·코발트는 강자성체로 자석에 잘 붙는다.",
+    "tags": [
+      "물리"
+    ]
+  },
+  {
+    "id": "science_easy_011",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "소금의 주성분을 이루는 화합물은?",
+    "choices": [
+      "탄산칼슘",
+      "황산마그네슘",
+      "염화나트륨",
+      "질산칼륨"
+    ],
+    "answerIndex": 2,
+    "explanation": "소금의 주성분은 염화나트륨(NaCl)이다.",
+    "tags": [
+      "화학"
+    ]
+  },
+  {
+    "id": "science_easy_012",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "성인의 뼈는 대략 몇 개인가?",
+    "choices": [
+      "106개",
+      "156개",
+      "306개",
+      "206개"
+    ],
+    "answerIndex": 3,
+    "explanation": "성인의 뼈는 약 206개이며, 신생아는 이보다 많은 뼈가 자라면서 서로 붙는다.",
+    "tags": [
+      "생물",
+      "인체"
+    ]
+  },
+  {
+    "id": "science_easy_013",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "소리의 크기를 나타내는 단위는?",
+    "choices": [
+      "데시벨",
+      "헤르츠",
+      "와트",
+      "줄"
+    ],
+    "answerIndex": 0,
+    "explanation": "데시벨(dB)은 소리의 세기, 헤르츠(Hz)는 진동수를 나타내는 단위이다.",
+    "tags": [
+      "물리",
+      "파동"
+    ]
+  },
+  {
+    "id": "science_easy_014",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "무지개가 생기는 주된 원리는?",
+    "choices": [
+      "빛의 반사만으로 생긴다",
+      "물방울에 의한 빛의 굴절과 분산",
+      "구름이 색을 띠기 때문이다",
+      "공기 중 먼지가 색을 내기 때문이다"
+    ],
+    "answerIndex": 1,
+    "explanation": "햇빛이 공기 중 물방울에서 굴절·반사되며 파장에 따라 나뉘어 무지개가 만들어진다.",
+    "tags": [
+      "물리",
+      "광학"
+    ]
+  },
+  {
+    "id": "science_easy_015",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "사람의 정상 체온에 가장 가까운 것은?",
+    "choices": [
+      "약 33.5℃",
+      "약 39.5℃",
+      "약 36.5℃",
+      "약 41.5℃"
+    ],
+    "answerIndex": 2,
+    "explanation": "사람의 평균 체온은 약 36.5℃이며 측정 부위와 시간대에 따라 조금씩 달라진다.",
+    "tags": [
+      "생물",
+      "인체"
+    ]
+  },
+  {
+    "id": "science_normal_001",
+    "category": "science",
+    "difficulty": "normal",
+    "question": "식물의 광합성이 일어나는 세포 소기관은?",
+    "choices": [
+      "미토콘드리아",
+      "엽록체",
+      "리보솜",
+      "골지체"
+    ],
+    "answerIndex": 1,
+    "explanation": "엽록체 속 엽록소가 빛에너지를 흡수하여 광합성을 수행한다.",
+    "tags": [
+      "생물"
+    ]
+  },
+  {
+    "id": "science_normal_002",
+    "category": "science",
+    "difficulty": "normal",
+    "question": "소리가 가장 빠르게 전달되는 매질은?",
+    "choices": [
+      "물(액체)",
+      "공기(기체)",
+      "철(고체)",
+      "진공"
+    ],
+    "answerIndex": 2,
+    "explanation": "입자 간 결합이 강할수록 소리가 빨리 전달되며, 진공에서는 전달되지 않는다.",
+    "tags": [
+      "물리",
+      "파동"
+    ]
+  },
+  {
+    "id": "science_normal_003",
+    "category": "science",
+    "difficulty": "normal",
+    "question": "세포에서 에너지(ATP)를 주로 생산하는 소기관은?",
+    "choices": [
+      "핵",
+      "소포체",
+      "리소좀",
+      "미토콘드리아"
+    ],
+    "answerIndex": 3,
+    "explanation": "미토콘드리아는 세포 호흡을 통해 ATP를 생산하여 '세포의 발전소'로 불린다.",
+    "tags": [
+      "생물"
+    ]
+  },
+  {
+    "id": "science_normal_004",
+    "category": "science",
+    "difficulty": "normal",
+    "question": "원소 기호 Fe가 나타내는 원소는?",
+    "choices": [
+      "철",
+      "구리",
+      "납",
+      "불소"
+    ],
+    "answerIndex": 0,
+    "explanation": "Fe는 라틴어 ferrum에서 온 철의 원소 기호이다.",
+    "tags": [
+      "화학"
+    ]
+  },
+  {
+    "id": "science_normal_005",
+    "category": "science",
+    "difficulty": "normal",
+    "question": "태양계에서 가장 큰 행성은?",
+    "choices": [
+      "토성",
+      "목성",
+      "천왕성",
+      "해왕성"
+    ],
+    "answerIndex": 1,
+    "explanation": "목성은 태양계 행성 중 가장 크며 지름이 지구의 약 11배이다.",
+    "tags": [
+      "천문"
+    ]
+  },
+  {
+    "id": "science_normal_006",
+    "category": "science",
+    "difficulty": "normal",
+    "question": "DNA를 구성하는 염기가 아닌 것은?",
+    "choices": [
+      "아데닌",
+      "구아닌",
+      "우라실",
+      "티민"
+    ],
+    "answerIndex": 2,
+    "explanation": "DNA는 A·T·G·C로 구성되며, 우라실(U)은 RNA에서 티민을 대신한다.",
+    "tags": [
+      "생물",
+      "유전"
+    ]
+  },
+  {
+    "id": "science_normal_007",
+    "category": "science",
+    "difficulty": "normal",
+    "question": "pH 값이 7일 때의 성질은?",
+    "choices": [
+      "강산성",
+      "약산성",
+      "염기성",
+      "중성"
+    ],
+    "answerIndex": 3,
+    "explanation": "pH 7이 중성이며, 7보다 작으면 산성, 크면 염기성이다.",
+    "tags": [
+      "화학"
+    ]
+  },
+  {
+    "id": "science_normal_008",
+    "category": "science",
+    "difficulty": "normal",
+    "question": "'모든 작용에는 크기가 같고 방향이 반대인 반작용이 있다'는 법칙은?",
+    "choices": [
+      "작용·반작용 법칙",
+      "관성의 법칙",
+      "가속도의 법칙",
+      "만유인력 법칙"
+    ],
+    "answerIndex": 0,
+    "explanation": "뉴턴의 운동 제3법칙인 작용·반작용 법칙이다.",
+    "tags": [
+      "물리"
+    ]
+  },
+  {
+    "id": "science_normal_009",
+    "category": "science",
+    "difficulty": "normal",
+    "question": "진공에서 빛의 속도에 가장 가까운 값은?",
+    "choices": [
+      "약 3만 km/s",
+      "약 30만 km/s",
+      "약 300만 km/s",
+      "약 3천 km/s"
+    ],
+    "answerIndex": 1,
+    "explanation": "진공에서 빛의 속도는 약 299,792 km/s로 약 30만 km/s이다.",
+    "tags": [
+      "물리"
+    ]
+  },
+  {
+    "id": "science_normal_010",
+    "category": "science",
+    "difficulty": "normal",
+    "question": "인체에서 가장 넓은 면적을 차지하는 기관은?",
+    "choices": [
+      "간",
+      "폐",
+      "피부",
+      "소장"
+    ],
+    "answerIndex": 2,
+    "explanation": "피부는 인체에서 가장 큰 기관으로 보호·체온 조절·감각 기능을 담당한다.",
+    "tags": [
+      "생물",
+      "인체"
+    ]
+  },
+  {
+    "id": "science_normal_011",
+    "category": "science",
+    "difficulty": "normal",
+    "question": "지진의 세기를 나타내는 데 쓰이는 대표적 척도는?",
+    "choices": [
+      "데시벨",
+      "루멘",
+      "파스칼",
+      "리히터 규모"
+    ],
+    "answerIndex": 3,
+    "explanation": "리히터 규모는 지진 에너지의 크기를, 진도는 특정 지점에서 느껴지는 흔들림의 정도를 나타낸다.",
+    "tags": [
+      "지구과학"
+    ]
+  },
+  {
+    "id": "science_normal_012",
+    "category": "science",
+    "difficulty": "normal",
+    "question": "혈액에서 세균 등 외부 침입자를 막는 면역을 담당하는 것은?",
+    "choices": [
+      "백혈구",
+      "적혈구",
+      "혈소판",
+      "혈장"
+    ],
+    "answerIndex": 0,
+    "explanation": "백혈구는 면역을 담당하고, 혈소판은 혈액 응고에 관여한다.",
+    "tags": [
+      "생물",
+      "인체"
+    ]
+  },
+  {
+    "id": "science_normal_013",
+    "category": "science",
+    "difficulty": "normal",
+    "question": "지구가 스스로 한 바퀴 도는 자전 주기는 약 얼마인가?",
+    "choices": [
+      "약 12시간",
+      "약 24시간",
+      "약 30일",
+      "약 365일"
+    ],
+    "answerIndex": 1,
+    "explanation": "지구의 자전 주기는 약 24시간이고, 공전 주기는 약 365일이다.",
+    "tags": [
+      "천문"
+    ]
+  },
+  {
+    "id": "science_normal_014",
+    "category": "science",
+    "difficulty": "normal",
+    "question": "물질이 상태 변화할 때 온도가 일정하게 유지되는 이유는?",
+    "choices": [
+      "열이 사라지기 때문",
+      "질량이 줄어들기 때문",
+      "열이 상태 변화에 모두 쓰이기 때문",
+      "압력이 낮아지기 때문"
+    ],
+    "answerIndex": 2,
+    "explanation": "가해진 열이 입자 배열을 바꾸는 잠열로 쓰이므로 상태 변화 중에는 온도가 일정하다.",
+    "tags": [
+      "물리",
+      "열"
+    ]
+  },
+  {
+    "id": "science_normal_015",
+    "category": "science",
+    "difficulty": "normal",
+    "question": "달의 모양이 주기적으로 변해 보이는 이유는?",
+    "choices": [
+      "달이 스스로 빛을 내다 말다 하기 때문",
+      "지구 그림자가 매일 달을 가리기 때문",
+      "달과 지구의 거리가 매일 크게 바뀌기 때문",
+      "태양빛을 받는 달의 면이 위치에 따라 다르게 보이기 때문"
+    ],
+    "answerIndex": 3,
+    "explanation": "달의 위상 변화는 달이 지구를 공전하면서 햇빛을 받는 부분이 다르게 보이기 때문이다. 지구 그림자가 가리는 것은 월식이다.",
+    "tags": [
+      "천문"
+    ]
+  },
+  {
+    "id": "science_hard_001",
+    "category": "science",
+    "difficulty": "hard",
+    "question": "절대영도(0K)는 섭씨 몇 도인가?",
+    "choices": [
+      "-100℃",
+      "-459.67℃",
+      "-273.15℃",
+      "0℃"
+    ],
+    "answerIndex": 2,
+    "explanation": "절대영도는 -273.15℃이며, -459.67은 화씨 기준 값이다.",
+    "tags": [
+      "물리",
+      "열역학"
+    ]
+  },
+  {
+    "id": "science_hard_002",
+    "category": "science",
+    "difficulty": "hard",
+    "question": "광전효과를 설명하여 노벨 물리학상을 받은 과학자는?",
+    "choices": [
+      "뉴턴",
+      "맥스웰",
+      "보어",
+      "아인슈타인"
+    ],
+    "answerIndex": 3,
+    "explanation": "아인슈타인은 광양자 가설로 광전효과를 설명해 1921년 노벨 물리학상을 받았다.",
+    "tags": [
+      "물리",
+      "양자"
+    ]
+  },
+  {
+    "id": "science_hard_003",
+    "category": "science",
+    "difficulty": "hard",
+    "question": "원소를 원자량 순으로 배열해 주기율표의 기초를 세운 과학자는?",
+    "choices": [
+      "멘델레예프",
+      "돌턴",
+      "아보가드로",
+      "라부아지에"
+    ],
+    "answerIndex": 0,
+    "explanation": "멘델레예프는 1869년 주기율표를 발표하며 미발견 원소의 성질까지 예측했다.",
+    "tags": [
+      "화학"
+    ]
+  },
+  {
+    "id": "science_hard_004",
+    "category": "science",
+    "difficulty": "hard",
+    "question": "아보가드로 수에 가장 가까운 값은?",
+    "choices": [
+      "3.14 × 10²³",
+      "6.02 × 10²³",
+      "9.81 × 10²³",
+      "1.60 × 10¹⁹"
+    ],
+    "answerIndex": 1,
+    "explanation": "1몰에 들어 있는 입자 수는 약 6.02214 × 10²³개이다.",
+    "tags": [
+      "화학"
+    ]
+  },
+  {
+    "id": "science_hard_005",
+    "category": "science",
+    "difficulty": "hard",
+    "question": "1897년 전자를 발견한 과학자는?",
+    "choices": [
+      "러더퍼드",
+      "채드윅",
+      "톰슨",
+      "보어"
+    ],
+    "answerIndex": 2,
+    "explanation": "J.J. 톰슨은 음극선 실험으로 전자를 발견했고, 러더퍼드는 원자핵을, 채드윅은 중성자를 발견했다.",
+    "tags": [
+      "물리",
+      "원자"
+    ]
+  },
+  {
+    "id": "science_hard_006",
+    "category": "science",
+    "difficulty": "hard",
+    "question": "1928년 푸른곰팡이에서 페니실린을 발견한 사람은?",
+    "choices": [
+      "파스퇴르",
+      "코흐",
+      "제너",
+      "플레밍"
+    ],
+    "answerIndex": 3,
+    "explanation": "알렉산더 플레밍은 우연히 오염된 배양 접시에서 페니실린의 항균 작용을 발견했다.",
+    "tags": [
+      "생물",
+      "의학"
+    ]
+  },
+  {
+    "id": "science_hard_007",
+    "category": "science",
+    "difficulty": "hard",
+    "question": "완두콩 실험으로 유전 법칙을 밝힌 과학자는?",
+    "choices": [
+      "멘델",
+      "다윈",
+      "라마르크",
+      "왓슨"
+    ],
+    "answerIndex": 0,
+    "explanation": "그레고어 멘델은 완두 교배 실험을 통해 분리의 법칙과 독립의 법칙을 밝혔다.",
+    "tags": [
+      "생물",
+      "유전"
+    ]
+  },
+  {
+    "id": "science_hard_008",
+    "category": "science",
+    "difficulty": "hard",
+    "question": "오존층이 주로 분포하는 대기층은?",
+    "choices": [
+      "대류권",
+      "성층권",
+      "중간권",
+      "열권"
+    ],
+    "answerIndex": 1,
+    "explanation": "오존층은 지상 약 20~30km의 성층권에 분포하며 자외선을 흡수한다.",
+    "tags": [
+      "지구과학"
+    ]
+  },
+  {
+    "id": "science_hard_009",
+    "category": "science",
+    "difficulty": "hard",
+    "question": "방사성 동위원소의 '반감기'가 뜻하는 것은?",
+    "choices": [
+      "원자량이 절반으로 줄어드는 시간",
+      "방사능이 완전히 사라지는 시간",
+      "원자핵의 절반이 붕괴하는 데 걸리는 시간",
+      "질량이 절반으로 줄어드는 시간"
+    ],
+    "answerIndex": 2,
+    "explanation": "반감기는 방사성 원자핵의 수가 처음의 절반으로 줄어드는 데 걸리는 시간이다.",
+    "tags": [
+      "물리",
+      "핵"
+    ]
+  },
+  {
+    "id": "science_hard_010",
+    "category": "science",
+    "difficulty": "hard",
+    "question": "고립계에서 엔트로피는 감소하지 않는다는 법칙은?",
+    "choices": [
+      "열역학 제0법칙",
+      "열역학 제1법칙",
+      "열역학 제3법칙",
+      "열역학 제2법칙"
+    ],
+    "answerIndex": 3,
+    "explanation": "열역학 제2법칙이며, 제1법칙은 에너지 보존을 다룬다.",
+    "tags": [
+      "물리",
+      "열역학"
+    ]
+  },
+  {
+    "id": "science_hard_011",
+    "category": "science",
+    "difficulty": "hard",
+    "question": "사람의 체세포에 들어 있는 염색체 수는?",
+    "choices": [
+      "46개",
+      "23개",
+      "44개",
+      "48개"
+    ],
+    "answerIndex": 0,
+    "explanation": "사람의 체세포에는 23쌍, 즉 46개의 염색체가 있고 생식세포에는 23개가 있다.",
+    "tags": [
+      "생물",
+      "유전"
+    ]
+  },
+  {
+    "id": "science_hard_012",
+    "category": "science",
+    "difficulty": "hard",
+    "question": "별의 색과 표면 온도의 관계로 옳은 것은?",
+    "choices": [
+      "붉은 별이 푸른 별보다 뜨겁다",
+      "푸른 별이 붉은 별보다 뜨겁다",
+      "색과 온도는 관계가 없다",
+      "노란 별이 가장 뜨겁다"
+    ],
+    "answerIndex": 1,
+    "explanation": "표면 온도가 높을수록 짧은 파장의 빛을 많이 내므로 푸른색을 띤다.",
+    "tags": [
+      "천문"
+    ]
+  },
+  {
+    "id": "science_hard_013",
+    "category": "science",
+    "difficulty": "hard",
+    "question": "상온의 공기 중에서 소리의 속도에 가장 가까운 값은?",
+    "choices": [
+      "약 34 m/s",
+      "약 3,400 m/s",
+      "약 340 m/s",
+      "약 34,000 m/s"
+    ],
+    "answerIndex": 2,
+    "explanation": "섭씨 15도 공기 중에서 음속은 약 340m/s이며, 이 속도가 마하 1의 기준이 된다.",
+    "tags": [
+      "물리",
+      "파동"
+    ]
+  },
+  {
+    "id": "science_hard_014",
+    "category": "science",
+    "difficulty": "hard",
+    "question": "질량 보존의 법칙을 정립한 과학자는?",
+    "choices": [
+      "프리스틀리",
+      "보일",
+      "돌턴",
+      "라부아지에"
+    ],
+    "answerIndex": 3,
+    "explanation": "라부아지에는 정밀한 연소 실험으로 화학 반응 전후 질량이 보존됨을 밝혔다.",
+    "tags": [
+      "화학"
+    ]
+  },
+  {
+    "id": "science_hard_015",
+    "category": "science",
+    "difficulty": "hard",
+    "question": "혈액 응고에 직접 관여하는 혈액 성분은?",
+    "choices": [
+      "혈소판",
+      "적혈구",
+      "백혈구",
+      "헤모글로빈"
+    ],
+    "answerIndex": 0,
+    "explanation": "혈소판은 상처 부위에 모여 피브린과 함께 혈액 응고를 일으킨다.",
+    "tags": [
+      "생물",
+      "인체"
+    ]
+  },
+  {
+    "id": "science_hell_001",
+    "category": "science",
+    "difficulty": "hell",
+    "question": "표준모형에서 강한 상호작용을 매개하는 입자는?",
+    "choices": [
+      "광자",
+      "W 보손",
+      "힉스 보손",
+      "글루온"
+    ],
+    "answerIndex": 3,
+    "explanation": "글루온은 쿼크 사이의 강한 상호작용을 매개한다. 광자는 전자기력, W 보손은 약한 상호작용을 매개한다.",
+    "tags": [
+      "물리",
+      "입자물리"
+    ]
+  },
+  {
+    "id": "science_hell_002",
+    "category": "science",
+    "difficulty": "hell",
+    "question": "인체에서 가장 많은 비중을 차지하는 단백질은?",
+    "choices": [
+      "콜라겐",
+      "헤모글로빈",
+      "케라틴",
+      "알부민"
+    ],
+    "answerIndex": 0,
+    "explanation": "콜라겐은 전체 단백질의 약 30%를 차지하며 피부·뼈·힘줄의 주요 구성 성분이다.",
+    "tags": [
+      "생물",
+      "생화학"
+    ]
+  },
+  {
+    "id": "science_hell_003",
+    "category": "science",
+    "difficulty": "hell",
+    "question": "하이젠베르크 불확정성 원리에서 위치와 운동량 불확정성의 곱이 가지는 하한은?",
+    "choices": [
+      "h",
+      "ℏ/2",
+      "h/2",
+      "2ℏ"
+    ],
+    "answerIndex": 1,
+    "explanation": "Δx·Δp ≥ ℏ/2 이며, ℏ는 플랑크 상수를 2π로 나눈 값이다.",
+    "tags": [
+      "물리",
+      "양자"
+    ]
+  },
+  {
+    "id": "science_hell_004",
+    "category": "science",
+    "difficulty": "hell",
+    "question": "플랑크 상수의 값에 가장 가까운 것은?",
+    "choices": [
+      "1.602 × 10⁻¹⁹ J·s",
+      "9.109 × 10⁻³¹ J·s",
+      "6.626 × 10⁻³⁴ J·s",
+      "1.381 × 10⁻²³ J·s"
+    ],
+    "answerIndex": 2,
+    "explanation": "플랑크 상수는 약 6.62607 × 10⁻³⁴ J·s이다. 1.602 × 10⁻¹⁹은 기본 전하량, 1.381 × 10⁻²³은 볼츠만 상수이다.",
+    "tags": [
+      "물리",
+      "양자"
+    ]
+  },
+  {
+    "id": "science_hell_005",
+    "category": "science",
+    "difficulty": "hell",
+    "question": "세포 호흡의 TCA 회로(크렙스 회로)가 일어나는 장소는?",
+    "choices": [
+      "세포질 기질",
+      "미토콘드리아 내막",
+      "리보솜",
+      "미토콘드리아 기질"
+    ],
+    "answerIndex": 3,
+    "explanation": "해당과정은 세포질에서, TCA 회로는 미토콘드리아 기질에서, 산화적 인산화는 내막에서 일어난다.",
+    "tags": [
+      "생물",
+      "생화학"
+    ]
+  },
+  {
+    "id": "science_hell_006",
+    "category": "science",
+    "difficulty": "hell",
+    "question": "광합성의 명반응이 일어나는 장소는?",
+    "choices": [
+      "틸라코이드 막",
+      "스트로마",
+      "세포벽",
+      "액포"
+    ],
+    "answerIndex": 0,
+    "explanation": "명반응은 틸라코이드 막에서, 캘빈 회로(암반응)는 스트로마에서 일어난다.",
+    "tags": [
+      "생물"
+    ]
+  },
+  {
+    "id": "science_hell_007",
+    "category": "science",
+    "difficulty": "hell",
+    "question": "원자번호 79번 원소는?",
+    "choices": [
+      "은",
+      "금",
+      "백금",
+      "수은"
+    ],
+    "answerIndex": 1,
+    "explanation": "금(Au)의 원자번호는 79이다. 은은 47, 백금은 78, 수은은 80이다.",
+    "tags": [
+      "화학"
+    ]
+  },
+  {
+    "id": "science_hell_008",
+    "category": "science",
+    "difficulty": "hell",
+    "question": "지구 내부 구조 중 액체 상태인 층은?",
+    "choices": [
+      "지각",
+      "맨틀",
+      "외핵",
+      "내핵"
+    ],
+    "answerIndex": 2,
+    "explanation": "S파가 통과하지 못하는 것으로 보아 외핵은 액체 상태이며, 내핵은 고체로 추정된다.",
+    "tags": [
+      "지구과학"
+    ]
+  },
+  {
+    "id": "science_hell_009",
+    "category": "science",
+    "difficulty": "hell",
+    "question": "촉매가 화학 반응 속도를 빠르게 하는 원리는?",
+    "choices": [
+      "반응열을 증가시킨다",
+      "생성물의 양을 늘린다",
+      "평형 상수를 바꾼다",
+      "활성화 에너지를 낮춘다"
+    ],
+    "answerIndex": 3,
+    "explanation": "촉매는 활성화 에너지가 더 낮은 경로를 제공할 뿐, 반응열이나 평형 위치는 바꾸지 않는다.",
+    "tags": [
+      "화학"
+    ]
+  },
+  {
+    "id": "science_hell_010",
+    "category": "science",
+    "difficulty": "hell",
+    "question": "mRNA의 코돈 조합은 모두 몇 가지인가?",
+    "choices": [
+      "64가지",
+      "20가지",
+      "32가지",
+      "128가지"
+    ],
+    "answerIndex": 0,
+    "explanation": "염기 4종을 3개씩 배열하므로 4³ = 64가지이며, 이 중 3개는 종결 코돈이다.",
+    "tags": [
+      "생물",
+      "유전"
+    ]
+  },
+  {
+    "id": "science_hell_011",
+    "category": "science",
+    "difficulty": "hell",
+    "question": "초전도체가 내부의 자기장을 밀어내는 현상을 무엇이라 하는가?",
+    "choices": [
+      "홀 효과",
+      "마이스너 효과",
+      "제벡 효과",
+      "조지프슨 효과"
+    ],
+    "answerIndex": 1,
+    "explanation": "마이스너 효과는 초전도 상태에서 내부 자기장이 0이 되는 완전 반자성 현상이다.",
+    "tags": [
+      "물리"
+    ]
+  },
+  {
+    "id": "science_hell_012",
+    "category": "science",
+    "difficulty": "hell",
+    "question": "관측자와 파원의 상대 운동으로 파장이 달라져 보이는 현상은?",
+    "choices": [
+      "간섭",
+      "회절",
+      "도플러 효과",
+      "편광"
+    ],
+    "answerIndex": 2,
+    "explanation": "도플러 효과는 소리의 높낮이 변화나 은하의 적색편이 관측에 쓰인다.",
+    "tags": [
+      "물리",
+      "파동"
+    ]
+  },
+  {
+    "id": "science_hell_013",
+    "category": "science",
+    "difficulty": "hell",
+    "question": "중성미자(뉴트리노)에 대한 설명으로 옳은 것은?",
+    "choices": [
+      "양전하를 띠며 원자핵에 존재한다",
+      "질량이 전자보다 크다",
+      "빛보다 빠르게 이동한다",
+      "전하를 띠지 않으며 물질과 거의 반응하지 않는다"
+    ],
+    "answerIndex": 3,
+    "explanation": "중성미자는 전기적으로 중성이고 상호작용이 극히 약해 검출이 매우 어렵다.",
+    "tags": [
+      "물리",
+      "입자물리"
+    ]
+  },
+  {
+    "id": "science_hell_014",
+    "category": "science",
+    "difficulty": "hell",
+    "question": "태양보다 훨씬 무거운 별이 초신성 폭발 후 남길 수 있는 초고밀도 천체는?",
+    "choices": [
+      "중성자별",
+      "백색왜성",
+      "적색거성",
+      "갈색왜성"
+    ],
+    "answerIndex": 0,
+    "explanation": "무거운 별은 초신성 폭발 후 중성자별이나 블랙홀을 남긴다. 백색왜성은 태양 정도 질량의 별이 남긴다.",
+    "tags": [
+      "천문"
+    ]
+  },
+  {
+    "id": "science_hell_015",
+    "category": "science",
+    "difficulty": "hell",
+    "question": "볼츠만 상수가 연결하는 두 물리량은?",
+    "choices": [
+      "질량과 에너지",
+      "온도와 에너지",
+      "전하와 전압",
+      "힘과 가속도"
+    ],
+    "answerIndex": 1,
+    "explanation": "볼츠만 상수는 입자 하나의 평균 운동에너지와 절대온도를 연결하는 비례 상수이다.",
+    "tags": [
+      "물리",
+      "열역학"
+    ]
+  }
+]

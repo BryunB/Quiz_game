@@ -1,0 +1,1038 @@
+[
+  {
+    "id": "general_easy_001",
+    "category": "general",
+    "difficulty": "easy",
+    "question": "무지개는 보통 몇 가지 색으로 표현하는가?",
+    "choices": [
+      "7가지",
+      "5가지",
+      "6가지",
+      "8가지"
+    ],
+    "answerIndex": 0,
+    "explanation": "빨강·주황·노랑·초록·파랑·남색·보라의 일곱 색으로 표현하는 것이 일반적이다.",
+    "tags": [
+      "생활상식"
+    ]
+  },
+  {
+    "id": "general_easy_002",
+    "category": "general",
+    "difficulty": "easy",
+    "question": "평년의 1년은 며칠인가?",
+    "choices": [
+      "364일",
+      "365일",
+      "366일",
+      "360일"
+    ],
+    "answerIndex": 1,
+    "explanation": "평년은 365일이며, 윤년은 2월이 29일이 되어 366일이다.",
+    "tags": [
+      "생활상식"
+    ]
+  },
+  {
+    "id": "general_easy_003",
+    "category": "general",
+    "difficulty": "easy",
+    "question": "축구 경기에서 한 팀이 경기장에 내보내는 선수는 몇 명인가?",
+    "choices": [
+      "9명",
+      "10명",
+      "11명",
+      "12명"
+    ],
+    "answerIndex": 2,
+    "explanation": "골키퍼를 포함해 11명이 출전한다.",
+    "tags": [
+      "스포츠"
+    ]
+  },
+  {
+    "id": "general_easy_004",
+    "category": "general",
+    "difficulty": "easy",
+    "question": "대한민국의 국화(나라꽃)는?",
+    "choices": [
+      "진달래",
+      "개나리",
+      "장미",
+      "무궁화"
+    ],
+    "answerIndex": 3,
+    "explanation": "무궁화는 대한민국을 상징하는 꽃으로 애국가 후렴에도 등장한다.",
+    "tags": [
+      "생활상식"
+    ]
+  },
+  {
+    "id": "general_easy_005",
+    "category": "general",
+    "difficulty": "easy",
+    "question": "올림픽기(오륜기)에 그려진 고리는 몇 개인가?",
+    "choices": [
+      "5개",
+      "4개",
+      "6개",
+      "7개"
+    ],
+    "answerIndex": 0,
+    "explanation": "다섯 개의 고리는 다섯 대륙의 화합을 상징한다.",
+    "tags": [
+      "스포츠"
+    ]
+  },
+  {
+    "id": "general_easy_006",
+    "category": "general",
+    "difficulty": "easy",
+    "question": "어린이날은 몇 월 며칠인가?",
+    "choices": [
+      "5월 8일",
+      "5월 5일",
+      "4월 5일",
+      "6월 6일"
+    ],
+    "answerIndex": 1,
+    "explanation": "5월 5일은 어린이날, 5월 8일은 어버이날, 6월 6일은 현충일이다.",
+    "tags": [
+      "생활상식"
+    ]
+  },
+  {
+    "id": "general_easy_007",
+    "category": "general",
+    "difficulty": "easy",
+    "question": "1시간은 몇 분인가?",
+    "choices": [
+      "30분",
+      "50분",
+      "60분",
+      "100분"
+    ],
+    "answerIndex": 2,
+    "explanation": "1시간은 60분, 1분은 60초이다.",
+    "tags": [
+      "생활상식"
+    ]
+  },
+  {
+    "id": "general_easy_008",
+    "category": "general",
+    "difficulty": "easy",
+    "question": "야구에서 수비 팀이 그라운드에 서는 인원은 몇 명인가?",
+    "choices": [
+      "8명",
+      "10명",
+      "11명",
+      "9명"
+    ],
+    "answerIndex": 3,
+    "explanation": "투수와 포수를 포함해 9명이 수비 위치에 선다.",
+    "tags": [
+      "스포츠"
+    ]
+  },
+  {
+    "id": "general_easy_009",
+    "category": "general",
+    "difficulty": "easy",
+    "question": "대한민국의 화폐 단위는?",
+    "choices": [
+      "원",
+      "엔",
+      "위안",
+      "달러"
+    ],
+    "answerIndex": 0,
+    "explanation": "대한민국의 통화 단위는 원(KRW)이다.",
+    "tags": [
+      "생활상식"
+    ]
+  },
+  {
+    "id": "general_easy_010",
+    "category": "general",
+    "difficulty": "easy",
+    "question": "신호등에서 '멈춤'을 뜻하는 색은?",
+    "choices": [
+      "초록색",
+      "빨간색",
+      "노란색",
+      "파란색"
+    ],
+    "answerIndex": 1,
+    "explanation": "빨간불은 정지, 노란불은 주의, 초록불은 진행을 뜻한다.",
+    "tags": [
+      "생활상식"
+    ]
+  },
+  {
+    "id": "general_easy_011",
+    "category": "general",
+    "difficulty": "easy",
+    "question": "태극기 한가운데에 그려진 문양은?",
+    "choices": [
+      "무궁화",
+      "봉황",
+      "태극",
+      "삼족오"
+    ],
+    "answerIndex": 2,
+    "explanation": "가운데 태극 문양과 네 모서리의 건곤감리 4괘로 이루어져 있다.",
+    "tags": [
+      "생활상식"
+    ]
+  },
+  {
+    "id": "general_easy_012",
+    "category": "general",
+    "difficulty": "easy",
+    "question": "일주일은 며칠인가?",
+    "choices": [
+      "5일",
+      "6일",
+      "10일",
+      "7일"
+    ],
+    "answerIndex": 3,
+    "explanation": "일주일은 7일이다.",
+    "tags": [
+      "생활상식"
+    ]
+  },
+  {
+    "id": "general_easy_013",
+    "category": "general",
+    "difficulty": "easy",
+    "question": "크리스마스는 몇 월 며칠인가?",
+    "choices": [
+      "12월 25일",
+      "12월 24일",
+      "12월 31일",
+      "1월 1일"
+    ],
+    "answerIndex": 0,
+    "explanation": "12월 25일이 크리스마스이며, 24일은 크리스마스이브이다.",
+    "tags": [
+      "생활상식"
+    ]
+  },
+  {
+    "id": "general_easy_014",
+    "category": "general",
+    "difficulty": "easy",
+    "question": "빛의 삼원색에 해당하지 않는 것은?",
+    "choices": [
+      "빨강",
+      "노랑",
+      "초록",
+      "파랑"
+    ],
+    "answerIndex": 1,
+    "explanation": "빛의 삼원색은 빨강·초록·파랑(RGB)이며, 노랑은 색의 삼원색 계열에 속한다.",
+    "tags": [
+      "생활상식"
+    ]
+  },
+  {
+    "id": "general_easy_015",
+    "category": "general",
+    "difficulty": "easy",
+    "question": "우리나라에서 만 나이 기준 성인이 되는 나이는?",
+    "choices": [
+      "만 17세",
+      "만 18세",
+      "만 19세",
+      "만 20세"
+    ],
+    "answerIndex": 2,
+    "explanation": "민법상 성년은 만 19세이다.",
+    "tags": [
+      "생활상식"
+    ]
+  },
+  {
+    "id": "general_normal_001",
+    "category": "general",
+    "difficulty": "normal",
+    "question": "하계 올림픽은 몇 년마다 개최되는가?",
+    "choices": [
+      "2년",
+      "4년",
+      "3년",
+      "5년"
+    ],
+    "answerIndex": 1,
+    "explanation": "올림픽은 4년 주기로 열리며, 동계와 하계가 2년 간격으로 번갈아 개최된다.",
+    "tags": [
+      "스포츠"
+    ]
+  },
+  {
+    "id": "general_normal_002",
+    "category": "general",
+    "difficulty": "normal",
+    "question": "국제연합(UN) 본부가 있는 도시는?",
+    "choices": [
+      "제네바",
+      "파리",
+      "뉴욕",
+      "빈"
+    ],
+    "answerIndex": 2,
+    "explanation": "UN 본부는 미국 뉴욕에 있으며, 제네바·빈에는 사무국 분소가 있다.",
+    "tags": [
+      "국제기구"
+    ]
+  },
+  {
+    "id": "general_normal_003",
+    "category": "general",
+    "difficulty": "normal",
+    "question": "세계 4대 문명에 포함되지 않는 것은?",
+    "choices": [
+      "메소포타미아 문명",
+      "이집트 문명",
+      "인더스 문명",
+      "그리스 문명"
+    ],
+    "answerIndex": 3,
+    "explanation": "4대 문명은 메소포타미아·이집트·인더스·황하 문명이다.",
+    "tags": [
+      "세계사"
+    ]
+  },
+  {
+    "id": "general_normal_004",
+    "category": "general",
+    "difficulty": "normal",
+    "question": "대한민국 대통령의 임기는?",
+    "choices": [
+      "5년",
+      "4년",
+      "6년",
+      "7년"
+    ],
+    "answerIndex": 0,
+    "explanation": "대통령 임기는 5년 단임이며, 국회의원 임기는 4년이다.",
+    "tags": [
+      "시사"
+    ]
+  },
+  {
+    "id": "general_normal_005",
+    "category": "general",
+    "difficulty": "normal",
+    "question": "교향곡 5번 '운명'을 작곡한 음악가는?",
+    "choices": [
+      "모차르트",
+      "베토벤",
+      "바흐",
+      "슈베르트"
+    ],
+    "answerIndex": 1,
+    "explanation": "베토벤의 교향곡 5번은 첫 네 음의 강렬한 동기로 '운명'이라 불린다.",
+    "tags": [
+      "문화",
+      "음악"
+    ]
+  },
+  {
+    "id": "general_normal_006",
+    "category": "general",
+    "difficulty": "normal",
+    "question": "'모나리자'를 그린 화가는?",
+    "choices": [
+      "미켈란젤로",
+      "라파엘로",
+      "레오나르도 다빈치",
+      "보티첼리"
+    ],
+    "answerIndex": 2,
+    "explanation": "레오나르도 다빈치의 작품으로 현재 프랑스 루브르 박물관에 소장되어 있다.",
+    "tags": [
+      "문화",
+      "미술"
+    ]
+  },
+  {
+    "id": "general_normal_007",
+    "category": "general",
+    "difficulty": "normal",
+    "question": "세계보건기구를 뜻하는 약자는?",
+    "choices": [
+      "WTO",
+      "UNICEF",
+      "ILO",
+      "WHO"
+    ],
+    "answerIndex": 3,
+    "explanation": "WHO는 World Health Organization의 약자이며, WTO는 세계무역기구이다.",
+    "tags": [
+      "국제기구"
+    ]
+  },
+  {
+    "id": "general_normal_008",
+    "category": "general",
+    "difficulty": "normal",
+    "question": "태권도의 종주국은?",
+    "choices": [
+      "대한민국",
+      "일본",
+      "중국",
+      "태국"
+    ],
+    "answerIndex": 0,
+    "explanation": "태권도는 대한민국을 종주국으로 하는 무예이며 2000년 시드니 올림픽부터 정식 종목이 되었다.",
+    "tags": [
+      "스포츠"
+    ]
+  },
+  {
+    "id": "general_normal_009",
+    "category": "general",
+    "difficulty": "normal",
+    "question": "셰익스피어의 4대 비극에 포함되지 않는 작품은?",
+    "choices": [
+      "햄릿",
+      "로미오와 줄리엣",
+      "오셀로",
+      "맥베스"
+    ],
+    "answerIndex": 1,
+    "explanation": "4대 비극은 『햄릿』·『오셀로』·『리어왕』·『맥베스』이다.",
+    "tags": [
+      "문화",
+      "문학"
+    ]
+  },
+  {
+    "id": "general_normal_010",
+    "category": "general",
+    "difficulty": "normal",
+    "question": "FIFA 월드컵은 몇 년마다 열리는가?",
+    "choices": [
+      "2년",
+      "3년",
+      "4년",
+      "5년"
+    ],
+    "answerIndex": 2,
+    "explanation": "FIFA 월드컵은 4년마다 개최된다.",
+    "tags": [
+      "스포츠"
+    ]
+  },
+  {
+    "id": "general_normal_011",
+    "category": "general",
+    "difficulty": "normal",
+    "question": "대한민국 최초의 노벨상 수상자는?",
+    "choices": [
+      "반기문",
+      "이승만",
+      "황우석",
+      "김대중"
+    ],
+    "answerIndex": 3,
+    "explanation": "김대중 전 대통령이 2000년 노벨 평화상을 수상했다.",
+    "tags": [
+      "시사"
+    ]
+  },
+  {
+    "id": "general_normal_012",
+    "category": "general",
+    "difficulty": "normal",
+    "question": "국제올림픽위원회를 뜻하는 약자는?",
+    "choices": [
+      "IOC",
+      "FIFA",
+      "IAAF",
+      "NOC"
+    ],
+    "answerIndex": 0,
+    "explanation": "IOC는 International Olympic Committee의 약자이다.",
+    "tags": [
+      "스포츠"
+    ]
+  },
+  {
+    "id": "general_normal_013",
+    "category": "general",
+    "difficulty": "normal",
+    "question": "우리나라의 제헌절은 몇 월 며칠인가?",
+    "choices": [
+      "8월 15일",
+      "7월 17일",
+      "10월 3일",
+      "3월 1일"
+    ],
+    "answerIndex": 1,
+    "explanation": "1948년 7월 17일 대한민국 헌법이 공포된 것을 기념하는 날이다.",
+    "tags": [
+      "시사"
+    ]
+  },
+  {
+    "id": "general_normal_014",
+    "category": "general",
+    "difficulty": "normal",
+    "question": "판소리 다섯 마당에 속하지 않는 것은?",
+    "choices": [
+      "춘향가",
+      "심청가",
+      "배비장전",
+      "수궁가"
+    ],
+    "answerIndex": 2,
+    "explanation": "판소리 다섯 마당은 춘향가·심청가·흥보가·수궁가·적벽가이다.",
+    "tags": [
+      "문화",
+      "국악"
+    ]
+  },
+  {
+    "id": "general_normal_015",
+    "category": "general",
+    "difficulty": "normal",
+    "question": "사물놀이에 사용되는 악기가 아닌 것은?",
+    "choices": [
+      "꽹과리",
+      "장구",
+      "징",
+      "대금"
+    ],
+    "answerIndex": 3,
+    "explanation": "사물놀이는 꽹과리·장구·북·징 네 가지 타악기로 연주한다.",
+    "tags": [
+      "문화",
+      "국악"
+    ]
+  },
+  {
+    "id": "general_hard_001",
+    "category": "general",
+    "difficulty": "hard",
+    "question": "노벨상에 포함되지 않는 분야는?",
+    "choices": [
+      "화학",
+      "생리의학",
+      "수학",
+      "평화"
+    ],
+    "answerIndex": 2,
+    "explanation": "노벨상은 물리학·화학·생리의학·문학·평화·경제학 여섯 분야뿐이며 수학은 없다.",
+    "tags": [
+      "문화"
+    ]
+  },
+  {
+    "id": "general_hard_002",
+    "category": "general",
+    "difficulty": "hard",
+    "question": "세계 3대 국제 영화제에 포함되지 않는 것은?",
+    "choices": [
+      "칸 영화제",
+      "베를린 영화제",
+      "베네치아 영화제",
+      "토론토 영화제"
+    ],
+    "answerIndex": 3,
+    "explanation": "세계 3대 영화제는 칸·베를린·베네치아이며 토론토는 여기에 포함되지 않는다.",
+    "tags": [
+      "문화",
+      "영화"
+    ]
+  },
+  {
+    "id": "general_hard_003",
+    "category": "general",
+    "difficulty": "hard",
+    "question": "수학 분야에서 최고 권위로 꼽히는 상은?",
+    "choices": [
+      "필즈상",
+      "튜링상",
+      "퓰리처상",
+      "아벨상"
+    ],
+    "answerIndex": 0,
+    "explanation": "필즈상은 4년마다 수여되며 흔히 '수학계의 노벨상'으로 불린다. 튜링상은 컴퓨터 과학 분야의 상이다.",
+    "tags": [
+      "문화"
+    ]
+  },
+  {
+    "id": "general_hard_004",
+    "category": "general",
+    "difficulty": "hard",
+    "question": "그리스 신화에서 올림포스 12신의 최고 신은?",
+    "choices": [
+      "포세이돈",
+      "제우스",
+      "하데스",
+      "아폴론"
+    ],
+    "answerIndex": 1,
+    "explanation": "제우스는 하늘과 천둥의 신이자 올림포스의 주신이다.",
+    "tags": [
+      "문화",
+      "신화"
+    ]
+  },
+  {
+    "id": "general_hard_005",
+    "category": "general",
+    "difficulty": "hard",
+    "question": "소설 『죄와 벌』을 쓴 작가는?",
+    "choices": [
+      "톨스토이",
+      "체호프",
+      "도스토옙스키",
+      "고골"
+    ],
+    "answerIndex": 2,
+    "explanation": "표도르 도스토옙스키의 1866년 작품이다.",
+    "tags": [
+      "문화",
+      "문학"
+    ]
+  },
+  {
+    "id": "general_hard_006",
+    "category": "general",
+    "difficulty": "hard",
+    "question": "'해바라기' 연작으로 유명한 후기 인상주의 화가는?",
+    "choices": [
+      "모네",
+      "마네",
+      "르누아르",
+      "고흐"
+    ],
+    "answerIndex": 3,
+    "explanation": "빈센트 반 고흐는 아를 체류 시기에 해바라기 연작을 그렸다.",
+    "tags": [
+      "문화",
+      "미술"
+    ]
+  },
+  {
+    "id": "general_hard_007",
+    "category": "general",
+    "difficulty": "hard",
+    "question": "국제통화기금을 뜻하는 약자는?",
+    "choices": [
+      "IMF",
+      "IBRD",
+      "OECD",
+      "ADB"
+    ],
+    "answerIndex": 0,
+    "explanation": "IMF는 International Monetary Fund의 약자이다.",
+    "tags": [
+      "시사",
+      "경제"
+    ]
+  },
+  {
+    "id": "general_hard_008",
+    "category": "general",
+    "difficulty": "hard",
+    "question": "제1회 근대 올림픽이 열린 도시는?",
+    "choices": [
+      "파리",
+      "아테네",
+      "런던",
+      "로마"
+    ],
+    "answerIndex": 1,
+    "explanation": "1896년 그리스 아테네에서 제1회 근대 올림픽이 개최되었다.",
+    "tags": [
+      "스포츠"
+    ]
+  },
+  {
+    "id": "general_hard_009",
+    "category": "general",
+    "difficulty": "hard",
+    "question": "비디오 아트의 개척자로 평가받는 한국 출신 예술가는?",
+    "choices": [
+      "이중섭",
+      "박수근",
+      "백남준",
+      "김환기"
+    ],
+    "answerIndex": 2,
+    "explanation": "백남준은 텔레비전과 영상 매체를 예술로 끌어들인 비디오 아트의 선구자이다.",
+    "tags": [
+      "문화",
+      "미술"
+    ]
+  },
+  {
+    "id": "general_hard_010",
+    "category": "general",
+    "difficulty": "hard",
+    "question": "세계 최초로 지하철이 개통된 도시는?",
+    "choices": [
+      "뉴욕",
+      "파리",
+      "베를린",
+      "런던"
+    ],
+    "answerIndex": 3,
+    "explanation": "1863년 런던에서 세계 최초의 지하철이 개통되었다.",
+    "tags": [
+      "세계사"
+    ]
+  },
+  {
+    "id": "general_hard_011",
+    "category": "general",
+    "difficulty": "hard",
+    "question": "오늘날 널리 쓰이는 그레고리력을 제정한 인물은?",
+    "choices": [
+      "교황 그레고리오 13세",
+      "율리우스 카이사르",
+      "코페르니쿠스",
+      "갈릴레이"
+    ],
+    "answerIndex": 0,
+    "explanation": "1582년 교황 그레고리오 13세가 율리우스력의 오차를 보정해 그레고리력을 도입했다.",
+    "tags": [
+      "세계사"
+    ]
+  },
+  {
+    "id": "general_hard_012",
+    "category": "general",
+    "difficulty": "hard",
+    "question": "마라톤의 공식 경기 거리는?",
+    "choices": [
+      "40.000km",
+      "42.195km",
+      "43.125km",
+      "45.000km"
+    ],
+    "answerIndex": 1,
+    "explanation": "1908년 런던 올림픽 코스에서 유래해 42.195km로 확정되었다.",
+    "tags": [
+      "스포츠"
+    ]
+  },
+  {
+    "id": "general_hard_013",
+    "category": "general",
+    "difficulty": "hard",
+    "question": "국제 적십자 운동을 창설하여 제1회 노벨 평화상을 받은 인물은?",
+    "choices": [
+      "나이팅게일",
+      "슈바이처",
+      "앙리 뒤낭",
+      "테레사 수녀"
+    ],
+    "answerIndex": 2,
+    "explanation": "앙리 뒤낭은 1901년 제1회 노벨 평화상을 공동 수상했다.",
+    "tags": [
+      "세계사"
+    ]
+  },
+  {
+    "id": "general_hard_014",
+    "category": "general",
+    "difficulty": "hard",
+    "question": "유네스코(UNESCO) 본부가 있는 도시는?",
+    "choices": [
+      "뉴욕",
+      "제네바",
+      "빈",
+      "파리"
+    ],
+    "answerIndex": 3,
+    "explanation": "유네스코 본부는 프랑스 파리에 있다.",
+    "tags": [
+      "국제기구"
+    ]
+  },
+  {
+    "id": "general_hard_015",
+    "category": "general",
+    "difficulty": "hard",
+    "question": "체스에서 다른 기물을 뛰어넘어 이동할 수 있는 유일한 기물은?",
+    "choices": [
+      "나이트",
+      "비숍",
+      "룩",
+      "퀸"
+    ],
+    "answerIndex": 0,
+    "explanation": "나이트는 L자 형태로 움직이며 사이에 놓인 기물을 뛰어넘을 수 있다.",
+    "tags": [
+      "문화"
+    ]
+  },
+  {
+    "id": "general_hell_001",
+    "category": "general",
+    "difficulty": "hell",
+    "question": "커피 품종 아라비카의 원산지로 알려진 나라는?",
+    "choices": [
+      "브라질",
+      "예멘",
+      "콜롬비아",
+      "에티오피아"
+    ],
+    "answerIndex": 3,
+    "explanation": "아라비카는 에티오피아 고원이 원산지이며, 예멘을 거쳐 세계로 퍼졌다.",
+    "tags": [
+      "생활상식"
+    ]
+  },
+  {
+    "id": "general_hell_002",
+    "category": "general",
+    "difficulty": "hell",
+    "question": "현재 통용되는 국제 표준 도서번호(ISBN)는 몇 자리인가?",
+    "choices": [
+      "13자리",
+      "10자리",
+      "12자리",
+      "15자리"
+    ],
+    "answerIndex": 0,
+    "explanation": "2007년부터 기존 10자리에서 13자리 체계로 전환되었다.",
+    "tags": [
+      "생활상식"
+    ]
+  },
+  {
+    "id": "general_hell_003",
+    "category": "general",
+    "difficulty": "hell",
+    "question": "필즈상 수상자에게 적용되는 나이 제한은?",
+    "choices": [
+      "35세 이하",
+      "40세 이하",
+      "45세 이하",
+      "제한 없음"
+    ],
+    "answerIndex": 1,
+    "explanation": "필즈상은 수상 연도 1월 1일 기준 만 40세 미만인 수학자에게만 수여된다.",
+    "tags": [
+      "문화"
+    ]
+  },
+  {
+    "id": "general_hell_004",
+    "category": "general",
+    "difficulty": "hell",
+    "question": "국제단위계(SI)의 기본단위는 모두 몇 개인가?",
+    "choices": [
+      "5개",
+      "6개",
+      "7개",
+      "9개"
+    ],
+    "answerIndex": 2,
+    "explanation": "미터·킬로그램·초·암페어·켈빈·몰·칸델라의 7개이다.",
+    "tags": [
+      "생활상식"
+    ]
+  },
+  {
+    "id": "general_hell_005",
+    "category": "general",
+    "difficulty": "hell",
+    "question": "노벨 평화상 시상식이 열리는 도시는?",
+    "choices": [
+      "스톡홀름",
+      "코펜하겐",
+      "헬싱키",
+      "오슬로"
+    ],
+    "answerIndex": 3,
+    "explanation": "다른 노벨상은 스웨덴 스톡홀름에서, 평화상만 노르웨이 오슬로에서 시상한다.",
+    "tags": [
+      "문화"
+    ]
+  },
+  {
+    "id": "general_hell_006",
+    "category": "general",
+    "difficulty": "hell",
+    "question": "2021년 올림픽 표어에 새로 추가된 단어는?",
+    "choices": [
+      "다 함께",
+      "더 안전하게",
+      "더 멀리",
+      "더 오래"
+    ],
+    "answerIndex": 0,
+    "explanation": "'더 빠르게, 더 높게, 더 강하게'에 2021년 '다 함께(Together)'가 추가되었다.",
+    "tags": [
+      "스포츠"
+    ]
+  },
+  {
+    "id": "general_hell_007",
+    "category": "general",
+    "difficulty": "hell",
+    "question": "표준 바둑판(19줄)의 교차점은 모두 몇 개인가?",
+    "choices": [
+      "324개",
+      "361개",
+      "400개",
+      "289개"
+    ],
+    "answerIndex": 1,
+    "explanation": "19 × 19 = 361개의 교차점이 있다.",
+    "tags": [
+      "문화"
+    ]
+  },
+  {
+    "id": "general_hell_008",
+    "category": "general",
+    "difficulty": "hell",
+    "question": "오페라 『아이다』를 작곡한 인물은?",
+    "choices": [
+      "푸치니",
+      "바그너",
+      "베르디",
+      "로시니"
+    ],
+    "answerIndex": 2,
+    "explanation": "주세페 베르디가 1871년 초연한 작품으로 고대 이집트를 배경으로 한다.",
+    "tags": [
+      "문화",
+      "음악"
+    ]
+  },
+  {
+    "id": "general_hell_009",
+    "category": "general",
+    "difficulty": "hell",
+    "question": "영국의 대표적 문학상으로, 영어로 쓰인 소설에 수여하는 상은?",
+    "choices": [
+      "퓰리처상",
+      "공쿠르상",
+      "휴고상",
+      "부커상"
+    ],
+    "answerIndex": 3,
+    "explanation": "부커상은 영국의 권위 있는 문학상이며, 퓰리처상은 미국, 공쿠르상은 프랑스의 상이다.",
+    "tags": [
+      "문화",
+      "문학"
+    ]
+  },
+  {
+    "id": "general_hell_010",
+    "category": "general",
+    "difficulty": "hell",
+    "question": "1995년 우리나라에서 처음으로 유네스코 세계유산에 등재된 것이 아닌 것은?",
+    "choices": [
+      "창덕궁",
+      "석굴암·불국사",
+      "해인사 장경판전",
+      "종묘"
+    ],
+    "answerIndex": 0,
+    "explanation": "1995년에는 석굴암·불국사, 해인사 장경판전, 종묘가 등재되었고 창덕궁은 1997년에 등재되었다.",
+    "tags": [
+      "문화",
+      "유산"
+    ]
+  },
+  {
+    "id": "general_hell_011",
+    "category": "general",
+    "difficulty": "hell",
+    "question": "『이솝 우화』가 유래한 고대 문명은?",
+    "choices": [
+      "고대 로마",
+      "고대 그리스",
+      "고대 이집트",
+      "고대 페르시아"
+    ],
+    "answerIndex": 1,
+    "explanation": "기원전 6세기경 고대 그리스의 이야기꾼 아이소포스(이솝)의 이름에서 유래했다.",
+    "tags": [
+      "문화",
+      "문학"
+    ]
+  },
+  {
+    "id": "general_hell_012",
+    "category": "general",
+    "difficulty": "hell",
+    "question": "경제협력개발기구(OECD)의 본부가 있는 도시는?",
+    "choices": [
+      "브뤼셀",
+      "제네바",
+      "파리",
+      "런던"
+    ],
+    "answerIndex": 2,
+    "explanation": "OECD 본부는 프랑스 파리에 있으며, 우리나라는 1996년 가입했다.",
+    "tags": [
+      "국제기구"
+    ]
+  },
+  {
+    "id": "general_hell_013",
+    "category": "general",
+    "difficulty": "hell",
+    "question": "세종이 석가의 공덕을 기려 지은 것으로 전하는 악장체 시가는?",
+    "choices": [
+      "용비어천가",
+      "악학궤범",
+      "청구영언",
+      "월인천강지곡"
+    ],
+    "answerIndex": 3,
+    "explanation": "『월인천강지곡』은 세종이 지은 것으로 전하며, 『용비어천가』는 조선 왕조 창업을 노래한 악장이다.",
+    "tags": [
+      "문화",
+      "문학"
+    ]
+  },
+  {
+    "id": "general_hell_014",
+    "category": "general",
+    "difficulty": "hell",
+    "question": "올림픽 마라톤에서 1936년 베를린 대회 금메달을 딴 한국인 선수는?",
+    "choices": [
+      "손기정",
+      "남승룡",
+      "황영조",
+      "이봉주"
+    ],
+    "answerIndex": 0,
+    "explanation": "손기정이 금메달, 남승룡이 동메달을 땄으며 당시 일장기를 달고 출전해야 했다.",
+    "tags": [
+      "스포츠"
+    ]
+  },
+  {
+    "id": "general_hell_015",
+    "category": "general",
+    "difficulty": "hell",
+    "question": "컴퓨터 과학 분야 최고 권위의 상으로 '컴퓨터 과학의 노벨상'이라 불리는 것은?",
+    "choices": [
+      "필즈상",
+      "튜링상",
+      "아벨상",
+      "쇼상"
+    ],
+    "answerIndex": 1,
+    "explanation": "ACM이 수여하는 튜링상은 앨런 튜링의 이름을 딴 컴퓨터 과학 최고의 상이다.",
+    "tags": [
+      "문화"
+    ]
+  }
+]

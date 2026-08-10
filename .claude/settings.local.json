@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-ChildItem \"C:\\\\Users\\\\User\\\\Desktop\\\\quiz game\" -Recurse -Force | Select-Object FullName, Length; \"---\"; Test-Path \"C:\\\\Users\\\\User\\\\Desktop\\\\quiz game\\\\CLAUDE.md\")"
+    ]
+  }
+}

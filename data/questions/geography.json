@@ -1,0 +1,1037 @@
+[
+  {
+    "id": "geography_easy_001",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "대한민국의 수도는 어디인가?",
+    "choices": [
+      "서울",
+      "부산",
+      "인천",
+      "대전"
+    ],
+    "answerIndex": 0,
+    "explanation": "서울특별시는 대한민국의 수도이자 최대 도시이다.",
+    "tags": [
+      "한국지리"
+    ]
+  },
+  {
+    "id": "geography_easy_002",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "한반도에서 가장 높은 산은?",
+    "choices": [
+      "한라산",
+      "백두산",
+      "지리산",
+      "설악산"
+    ],
+    "answerIndex": 1,
+    "explanation": "백두산은 해발 약 2,744m로 한반도에서 가장 높다. 남한 최고봉은 한라산(1,947m)이다.",
+    "tags": [
+      "한국지리"
+    ]
+  },
+  {
+    "id": "geography_easy_003",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "일본의 수도는?",
+    "choices": [
+      "오사카",
+      "교토",
+      "도쿄",
+      "삿포로"
+    ],
+    "answerIndex": 2,
+    "explanation": "일본의 수도는 도쿄이며, 교토는 794년부터 1868년까지의 옛 수도이다.",
+    "tags": [
+      "세계지리",
+      "수도"
+    ]
+  },
+  {
+    "id": "geography_easy_004",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "미국의 수도는?",
+    "choices": [
+      "뉴욕",
+      "로스앤젤레스",
+      "시카고",
+      "워싱턴 D.C."
+    ],
+    "answerIndex": 3,
+    "explanation": "미국의 수도는 워싱턴 D.C.이며, 뉴욕은 최대 도시이다.",
+    "tags": [
+      "세계지리",
+      "수도"
+    ]
+  },
+  {
+    "id": "geography_easy_005",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "세계에서 가장 넓은 대륙은?",
+    "choices": [
+      "아시아",
+      "아프리카",
+      "북아메리카",
+      "유럽"
+    ],
+    "answerIndex": 0,
+    "explanation": "아시아는 지구 육지 면적의 약 30%를 차지하는 가장 넓은 대륙이다.",
+    "tags": [
+      "세계지리"
+    ]
+  },
+  {
+    "id": "geography_easy_006",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "세계에서 가장 넓은 바다는?",
+    "choices": [
+      "대서양",
+      "태평양",
+      "인도양",
+      "북극해"
+    ],
+    "answerIndex": 1,
+    "explanation": "태평양은 지구 표면의 약 3분의 1을 차지하는 가장 넓은 바다이다.",
+    "tags": [
+      "세계지리"
+    ]
+  },
+  {
+    "id": "geography_easy_007",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "프랑스의 수도는?",
+    "choices": [
+      "마르세유",
+      "리옹",
+      "파리",
+      "니스"
+    ],
+    "answerIndex": 2,
+    "explanation": "프랑스의 수도는 파리이다.",
+    "tags": [
+      "세계지리",
+      "수도"
+    ]
+  },
+  {
+    "id": "geography_easy_008",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "중국의 수도는?",
+    "choices": [
+      "상하이",
+      "광저우",
+      "홍콩",
+      "베이징"
+    ],
+    "answerIndex": 3,
+    "explanation": "중국의 수도는 베이징이며, 상하이는 최대 경제 도시이다.",
+    "tags": [
+      "세계지리",
+      "수도"
+    ]
+  },
+  {
+    "id": "geography_easy_009",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "세계에서 가장 높은 산은?",
+    "choices": [
+      "에베레스트산",
+      "K2",
+      "몽블랑",
+      "킬리만자로산"
+    ],
+    "answerIndex": 0,
+    "explanation": "에베레스트산은 해발 약 8,849m로 세계에서 가장 높은 산이다.",
+    "tags": [
+      "세계지리"
+    ]
+  },
+  {
+    "id": "geography_easy_010",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "피라미드와 스핑크스가 있는 이집트는 어느 대륙에 속하는가?",
+    "choices": [
+      "아시아",
+      "아프리카",
+      "유럽",
+      "오세아니아"
+    ],
+    "answerIndex": 1,
+    "explanation": "이집트는 아프리카 북동부에 위치하며 일부 영토(시나이반도)는 아시아에 걸쳐 있다.",
+    "tags": [
+      "세계지리"
+    ]
+  },
+  {
+    "id": "geography_easy_011",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "우리나라 동쪽에 있는 바다의 이름은?",
+    "choices": [
+      "서해",
+      "남해",
+      "동해",
+      "황해"
+    ],
+    "answerIndex": 2,
+    "explanation": "우리나라는 동쪽에 동해, 서쪽에 서해(황해), 남쪽에 남해가 있다.",
+    "tags": [
+      "한국지리"
+    ]
+  },
+  {
+    "id": "geography_easy_012",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "영국의 수도는?",
+    "choices": [
+      "맨체스터",
+      "리버풀",
+      "에든버러",
+      "런던"
+    ],
+    "answerIndex": 3,
+    "explanation": "영국의 수도는 런던이며, 에든버러는 스코틀랜드의 수도이다.",
+    "tags": [
+      "세계지리",
+      "수도"
+    ]
+  },
+  {
+    "id": "geography_easy_013",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "지구에서 가장 추운 대륙은?",
+    "choices": [
+      "남극 대륙",
+      "북아메리카",
+      "아시아",
+      "유럽"
+    ],
+    "answerIndex": 0,
+    "explanation": "남극 대륙에서는 영하 80도 이하의 기온이 관측되기도 한다.",
+    "tags": [
+      "세계지리"
+    ]
+  },
+  {
+    "id": "geography_easy_014",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "대한민국에서 가장 큰 섬은?",
+    "choices": [
+      "거제도",
+      "제주도",
+      "울릉도",
+      "강화도"
+    ],
+    "answerIndex": 1,
+    "explanation": "제주도는 면적 약 1,833㎢로 우리나라에서 가장 큰 섬이다.",
+    "tags": [
+      "한국지리"
+    ]
+  },
+  {
+    "id": "geography_easy_015",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "서울의 한가운데를 가로질러 흐르는 강은?",
+    "choices": [
+      "낙동강",
+      "금강",
+      "한강",
+      "영산강"
+    ],
+    "answerIndex": 2,
+    "explanation": "한강은 서울을 동서로 가로질러 서해로 흘러든다.",
+    "tags": [
+      "한국지리"
+    ]
+  },
+  {
+    "id": "geography_normal_001",
+    "category": "geography",
+    "difficulty": "normal",
+    "question": "호주의 수도는 어디인가?",
+    "choices": [
+      "시드니",
+      "캔버라",
+      "멜버른",
+      "브리즈번"
+    ],
+    "answerIndex": 1,
+    "explanation": "시드니와 멜버른의 경쟁을 조정하기 위해 두 도시 사이에 새로 건설한 캔버라가 수도이다.",
+    "tags": [
+      "세계지리",
+      "수도"
+    ]
+  },
+  {
+    "id": "geography_normal_002",
+    "category": "geography",
+    "difficulty": "normal",
+    "question": "브라질의 수도는?",
+    "choices": [
+      "리우데자네이루",
+      "상파울루",
+      "브라질리아",
+      "살바도르"
+    ],
+    "answerIndex": 2,
+    "explanation": "1960년 내륙 개발을 위해 새로 건설한 브라질리아로 수도를 옮겼다.",
+    "tags": [
+      "세계지리",
+      "수도"
+    ]
+  },
+  {
+    "id": "geography_normal_003",
+    "category": "geography",
+    "difficulty": "normal",
+    "question": "캐나다의 수도는?",
+    "choices": [
+      "토론토",
+      "밴쿠버",
+      "몬트리올",
+      "오타와"
+    ],
+    "answerIndex": 3,
+    "explanation": "캐나다의 수도는 오타와이며, 토론토가 최대 도시이다.",
+    "tags": [
+      "세계지리",
+      "수도"
+    ]
+  },
+  {
+    "id": "geography_normal_004",
+    "category": "geography",
+    "difficulty": "normal",
+    "question": "세계에서 국토 면적이 가장 넓은 나라는?",
+    "choices": [
+      "러시아",
+      "중국",
+      "캐나다",
+      "미국"
+    ],
+    "answerIndex": 0,
+    "explanation": "러시아의 면적은 약 1,710만㎢로 2위 캐나다의 약 1.7배이다.",
+    "tags": [
+      "세계지리"
+    ]
+  },
+  {
+    "id": "geography_normal_005",
+    "category": "geography",
+    "difficulty": "normal",
+    "question": "아마존강이 흐르는 대륙은?",
+    "choices": [
+      "아프리카",
+      "남아메리카",
+      "아시아",
+      "오세아니아"
+    ],
+    "answerIndex": 1,
+    "explanation": "아마존강은 남아메리카를 흐르며 유량이 세계에서 가장 많다.",
+    "tags": [
+      "세계지리"
+    ]
+  },
+  {
+    "id": "geography_normal_006",
+    "category": "geography",
+    "difficulty": "normal",
+    "question": "사하라 사막이 위치한 대륙은?",
+    "choices": [
+      "아시아",
+      "오세아니아",
+      "아프리카",
+      "남아메리카"
+    ],
+    "answerIndex": 2,
+    "explanation": "사하라 사막은 아프리카 북부에 걸쳐 있는 세계 최대의 열대 사막이다.",
+    "tags": [
+      "세계지리"
+    ]
+  },
+  {
+    "id": "geography_normal_007",
+    "category": "geography",
+    "difficulty": "normal",
+    "question": "남한에서 가장 긴 강은?",
+    "choices": [
+      "한강",
+      "금강",
+      "섬진강",
+      "낙동강"
+    ],
+    "answerIndex": 3,
+    "explanation": "낙동강은 길이 약 510km로 남한에서 가장 길다. 한반도 전체에서는 압록강이 가장 길다.",
+    "tags": [
+      "한국지리"
+    ]
+  },
+  {
+    "id": "geography_normal_008",
+    "category": "geography",
+    "difficulty": "normal",
+    "question": "스페인의 수도는?",
+    "choices": [
+      "마드리드",
+      "바르셀로나",
+      "발렌시아",
+      "세비야"
+    ],
+    "answerIndex": 0,
+    "explanation": "스페인의 수도는 마드리드이다.",
+    "tags": [
+      "세계지리",
+      "수도"
+    ]
+  },
+  {
+    "id": "geography_normal_009",
+    "category": "geography",
+    "difficulty": "normal",
+    "question": "독도가 속한 행정구역은?",
+    "choices": [
+      "강원특별자치도 삼척시",
+      "경상북도 울릉군",
+      "경상북도 포항시",
+      "부산광역시 기장군"
+    ],
+    "answerIndex": 1,
+    "explanation": "독도의 주소는 경상북도 울릉군 울릉읍 독도리이다.",
+    "tags": [
+      "한국지리"
+    ]
+  },
+  {
+    "id": "geography_normal_010",
+    "category": "geography",
+    "difficulty": "normal",
+    "question": "알프스산맥이 지나지 않는 나라는?",
+    "choices": [
+      "스위스",
+      "오스트리아",
+      "포르투갈",
+      "프랑스"
+    ],
+    "answerIndex": 2,
+    "explanation": "알프스산맥은 프랑스·스위스·이탈리아·오스트리아 등에 걸쳐 있으며 포르투갈은 지나지 않는다.",
+    "tags": [
+      "세계지리"
+    ]
+  },
+  {
+    "id": "geography_normal_011",
+    "category": "geography",
+    "difficulty": "normal",
+    "question": "적도가 지나가는 나라는?",
+    "choices": [
+      "칠레",
+      "아르헨티나",
+      "멕시코",
+      "에콰도르"
+    ],
+    "answerIndex": 3,
+    "explanation": "에콰도르는 국명 자체가 스페인어로 '적도'를 뜻하며 적도가 국토를 지난다.",
+    "tags": [
+      "세계지리"
+    ]
+  },
+  {
+    "id": "geography_normal_012",
+    "category": "geography",
+    "difficulty": "normal",
+    "question": "뉴질랜드의 수도는?",
+    "choices": [
+      "웰링턴",
+      "오클랜드",
+      "크라이스트처치",
+      "더니든"
+    ],
+    "answerIndex": 0,
+    "explanation": "뉴질랜드의 수도는 웰링턴이며, 오클랜드가 최대 도시이다.",
+    "tags": [
+      "세계지리",
+      "수도"
+    ]
+  },
+  {
+    "id": "geography_normal_013",
+    "category": "geography",
+    "difficulty": "normal",
+    "question": "튀르키예(터키)의 수도는?",
+    "choices": [
+      "이스탄불",
+      "앙카라",
+      "이즈미르",
+      "안탈리아"
+    ],
+    "answerIndex": 1,
+    "explanation": "튀르키예의 수도는 앙카라이며, 이스탄불은 최대 도시이다.",
+    "tags": [
+      "세계지리",
+      "수도"
+    ]
+  },
+  {
+    "id": "geography_normal_014",
+    "category": "geography",
+    "difficulty": "normal",
+    "question": "우리나라에서 가장 넓은 면적을 가진 광역자치단체는?",
+    "choices": [
+      "경기도",
+      "강원특별자치도",
+      "경상북도",
+      "전라남도"
+    ],
+    "answerIndex": 2,
+    "explanation": "경상북도가 약 19,000㎢로 가장 넓고, 강원특별자치도가 그다음이다.",
+    "tags": [
+      "한국지리"
+    ]
+  },
+  {
+    "id": "geography_normal_015",
+    "category": "geography",
+    "difficulty": "normal",
+    "question": "일반적으로 세계에서 가장 긴 강으로 알려진 것은?",
+    "choices": [
+      "아마존강",
+      "양쯔강",
+      "미시시피강",
+      "나일강"
+    ],
+    "answerIndex": 3,
+    "explanation": "나일강은 약 6,650km로 통상 세계 최장으로 소개된다. 다만 측정 기준에 따라 아마존강이 더 길다는 견해도 있다.",
+    "tags": [
+      "세계지리"
+    ]
+  },
+  {
+    "id": "geography_hard_001",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "세계에서 가장 깊은 호수는?",
+    "choices": [
+      "카스피해",
+      "탕가니카호",
+      "바이칼호",
+      "슈피리어호"
+    ],
+    "answerIndex": 2,
+    "explanation": "러시아의 바이칼호는 최대 수심 약 1,642m로 세계에서 가장 깊은 호수이다.",
+    "tags": [
+      "세계지리"
+    ]
+  },
+  {
+    "id": "geography_hard_002",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "아프리카 대륙에서 가장 높은 산은?",
+    "choices": [
+      "케냐산",
+      "아틀라스산",
+      "루웬조리산",
+      "킬리만자로산"
+    ],
+    "answerIndex": 3,
+    "explanation": "탄자니아의 킬리만자로산은 해발 약 5,895m로 아프리카 최고봉이다.",
+    "tags": [
+      "세계지리"
+    ]
+  },
+  {
+    "id": "geography_hard_003",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "세계에서 면적이 가장 작은 독립국은?",
+    "choices": [
+      "바티칸 시국",
+      "모나코",
+      "산마리노",
+      "나우루"
+    ],
+    "answerIndex": 0,
+    "explanation": "바티칸 시국은 면적 약 0.44㎢로 세계에서 가장 작은 독립국이다.",
+    "tags": [
+      "세계지리"
+    ]
+  },
+  {
+    "id": "geography_hard_004",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "태평양과 대서양을 잇는 운하는?",
+    "choices": [
+      "수에즈 운하",
+      "파나마 운하",
+      "킬 운하",
+      "코린트 운하"
+    ],
+    "answerIndex": 1,
+    "explanation": "파나마 운하는 태평양과 대서양을, 수에즈 운하는 지중해와 홍해를 연결한다.",
+    "tags": [
+      "세계지리"
+    ]
+  },
+  {
+    "id": "geography_hard_005",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "지중해와 홍해를 잇는 운하는?",
+    "choices": [
+      "파나마 운하",
+      "볼가-돈 운하",
+      "수에즈 운하",
+      "그랜드 운하"
+    ],
+    "answerIndex": 2,
+    "explanation": "1869년 개통한 수에즈 운하는 유럽과 아시아를 잇는 핵심 항로이다.",
+    "tags": [
+      "세계지리"
+    ]
+  },
+  {
+    "id": "geography_hard_006",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "우리나라 최남단에 있는 섬은?",
+    "choices": [
+      "가거도",
+      "제주도",
+      "백령도",
+      "마라도"
+    ],
+    "answerIndex": 3,
+    "explanation": "마라도는 우리나라 최남단 섬이며, 백령도는 서해 최북단 섬 중 하나이다.",
+    "tags": [
+      "한국지리"
+    ]
+  },
+  {
+    "id": "geography_hard_007",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "세계에서 가장 큰 섬은?",
+    "choices": [
+      "그린란드",
+      "보르네오섬",
+      "마다가스카르섬",
+      "뉴기니섬"
+    ],
+    "answerIndex": 0,
+    "explanation": "그린란드는 약 216만㎢로 세계 최대의 섬이다. 호주는 섬이 아닌 대륙으로 분류한다.",
+    "tags": [
+      "세계지리"
+    ]
+  },
+  {
+    "id": "geography_hard_008",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "유럽에서 가장 긴 강은?",
+    "choices": [
+      "다뉴브강",
+      "볼가강",
+      "라인강",
+      "센강"
+    ],
+    "answerIndex": 1,
+    "explanation": "러시아를 흐르는 볼가강은 약 3,530km로 유럽에서 가장 길다.",
+    "tags": [
+      "세계지리"
+    ]
+  },
+  {
+    "id": "geography_hard_009",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "안데스산맥이 뻗어 있는 대륙은?",
+    "choices": [
+      "북아메리카",
+      "아프리카",
+      "남아메리카",
+      "아시아"
+    ],
+    "answerIndex": 2,
+    "explanation": "안데스산맥은 남아메리카 서쪽을 따라 약 7,000km에 걸쳐 뻗어 있다.",
+    "tags": [
+      "세계지리"
+    ]
+  },
+  {
+    "id": "geography_hard_010",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "카스피해에 대한 설명으로 옳은 것은?",
+    "choices": [
+      "대서양의 일부인 바다이다",
+      "담수만으로 이루어진 강이다",
+      "남극 대륙에 있는 빙하호이다",
+      "세계에서 가장 넓은 호수이다"
+    ],
+    "answerIndex": 3,
+    "explanation": "'해'라는 이름이 붙었지만 육지로 둘러싸인 세계 최대의 호수이다.",
+    "tags": [
+      "세계지리"
+    ]
+  },
+  {
+    "id": "geography_hard_011",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "미국에서 면적이 가장 넓은 주는?",
+    "choices": [
+      "알래스카",
+      "텍사스",
+      "캘리포니아",
+      "몬태나"
+    ],
+    "answerIndex": 0,
+    "explanation": "알래스카는 텍사스의 약 2배가 넘는 면적으로 미국에서 가장 넓다.",
+    "tags": [
+      "세계지리"
+    ]
+  },
+  {
+    "id": "geography_hard_012",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "노르웨이 해안의 피오르 지형을 만든 주된 작용은?",
+    "choices": [
+      "화산 활동",
+      "빙하의 침식",
+      "파랑의 퇴적",
+      "지진에 의한 단층"
+    ],
+    "answerIndex": 1,
+    "explanation": "빙하가 깎아낸 U자곡에 바닷물이 들어차 깊고 좁은 만인 피오르가 형성되었다.",
+    "tags": [
+      "지형"
+    ]
+  },
+  {
+    "id": "geography_hard_013",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "히말라야산맥이 위치한 대륙은?",
+    "choices": [
+      "유럽",
+      "아프리카",
+      "아시아",
+      "북아메리카"
+    ],
+    "answerIndex": 2,
+    "explanation": "히말라야산맥은 인도판과 유라시아판의 충돌로 형성된 아시아의 산맥이다.",
+    "tags": [
+      "세계지리"
+    ]
+  },
+  {
+    "id": "geography_hard_014",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "나이아가라 폭포가 걸쳐 있는 두 나라는?",
+    "choices": [
+      "미국과 멕시코",
+      "캐나다와 그린란드",
+      "브라질과 아르헨티나",
+      "미국과 캐나다"
+    ],
+    "answerIndex": 3,
+    "explanation": "나이아가라 폭포는 미국과 캐나다 국경에 걸쳐 있다. 이구아수 폭포가 브라질·아르헨티나 국경에 있다.",
+    "tags": [
+      "세계지리"
+    ]
+  },
+  {
+    "id": "geography_hard_015",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "본초자오선(경도 0도)의 기준이 되는 곳은?",
+    "choices": [
+      "영국 그리니치 천문대",
+      "프랑스 파리 천문대",
+      "미국 워싱턴 천문대",
+      "이탈리아 로마 천문대"
+    ],
+    "answerIndex": 0,
+    "explanation": "1884년 국제 회의에서 그리니치 천문대를 지나는 자오선을 경도 0도로 정했다.",
+    "tags": [
+      "세계지리"
+    ]
+  },
+  {
+    "id": "geography_hell_001",
+    "category": "geography",
+    "difficulty": "hell",
+    "question": "'리아스식 해안'이라는 명칭의 유래가 된 지역은?",
+    "choices": [
+      "노르웨이 서부 해안",
+      "이탈리아 아말피 해안",
+      "그리스 펠로폰네소스",
+      "스페인 갈리시아 지방"
+    ],
+    "answerIndex": 3,
+    "explanation": "스페인 갈리시아 지방의 좁고 긴 만을 뜻하는 'ria'에서 유래한 지형 용어이다.",
+    "tags": [
+      "지형"
+    ]
+  },
+  {
+    "id": "geography_hell_002",
+    "category": "geography",
+    "difficulty": "hell",
+    "question": "지표면에서 해발 고도가 가장 낮은 육지 지점은?",
+    "choices": [
+      "사해 연안",
+      "카스피해 연안",
+      "투르판 분지",
+      "데스밸리"
+    ],
+    "answerIndex": 0,
+    "explanation": "사해 연안은 해수면보다 약 430m 낮아 지구상 육지에서 가장 낮은 지점이다.",
+    "tags": [
+      "지형"
+    ]
+  },
+  {
+    "id": "geography_hell_003",
+    "category": "geography",
+    "difficulty": "hell",
+    "question": "낙차 기준으로 세계에서 가장 높은 폭포는?",
+    "choices": [
+      "빅토리아 폭포",
+      "앙헬 폭포",
+      "나이아가라 폭포",
+      "이구아수 폭포"
+    ],
+    "answerIndex": 1,
+    "explanation": "베네수엘라의 앙헬 폭포는 낙차 약 979m로 세계에서 가장 높다.",
+    "tags": [
+      "세계지리"
+    ]
+  },
+  {
+    "id": "geography_hell_004",
+    "category": "geography",
+    "difficulty": "hell",
+    "question": "남아프리카공화국의 행정 수도는?",
+    "choices": [
+      "케이프타운",
+      "블룸폰테인",
+      "프리토리아",
+      "요하네스버그"
+    ],
+    "answerIndex": 2,
+    "explanation": "남아공은 수도가 셋이다. 행정은 프리토리아, 입법은 케이프타운, 사법은 블룸폰테인이 맡는다.",
+    "tags": [
+      "세계지리",
+      "수도"
+    ]
+  },
+  {
+    "id": "geography_hell_005",
+    "category": "geography",
+    "difficulty": "hell",
+    "question": "볼리비아의 헌법상 수도는?",
+    "choices": [
+      "라파스",
+      "산타크루스",
+      "코차밤바",
+      "수크레"
+    ],
+    "answerIndex": 3,
+    "explanation": "헌법상 수도는 수크레이며, 정부 기관이 모인 실질적 행정 중심지는 라파스이다.",
+    "tags": [
+      "세계지리",
+      "수도"
+    ]
+  },
+  {
+    "id": "geography_hell_006",
+    "category": "geography",
+    "difficulty": "hell",
+    "question": "세계에서 가장 긴 산맥은?",
+    "choices": [
+      "안데스산맥",
+      "히말라야산맥",
+      "로키산맥",
+      "알프스산맥"
+    ],
+    "answerIndex": 0,
+    "explanation": "안데스산맥은 약 7,000km로 육상에서 가장 긴 산맥이다.",
+    "tags": [
+      "세계지리"
+    ]
+  },
+  {
+    "id": "geography_hell_007",
+    "category": "geography",
+    "difficulty": "hell",
+    "question": "세계에서 가장 깊은 해구로 알려진 곳은?",
+    "choices": [
+      "일본 해구",
+      "마리아나 해구",
+      "푸에르토리코 해구",
+      "통가 해구"
+    ],
+    "answerIndex": 1,
+    "explanation": "마리아나 해구의 챌린저 해연은 깊이가 약 11,000m에 달한다.",
+    "tags": [
+      "세계지리"
+    ]
+  },
+  {
+    "id": "geography_hell_008",
+    "category": "geography",
+    "difficulty": "hell",
+    "question": "마오리어로 뉴질랜드를 뜻하는 이름은?",
+    "choices": [
+      "타스마니아",
+      "폴리네시아",
+      "아오테아로아",
+      "라파누이"
+    ],
+    "answerIndex": 2,
+    "explanation": "'긴 흰 구름의 땅'이라는 뜻의 아오테아로아는 뉴질랜드의 마오리어 명칭이다.",
+    "tags": [
+      "세계지리"
+    ]
+  },
+  {
+    "id": "geography_hell_009",
+    "category": "geography",
+    "difficulty": "hell",
+    "question": "아프리카에서 가장 넓은 호수는?",
+    "choices": [
+      "탕가니카호",
+      "말라위호",
+      "차드호",
+      "빅토리아호"
+    ],
+    "answerIndex": 3,
+    "explanation": "빅토리아호는 아프리카 최대이자 세계에서 두 번째로 넓은 담수호이다.",
+    "tags": [
+      "세계지리"
+    ]
+  },
+  {
+    "id": "geography_hell_010",
+    "category": "geography",
+    "difficulty": "hell",
+    "question": "카자흐스탄의 수도는?",
+    "choices": [
+      "아스타나",
+      "알마티",
+      "타슈켄트",
+      "비슈케크"
+    ],
+    "answerIndex": 0,
+    "explanation": "1997년 알마티에서 아스타나로 천도했다. 타슈켄트는 우즈베키스탄, 비슈케크는 키르기스스탄의 수도이다.",
+    "tags": [
+      "세계지리",
+      "수도"
+    ]
+  },
+  {
+    "id": "geography_hell_011",
+    "category": "geography",
+    "difficulty": "hell",
+    "question": "2006년 양곤에서 천도한 미얀마의 행정 수도는?",
+    "choices": [
+      "만달레이",
+      "네피도",
+      "바간",
+      "몰먀잉"
+    ],
+    "answerIndex": 1,
+    "explanation": "미얀마는 2006년 내륙에 새로 건설한 네피도로 수도를 옮겼다.",
+    "tags": [
+      "세계지리",
+      "수도"
+    ]
+  },
+  {
+    "id": "geography_hell_012",
+    "category": "geography",
+    "difficulty": "hell",
+    "question": "발트 3국에 속하지 않는 나라는?",
+    "choices": [
+      "에스토니아",
+      "라트비아",
+      "핀란드",
+      "리투아니아"
+    ],
+    "answerIndex": 2,
+    "explanation": "발트 3국은 에스토니아·라트비아·리투아니아이며 핀란드는 북유럽 국가로 분류한다.",
+    "tags": [
+      "세계지리"
+    ]
+  },
+  {
+    "id": "geography_hell_013",
+    "category": "geography",
+    "difficulty": "hell",
+    "question": "육지 국경선의 길이가 세계에서 가장 긴 두 나라는?",
+    "choices": [
+      "러시아와 중국",
+      "카자흐스탄과 러시아",
+      "아르헨티나와 칠레",
+      "미국과 캐나다"
+    ],
+    "answerIndex": 3,
+    "explanation": "미국과 캐나다의 국경은 약 8,890km로 세계에서 가장 길다.",
+    "tags": [
+      "세계지리"
+    ]
+  },
+  {
+    "id": "geography_hell_014",
+    "category": "geography",
+    "difficulty": "hell",
+    "question": "석회암이 빗물에 녹아 형성되는 지형을 무엇이라 하는가?",
+    "choices": [
+      "카르스트 지형",
+      "모레인 지형",
+      "삼각주",
+      "선상지"
+    ],
+    "answerIndex": 0,
+    "explanation": "카르스트 지형에서는 동굴·돌리네 등이 발달하며, 우리나라에서는 강원 남부와 충북 단양 일대가 대표적이다.",
+    "tags": [
+      "지형"
+    ]
+  },
+  {
+    "id": "geography_hell_015",
+    "category": "geography",
+    "difficulty": "hell",
+    "question": "'이중 내륙국'(내륙국에만 둘러싸인 나라)에 해당하는 나라는?",
+    "choices": [
+      "몽골",
+      "우즈베키스탄",
+      "네팔",
+      "볼리비아"
+    ],
+    "answerIndex": 1,
+    "explanation": "우즈베키스탄과 리히텐슈타인만이 이중 내륙국이다. 몽골은 중국·러시아와, 네팔은 인도·중국과 접한다.",
+    "tags": [
+      "세계지리"
+    ]
+  }
+]

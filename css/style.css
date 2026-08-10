@@ -1,0 +1,991 @@
+/* ==========================================================================
+   상식 퀴즈 게임 — 스타일
+   모바일 우선(360px 기준) → 태블릿 → 데스크톱.
+   색상은 전부 :root 토큰으로 정의하고, 다크 모드에서는 토큰 값만 바꾼다.
+   ========================================================================== */
+
+:root {
+  /* 배경 · 표면 */
+  --bg: #f2f4f8;
+  --surface: #ffffff;
+  --surface-2: #f7f8fa;
+  --surface-3: #eceff4;
+  --overlay: rgba(15, 23, 42, 0.55);
+
+  /* 텍스트 */
+  --text: #14181f;
+  --text-muted: #5b6472;
+  --text-faint: #8a93a1;
+  --on-accent: #ffffff;
+
+  /* 선 */
+  --border: #d9dee7;
+  --border-strong: #b9c1ce;
+
+  /* 강조 */
+  --accent: #2f5cf2;
+  --accent-hover: #2447c9;
+  --accent-soft: #e6ecff;
+
+  /* 의미 색 — 라이트 모드 값은 연한 배경 위에서 4.5:1 을 넘도록 어둡게 잡았다 */
+  --correct: #07603f;
+  --correct-soft: #d8f4e7;
+  --correct-border: #3aa87c;
+  --wrong: #ad1f2b;
+  --wrong-soft: #fde3e5;
+  --wrong-border: #e0616c;
+  --warn: #b45309;
+  --warn-soft: #fdefd8;
+
+  /* 난이도 */
+  --easy: #0a6b44;
+  --normal: #2f5cf2;
+  --hard: #9c5300;
+  --hell: #c2263a;
+
+  /* 등급 */
+  --grade-s: #96690f;
+  --grade-a: #07603f;
+  --grade-b: #2f5cf2;
+  --grade-c: #9c5300;
+  --grade-d: #5c6470;
+
+  /* 형태 */
+  --radius-sm: 8px;
+  --radius: 14px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+
+  /* 간격 */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+
+  /* 글자 크기 */
+  --fs-xs: 0.78rem;
+  --fs-sm: 0.875rem;
+  --fs-md: 1rem;
+  --fs-lg: 1.15rem;
+  --fs-xl: 1.45rem;
+  --fs-2xl: 2rem;
+  --fs-3xl: 2.75rem;
+
+  /* 그림자 */
+  --shadow-sm: 0 1px 2px rgba(16, 24, 40, 0.06);
+  --shadow: 0 4px 14px rgba(16, 24, 40, 0.08);
+  --shadow-lg: 0 16px 40px rgba(16, 24, 40, 0.18);
+
+  --tap: 44px; /* 최소 터치 영역 */
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0e1116;
+    --surface: #171b22;
+    --surface-2: #1d222b;
+    --surface-3: #262c37;
+    --overlay: rgba(0, 0, 0, 0.68);
+
+    --text: #e9edf3;
+    --text-muted: #a5aebd;
+    --text-faint: #79828f;
+
+    --border: #2c333f;
+    --border-strong: #3d4553;
+
+    --accent: #6b8dff;
+    --accent-hover: #85a1ff;
+    --accent-soft: #1f2a49;
+
+    --correct: #45d39c;
+    --correct-soft: #123328;
+    --correct-border: #2f8f6b;
+    --wrong: #ff8a94;
+    --wrong-soft: #3a1b1f;
+    --wrong-border: #a34a53;
+    --warn: #fbbf5c;
+    --warn-soft: #38290f;
+
+    --easy: #46c88c;
+    --normal: #6b8dff;
+    --hard: #f0a748;
+    --hell: #ff6b7a;
+
+    --grade-s: #e8c05c;
+    --grade-a: #45d39c;
+    --grade-b: #6b8dff;
+    --grade-c: #f0a748;
+    --grade-d: #9aa3b0;
+
+    --on-accent: #0e1116;
+
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+    --shadow: 0 4px 14px rgba(0, 0, 0, 0.45);
+    --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.6);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   기본
+   -------------------------------------------------------------------------- */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  padding: var(--space-4) var(--space-3) var(--space-6);
+  font-family: system-ui, -apple-system, 'Segoe UI', 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif;
+  font-size: var(--fs-md);
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--bg);
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+#app {
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+h1, h2, h3 {
+  margin: 0;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+}
+
+p {
+  margin: 0;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* 포커스 표시 — 키보드 사용자에게 반드시 보여야 한다 */
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: var(--radius-sm);
+}
+
+/* --------------------------------------------------------------------------
+   화면 컨테이너
+   -------------------------------------------------------------------------- */
+
+.screen {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  padding: var(--space-5) var(--space-4);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+  animation: screen-in 220ms ease-out;
+}
+
+@keyframes screen-in {
+  from { opacity: 0; transform: translateY(6px); }
+  to   { opacity: 1; transform: none; }
+}
+
+.screen-header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.screen-header h2 {
+  font-size: var(--fs-lg);
+}
+
+/* --------------------------------------------------------------------------
+   버튼
+   -------------------------------------------------------------------------- */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: var(--tap);
+  padding: var(--space-3) var(--space-4);
+  font: inherit;
+  font-weight: 500;
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius);
+  cursor: pointer;
+  text-align: left;
+  transition: background-color 140ms ease, border-color 140ms ease, transform 100ms ease;
+}
+
+.btn:hover:not(:disabled) {
+  background: var(--surface-2);
+  border-color: var(--accent);
+}
+
+.btn:active:not(:disabled) {
+  transform: scale(0.985);
+}
+
+.btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.btn-primary {
+  justify-content: center;
+  font-weight: 700;
+  color: var(--on-accent);
+  background: var(--accent);
+  border-color: var(--accent);
+  text-align: center;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: var(--accent-hover);
+  border-color: var(--accent-hover);
+}
+
+.btn-danger {
+  color: var(--wrong);
+  border-color: var(--wrong-border);
+}
+
+.btn-danger:hover:not(:disabled) {
+  background: var(--wrong-soft);
+  border-color: var(--wrong);
+}
+
+.btn-back,
+.btn-icon {
+  min-height: var(--tap);
+  min-width: var(--tap);
+  justify-content: center;
+  padding: var(--space-2) var(--space-3);
+  color: var(--text-muted);
+  background: transparent;
+  border-color: transparent;
+}
+
+.btn-back:hover:not(:disabled),
+.btn-icon:hover:not(:disabled) {
+  background: var(--surface-3);
+  border-color: transparent;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.actions .btn {
+  flex: 1 1 130px;
+  justify-content: center;
+  text-align: center;
+}
+
+/* --------------------------------------------------------------------------
+   S1 시작 화면
+   -------------------------------------------------------------------------- */
+
+.home-screen {
+  gap: var(--space-3);
+  padding: var(--space-6) var(--space-4);
+  text-align: center;
+  align-items: center;
+}
+
+.title {
+  font-size: var(--fs-2xl);
+  letter-spacing: -0.02em;
+}
+
+.subtitle {
+  color: var(--text-muted);
+  font-size: var(--fs-sm);
+}
+
+.home-screen .actions {
+  width: 100%;
+  margin-top: var(--space-3);
+  flex-direction: column;
+}
+
+.best-summary {
+  margin-top: var(--space-2);
+  padding: var(--space-2) var(--space-4);
+  color: var(--text-muted);
+  font-size: var(--fs-sm);
+  background: var(--surface-2);
+  border-radius: var(--radius-pill);
+}
+
+.notice {
+  color: var(--warn);
+  font-size: var(--fs-xs);
+}
+
+/* --------------------------------------------------------------------------
+   카드 그리드 (S2 카테고리 / S3 난이도)
+   -------------------------------------------------------------------------- */
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-2);
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  padding: var(--space-4);
+  min-height: 108px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+}
+
+.card:hover:not(:disabled) {
+  background: var(--surface-3);
+}
+
+.card-icon {
+  font-size: 1.6rem;
+  line-height: 1.2;
+}
+
+.card-name {
+  font-size: var(--fs-lg);
+  font-weight: 700;
+}
+
+.card-desc {
+  color: var(--text-muted);
+  font-size: var(--fs-xs);
+}
+
+.card-meta {
+  margin-top: var(--space-1);
+  color: var(--text-faint);
+  font-size: var(--fs-xs);
+  font-variant-numeric: tabular-nums;
+}
+
+.card-best {
+  margin-top: var(--space-1);
+  padding: 2px var(--space-2);
+  color: var(--accent);
+  background: var(--accent-soft);
+  border-radius: var(--radius-pill);
+  font-size: var(--fs-xs);
+  font-weight: 600;
+}
+
+.card-warn {
+  margin-top: var(--space-1);
+  color: var(--warn);
+  font-size: var(--fs-xs);
+}
+
+/* 난이도 카드 — 좌측 색 띠로 등급 구분 */
+.difficulty-card {
+  border-left: 5px solid var(--difficulty-color, var(--border));
+}
+
+.difficulty-easy   { --difficulty-color: var(--easy); }
+.difficulty-normal { --difficulty-color: var(--normal); }
+.difficulty-hard   { --difficulty-color: var(--hard); }
+.difficulty-hell   { --difficulty-color: var(--hell); }
+
+.difficulty-card .card-name {
+  color: var(--difficulty-color);
+}
+
+/* 지옥 난이도는 시각적으로 확실히 구분 */
+.difficulty-hell {
+  background: linear-gradient(135deg, var(--surface-2), var(--wrong-soft));
+  border-color: var(--hell);
+}
+
+.difficulty-hell .card-name::after {
+  content: ' 🔥';
+}
+
+/* --------------------------------------------------------------------------
+   S4 문제 풀이
+   -------------------------------------------------------------------------- */
+
+.quiz-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+
+.badge {
+  display: inline-block;
+  width: fit-content;
+  padding: var(--space-1) var(--space-3);
+  color: var(--accent);
+  background: var(--accent-soft);
+  border-radius: var(--radius-pill);
+  font-size: var(--fs-xs);
+  font-weight: 600;
+}
+
+.timer {
+  padding: var(--space-1) var(--space-3);
+  font-size: var(--fs-md);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: var(--text-muted);
+  background: var(--surface-2);
+  border-radius: var(--radius-pill);
+  transition: color 160ms ease, background-color 160ms ease;
+}
+
+.timer.is-warning {
+  color: var(--wrong);
+  background: var(--wrong-soft);
+  animation: pulse 900ms ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50%      { transform: scale(1.08); opacity: 0.82; }
+}
+
+.progress {
+  height: 8px;
+  background: var(--surface-3);
+  border-radius: var(--radius-pill);
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  width: 0;
+  background: linear-gradient(90deg, var(--accent), var(--accent-hover));
+  border-radius: var(--radius-pill);
+  transition: width 260ms ease;
+}
+
+.quiz-status {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  color: var(--text-muted);
+  font-size: var(--fs-sm);
+  font-variant-numeric: tabular-nums;
+}
+
+.combo {
+  color: var(--warn);
+  font-weight: 700;
+}
+
+.question-text {
+  margin: var(--space-2) 0;
+  font-size: var(--fs-xl);
+  line-height: 1.45;
+}
+
+.choice-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.choice {
+  min-height: 52px;
+  background: var(--surface-2);
+  font-size: var(--fs-md);
+}
+
+.choice::before {
+  content: attr(data-key);
+  flex: 0 0 auto;
+  display: inline-grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  margin-right: var(--space-1);
+  color: var(--text-faint);
+  background: var(--surface-3);
+  border-radius: var(--radius-sm);
+  font-size: var(--fs-xs);
+  font-weight: 700;
+}
+
+/* 정답/오답은 색 + 아이콘을 함께 써서 색만으로 정보를 전달하지 않는다 */
+.choice.is-correct {
+  color: var(--correct);
+  background: var(--correct-soft);
+  border-color: var(--correct-border);
+  font-weight: 700;
+}
+
+.choice.is-wrong {
+  color: var(--wrong);
+  background: var(--wrong-soft);
+  border-color: var(--wrong-border);
+}
+
+.choice.is-correct::after {
+  content: '✅';
+  margin-left: auto;
+}
+
+.choice.is-wrong::after {
+  content: '❌';
+  margin-left: auto;
+}
+
+.choice:disabled {
+  opacity: 1; /* 채점 후에도 결과가 또렷이 보여야 한다 */
+  cursor: default;
+}
+
+.choice:disabled:not(.is-correct):not(.is-wrong) {
+  opacity: 0.5;
+}
+
+.feedback {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-4);
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  animation: feedback-in 200ms ease-out;
+}
+
+@keyframes feedback-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: none; }
+}
+
+.feedback-title {
+  font-size: var(--fs-lg);
+  font-weight: 700;
+}
+
+.feedback-title.is-correct { color: var(--correct); }
+.feedback-title.is-wrong   { color: var(--wrong); }
+
+.feedback-detail {
+  color: var(--text-muted);
+  font-size: var(--fs-sm);
+  font-variant-numeric: tabular-nums;
+}
+
+.feedback-explanation {
+  padding-top: var(--space-2);
+  border-top: 1px dashed var(--border);
+  color: var(--text-muted);
+  font-size: var(--fs-sm);
+}
+
+.feedback .btn-primary {
+  margin-top: var(--space-1);
+}
+
+.key-hint {
+  color: var(--text-faint);
+  font-size: var(--fs-xs);
+  text-align: center;
+}
+
+/* --------------------------------------------------------------------------
+   모달
+   -------------------------------------------------------------------------- */
+
+.modal {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-4);
+  background: var(--overlay);
+  animation: fade-in 150ms ease-out;
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+.modal-box {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  width: 100%;
+  max-width: 340px;
+  padding: var(--space-5);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+}
+
+/* --------------------------------------------------------------------------
+   S5 결과
+   -------------------------------------------------------------------------- */
+
+.result-screen {
+  align-items: stretch;
+}
+
+.result-hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-1);
+  padding: var(--space-5) var(--space-4);
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  text-align: center;
+}
+
+.result-grade {
+  font-size: var(--fs-3xl);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.03em;
+}
+
+.grade-S { color: var(--grade-s); }
+.grade-A { color: var(--grade-a); }
+.grade-B { color: var(--grade-b); }
+.grade-C { color: var(--grade-c); }
+.grade-D { color: var(--grade-d); }
+
+.result-score {
+  font-size: var(--fs-2xl);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.result-stats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.result-stats li {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: var(--space-3);
+  background: var(--surface-2);
+  border-radius: var(--radius-sm);
+}
+
+.result-stats li span {
+  color: var(--text-muted);
+  font-size: var(--fs-xs);
+}
+
+.result-stats li strong {
+  font-size: var(--fs-lg);
+  font-variant-numeric: tabular-nums;
+}
+
+.section-title {
+  margin-top: var(--space-2);
+  font-size: var(--fs-md);
+}
+
+.review-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.review-item {
+  padding: var(--space-3);
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--wrong-border);
+  border-radius: var(--radius-sm);
+}
+
+.review-item summary {
+  cursor: pointer;
+  font-weight: 600;
+  font-size: var(--fs-sm);
+}
+
+.review-item summary::marker {
+  color: var(--text-faint);
+}
+
+.review-body {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-top: var(--space-2);
+  padding-top: var(--space-2);
+  border-top: 1px dashed var(--border);
+  font-size: var(--fs-sm);
+}
+
+.review-mine { color: var(--wrong); }
+.review-correct { color: var(--correct); font-weight: 600; }
+.review-explanation { color: var(--text-muted); }
+
+.perfect {
+  padding: var(--space-4);
+  background: var(--correct-soft);
+  border-radius: var(--radius-sm);
+  color: var(--correct);
+  font-weight: 600;
+  text-align: center;
+}
+
+.nickname-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  padding: var(--space-4);
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.nickname-form input {
+  flex: 1 1 150px;
+  min-height: var(--tap);
+  padding: var(--space-3);
+  font: inherit;
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+}
+
+.nickname-form input::placeholder {
+  color: var(--text-faint);
+}
+
+.form-message {
+  flex-basis: 100%;
+  color: var(--wrong);
+  font-size: var(--fs-sm);
+}
+
+.form-message.is-success {
+  color: var(--correct);
+}
+
+/* --------------------------------------------------------------------------
+   S6 순위표
+   -------------------------------------------------------------------------- */
+
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+}
+
+.tab {
+  min-height: 36px;
+  padding: var(--space-1) var(--space-3);
+  font: inherit;
+  font-size: var(--fs-sm);
+  color: var(--text-muted);
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-pill);
+  cursor: pointer;
+  transition: background-color 140ms ease, color 140ms ease;
+}
+
+.tab:hover {
+  border-color: var(--accent);
+}
+
+.tab.is-active {
+  color: var(--on-accent);
+  background: var(--accent);
+  border-color: var(--accent);
+  font-weight: 600;
+}
+
+.ranking-table-wrap {
+  overflow-x: auto;
+}
+
+.ranking-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--fs-sm);
+  font-variant-numeric: tabular-nums;
+}
+
+.ranking-table th {
+  padding: var(--space-2);
+  color: var(--text-faint);
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+  white-space: nowrap;
+}
+
+.ranking-table td {
+  padding: var(--space-3) var(--space-2);
+  border-bottom: 1px solid var(--border);
+  white-space: nowrap;
+}
+
+.ranking-table td:nth-child(2) {
+  white-space: normal;
+  font-weight: 600;
+}
+
+.ranking-table tr.is-mine {
+  background: var(--accent-soft);
+}
+
+.ranking-table tr.is-mine td:first-child {
+  border-left: 3px solid var(--accent);
+}
+
+.rank-medal {
+  font-size: var(--fs-md);
+}
+
+.empty {
+  padding: var(--space-6) var(--space-4);
+  color: var(--text-faint);
+  text-align: center;
+  background: var(--surface-2);
+  border: 1px dashed var(--border-strong);
+  border-radius: var(--radius);
+}
+
+.danger-zone {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: var(--space-2);
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--border);
+}
+
+.confirm-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+  font-size: var(--fs-sm);
+}
+
+/* --------------------------------------------------------------------------
+   오류 화면
+   -------------------------------------------------------------------------- */
+
+.error-screen {
+  align-items: flex-start;
+}
+
+.error-message {
+  white-space: pre-line;
+  color: var(--wrong);
+  font-size: var(--fs-sm);
+}
+
+/* --------------------------------------------------------------------------
+   반응형
+   -------------------------------------------------------------------------- */
+
+@media (min-width: 600px) {
+  body {
+    padding: var(--space-6) var(--space-4);
+  }
+
+  .card-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .category-screen .card-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .result-stats {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .home-screen .actions {
+    flex-direction: row;
+    max-width: 420px;
+  }
+}
+
+@media (min-width: 900px) {
+  #app {
+    max-width: 760px;
+  }
+
+  .category-screen .card-grid {
+    grid-template-columns: repeat(5, 1fr);
+  }
+
+  .question-text {
+    font-size: 1.6rem;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   모션 최소화 설정 존중
+   -------------------------------------------------------------------------- */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
